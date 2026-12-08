@@ -271,7 +271,7 @@ def render_shell(slug: str, title: str, desc: str, ld_json: str, body_html: str,
     </div>
   </footer>
 
-  <script src="/assets/js/site-config.js" defer></script>
+  <script src="/assets/js/site-config.js?v=20261209" defer></script>
   <script src="/assets/js/site.js" defer></script>{extra_scripts}
 </body>
 </html>
@@ -1386,7 +1386,7 @@ def build_all() -> None:
               </div>
               <div class="form-field"><label class="form-label" for="es-website">Sitio Web Actual (Opcional)</label><input class="form-input" id="es-website" name="website_url" type="url" placeholder="https://ejemplo.com"></div>
               <div class="form-field"><label class="form-label" for="es-needs">Alcance del Proyecto y Necesidades *</label><textarea class="form-textarea" id="es-needs" name="message" rows="4" required></textarea></div>
-              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="new-password" data-lpignore="true" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
               <div>
                 <button class="btn btn-primary" type="submit" style="width: 100%;">Enviar Consulta de Proyecto</button>
                 <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">Sus datos se envían cifrados por HTTPS directamente al servidor dedicado de BOA, sin pasar por plataformas de marketing de terceros.</p>
@@ -1414,7 +1414,7 @@ def build_all() -> None:
         "Solicite una demostración gratuita sin marca, propuesta escrita o revisión preliminar WCAG 2.1 AA y GEO de Blueprint Of Art (BOA). Respuesta en 1 día hábil.",
         breadcrumb_ld("Contacto", f"{DOMAIN}/es/contact"),
         contact_body,
-        extra_scripts='\n  <script src="/assets/js/contact-form.js" defer></script>',
+        extra_scripts='\n  <script src="/assets/js/contact-form.js?v=20261209" defer></script>',
         extra_css=contact_css,
     ))
     print("Generated 7 Spanish pages under public/es/")

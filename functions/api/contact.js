@@ -181,11 +181,15 @@ export async function onRequestPost(context) {
   const { request, env } = context;
 
   // 1. Same-origin / Referer verification
+  // Allow empty Origin & Referer (some privacy browsers omit them on same-origin POST),
+  // while strictly rejecting explicit foreign origins.
   const origin = request.headers.get('Origin') || '';
   const referer = request.headers.get('Referer') || '';
-  const sourceHeader = origin || referer;
-  if (!isAllowedOrigin(sourceHeader)) {
+  if (origin && !isAllowedOrigin(origin)) {
     return jsonResponse(request, 403, { ok: false, error: 'Forbidden origin' });
+  }
+  if (!origin && referer && !isAllowedOrigin(referer)) {
+    return jsonResponse(request, 403, { ok: false, error: 'Forbidden referer' });
   }
 
   // 2. Parse JSON body safely

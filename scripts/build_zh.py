@@ -268,7 +268,7 @@ def render_shell(slug: str, title: str, desc: str, ld_json: str, body_html: str,
     </div>
   </footer>
 
-  <script src="/assets/js/site-config.js" defer></script>
+  <script src="/assets/js/site-config.js?v=20261209" defer></script>
   <script src="/assets/js/site.js" defer></script>{extra_scripts}
 </body>
 </html>
@@ -1360,7 +1360,7 @@ def build_all() -> None:
               </div>
               <div class="form-field"><label class="form-label" for="zh-website">现有网站网址（选填，用于免费合规快照）</label><input class="form-input" id="zh-website" name="website_url" type="url" placeholder="https://example.com"></div>
               <div class="form-field"><label class="form-label" for="zh-needs">项目范围、目标与时间要求 *</label><textarea class="form-textarea" id="zh-needs" name="message" rows="4" required></textarea></div>
-              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="new-password" data-lpignore="true" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
               <div>
                 <button class="btn btn-primary" type="submit" style="width: 100%;">提交项目询盘</button>
                 <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">您的询盘数据直接加密传输至 BOA 专属服务器，不经任何第三方营销平台转手。</p>
@@ -1388,7 +1388,7 @@ def build_all() -> None:
         "预约免费无品牌行业演示、书面报价或 WCAG 2.1 AA 与 GEO 合规诊断。1 个工作日内回复。",
         breadcrumb_ld("预约免费演示与联系", f"{DOMAIN}/zh/contact"),
         contact_body,
-        extra_scripts='\n  <script src="/assets/js/contact-form.js" defer></script>',
+        extra_scripts='\n  <script src="/assets/js/contact-form.js?v=20261209" defer></script>',
         extra_css=contact_css,
     ))
     print("Generated 7 Phase G Simplified Chinese pages under public/zh/")
