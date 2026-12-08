@@ -1384,9 +1384,13 @@ def build_all() -> None:
                   </select>
                 </div>
               </div>
-              <div class="form-field"><label class="form-label" for="es-website">Sitio Web Actual (Opcional)</label><input class="form-input" id="es-website" name="website" type="url" placeholder="https://ejemplo.com"></div>
-              <div class="form-field"><label class="form-label" for="es-needs">Alcance del Proyecto y Necesidades *</label><textarea class="form-textarea" id="es-needs" name="needs" rows="4" required></textarea></div>
-              <div><button class="btn btn-primary" type="submit" style="width: 100%;">Enviar Consulta de Proyecto</button></div>
+              <div class="form-field"><label class="form-label" for="es-website">Sitio Web Actual (Opcional)</label><input class="form-input" id="es-website" name="website_url" type="url" placeholder="https://ejemplo.com"></div>
+              <div class="form-field"><label class="form-label" for="es-needs">Alcance del Proyecto y Necesidades *</label><textarea class="form-textarea" id="es-needs" name="message" rows="4" required></textarea></div>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+              <div>
+                <button class="btn btn-primary" type="submit" style="width: 100%;">Enviar Consulta de Proyecto</button>
+                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">Sus datos se envían cifrados por HTTPS directamente al servidor dedicado de BOA, sin pasar por plataformas de marketing de terceros.</p>
+              </div>
             </form>
             <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
           </div>

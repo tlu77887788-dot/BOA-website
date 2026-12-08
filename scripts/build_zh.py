@@ -1358,9 +1358,13 @@ def build_all() -> None:
                   </select>
                 </div>
               </div>
-              <div class="form-field"><label class="form-label" for="zh-website">现有网站网址（选填，用于免费合规快照）</label><input class="form-input" id="zh-website" name="website" type="url" placeholder="https://example.com"></div>
-              <div class="form-field"><label class="form-label" for="zh-needs">项目范围、目标与时间要求 *</label><textarea class="form-textarea" id="zh-needs" name="needs" rows="4" required></textarea></div>
-              <div><button class="btn btn-primary" type="submit" style="width: 100%;">提交项目询盘</button></div>
+              <div class="form-field"><label class="form-label" for="zh-website">现有网站网址（选填，用于免费合规快照）</label><input class="form-input" id="zh-website" name="website_url" type="url" placeholder="https://example.com"></div>
+              <div class="form-field"><label class="form-label" for="zh-needs">项目范围、目标与时间要求 *</label><textarea class="form-textarea" id="zh-needs" name="message" rows="4" required></textarea></div>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+              <div>
+                <button class="btn btn-primary" type="submit" style="width: 100%;">提交项目询盘</button>
+                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">您的询盘数据直接加密传输至 BOA 专属服务器，不经任何第三方营销平台转手。</p>
+              </div>
             </form>
             <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
           </div>

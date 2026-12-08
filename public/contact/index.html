@@ -231,16 +231,19 @@
 
               <div class="form-field">
                 <label class="form-label" for="lead-website">Current Website URL (Optional — for Free Readiness Check)</label>
-                <input class="form-input" id="lead-website" name="website" type="url" placeholder="https://example.com">
+                <input class="form-input" id="lead-website" name="website_url" type="url" placeholder="https://example.com">
               </div>
 
               <div class="form-field">
                 <label class="form-label" for="lead-needs">Project Scope, Goals &amp; Timeline *</label>
-                <textarea class="form-textarea" id="lead-needs" name="needs" rows="4" placeholder="Tell us about your services, ADA Title II 2028 target, statutory document volume, or preferred industry demo..." required></textarea>
+                <textarea class="form-textarea" id="lead-needs" name="message" rows="4" placeholder="Tell us about your services, ADA Title II 2028 target, statutory document volume, or preferred industry demo..." required></textarea>
               </div>
+
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 
               <div>
                 <button class="btn btn-primary" type="submit" style="width: 100%;">Submit Project Inquiry</button>
+                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">Your inquiry is sent over HTTPS directly to BOA&rsquo;s dedicated server — never routed through third-party marketing platforms.</p>
               </div>
             </form>
 

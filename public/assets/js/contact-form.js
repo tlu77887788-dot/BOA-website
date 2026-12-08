@@ -1,62 +1,70 @@
 /**
- * Blueprint Of Art (BOA) — Pluggable Inquiry Form Controller
+ * Blueprint Of Art (BOA) — Self-Hosted Inquiry Form Controller
  *
- * Supports:
- * 1. Standard JSON POST to Formspree / Web3Forms once configured in site-config.js
- * 2. Zero-drop fallback (pre-filled mailto: + one-click copy inquiry summary)
- * 3. URL query prefill (?track=government&plan=super&demo=special-district)
- * 4. Accessible live-region messaging in EN / ES / ZH
+ * Features:
+ * 1. Same-origin JSON POST to `/api/contact` (Cloudflare Pages Function)
+ * 2. Automatic locale tagging (`en` / `zh` / `es`) & URL query prefill (?track=&plan=&url=&demo=)
+ * 3. Seamless zero-drop fallback (`mailto:hello@blueprintofart.com` + one-click copy)
+ *    whenever `/api/contact` returns `{ fallback: true }` or a network error occurs
+ * 4. Accessible live-region status updates in EN / ES / ZH
  */
 (function initBoaContactForm() {
   'use strict';
 
   var MESSAGES = {
     en: {
-      sending: 'Submitting your project inquiry...',
+      sending: 'Sending your inquiry directly to BOA...',
       sentTitle: 'Inquiry received.',
       sentBody:
-        'Thank you, {name} ({org}). Our engineering desk will respond within 1 business day.',
-      fallbackTitle: 'Direct email dispatch ready (no lead lost).',
+        'Thank you, {name} ({org}). An engineer will review your request and reply within 1 business day.',
+      fallbackTitle: 'Direct email dispatch ready — nothing you typed was lost.',
       fallbackBody:
-        'Direct web submission is not yet connected to a backend form endpoint. Click below to open your pre-filled email to {email}, or copy your inquiry summary with one click.',
-      errorTitle: 'Could not reach the form endpoint — your inquiry is preserved below.',
+        'Our online inbox is finishing setup right now. Click below to open a pre-filled email to {email}, or copy your inquiry summary with one click.',
+      errorTitle: 'Could not reach the server — your inquiry is preserved below.',
       errorBody:
-        'Please use the pre-filled email button or copy your inquiry summary and send it to {email}.',
-      openEmailBtn: 'Open Pre-Filled Email',
+        'Please use the one-click email button or copy your summary and send it directly to {email}.',
+      validationTitle: 'Please check your form details.',
+      openEmailBtn: 'Send via Email (Pre-Filled)',
       copyBtn: 'Copy Inquiry Summary',
       copiedBtn: 'Copied to Clipboard',
       requiredError: 'Please complete all required fields before submitting.',
+      invalidEmail: 'Please enter a valid email address.',
     },
     es: {
-      sending: 'Enviando su consulta de proyecto...',
+      sending: 'Enviando su consulta directamente a BOA...',
       sentTitle: 'Consulta recibida.',
       sentBody:
-        'Gracias, {name} ({org}). Nuestro equipo de ingeniería responderá en 1 día hábil.',
-      fallbackTitle: 'Envío directo por correo listo (sin perder datos).',
+        'Gracias, {name} ({org}). Un ingeniero revisará su solicitud y le responderá en 1 día hábil.',
+      fallbackTitle: 'Correo directo listo — no se perdió ningún dato.',
       fallbackBody:
-        'El envío web directo aún no está conectado a un endpoint externo. Haga clic abajo para abrir el correo prellenado a {email}, o copie el resumen con un clic.',
-      errorTitle: 'No se pudo conectar con el servidor — su consulta se conserva abajo.',
+        'El buzón web está terminando su configuración. Haga clic abajo para abrir su correo prellenado a {email}, o copie el resumen en un clic.',
+      errorTitle: 'No se pudo conectar con el servidor — su consulta sigue intacta abajo.',
       errorBody:
-        'Use el botón de correo prellenado o copie el resumen y envíelo a {email}.',
-      openEmailBtn: 'Abrir correo prellenado',
-      copyBtn: 'Copiar resumen',
-      copiedBtn: 'Copiado al portapapeles',
+        'Use el botón de correo prellenado o copie el resumen y envíelo directamente a {email}.',
+      validationTitle: 'Revise los campos del formulario.',
+      openEmailBtn: 'Enviar por Correo (Prellenado)',
+      copyBtn: 'Copiar Resumen',
+      copiedBtn: 'Copiado al Portapapeles',
       requiredError: 'Complete todos los campos obligatorios antes de enviar.',
+      invalidEmail: 'Ingrese una dirección de correo electrónico válida.',
     },
     zh: {
-      sending: '正在提交您的项目询盘...',
+      sending: '正在将您的询盘直接发送至 BOA 服务器...',
       sentTitle: '询盘已收到。',
       sentBody:
-        '感谢您，{name}（{org}）。我们的工程团队将在 1 个工作日内回复您。',
-      fallbackTitle: '已生成直达邮件草稿（询盘内容已完整保留）。',
+        '感谢您，{name}（{org}）。工程师将在 1 个工作日内直接回复您的邮箱。',
+      fallbackTitle: '已为您准备好直达邮件草稿（填写内容已完整保留）。',
       fallbackBody:
-        '当前尚未配置后端表单接口。请点击下方按钮拉起已填好内容的邮件发送至 {email}，或一键复制询盘摘要。',
-      errorTitle: '表单接口暂时无法连接——您的填写内容已完整保留。',
-      errorBody: '请点击下方按钮通过邮件发送至 {email}，或一键复制询盘摘要。',
-      openEmailBtn: '打开预填邮件发送',
-      copyBtn: '一键复制询盘摘要',
+        '在线收件服务正在完成后台配置。请点击下方按钮一键拉起已填好内容的邮件发送至 {email}，或复制摘要发送，确保零漏单。',
+      errorTitle: '网络连接暂时异常——您填写的内容已完整保留在下方。',
+      errorBody:
+        '请点击下方按钮一键通过邮件发送至 {email}，或复制询盘摘要直接发给我们。',
+      validationTitle: '请检查表单填写内容。',
+      openEmailBtn: '一键拉起邮件发送',
+      copyBtn: '复制询盘摘要',
       copiedBtn: '已复制到剪贴板',
       requiredError: '请先填写所有必填项后再提交。',
+      invalidEmail: '请填写有效的电子邮箱地址。',
     },
   };
 
@@ -93,7 +101,8 @@
       if (planOpt) planField.value = plan;
     }
 
-    var websiteField = form.querySelector('[name="website"]');
+    var websiteField =
+      form.querySelector('[name="website_url"]') || form.querySelector('[name="website"]');
     if (rawUrl && websiteField && !websiteField.value.trim()) {
       var cleaned = rawUrl.trim();
       if (cleaned && !/^https?:\/\//i.test(cleaned)) {
@@ -102,35 +111,54 @@
       websiteField.value = cleaned;
     }
 
-    var needsField = form.querySelector('[name="needs"]');
+    var needsField =
+      form.querySelector('[name="message"]') || form.querySelector('[name="needs"]');
     if (needsField && !needsField.value.trim()) {
+      var loc = getLocaleKey();
       if (demo) {
-        needsField.value = 'Interested in a live demo similar to: ' + demo + '\n';
+        if (loc === 'zh') {
+          needsField.value = '希望体验类似以下行业演示站的定制方案：' + demo + '\n';
+        } else if (loc === 'es') {
+          needsField.value = 'Interesado en una demo en vivo similar a: ' + demo + '\n';
+        } else {
+          needsField.value = 'Interested in a live demo similar to: ' + demo + '\n';
+        }
       } else if (rawUrl) {
-        needsField.value =
-          'Please include a free WCAG 2.1 AA and AI-search (GEO) readiness snapshot for ' +
-          (websiteField ? websiteField.value : rawUrl.trim()) +
-          '.\n';
+        var displayUrl = websiteField ? websiteField.value : rawUrl.trim();
+        if (loc === 'zh') {
+          needsField.value = '请为我们的现有网站 ' + displayUrl + ' 提供一份免费 WCAG 2.1 AA 与 AI 搜索 (GEO) 体检快照。\n';
+        } else if (loc === 'es') {
+          needsField.value = 'Incluya una revisión gratuita de WCAG 2.1 AA y visibilidad IA (GEO) para ' + displayUrl + '.\n';
+        } else {
+          needsField.value =
+            'Please include a free WCAG 2.1 AA and AI-search (GEO) readiness snapshot for ' +
+            displayUrl +
+            '.\n';
+        }
       }
     }
   }
 
   function buildPayload(form) {
     var fd = new FormData(form);
-    var payload = {
+    var lang = getLocaleKey();
+    var websiteUrl = String(fd.get('website_url') || fd.get('website') || '').trim();
+    var message = String(fd.get('message') || fd.get('needs') || '').trim();
+    var gotcha = String(fd.get('_gotcha') || '').trim();
+
+    return {
       name: String(fd.get('name') || '').trim(),
       organization: String(fd.get('organization') || '').trim(),
       email: String(fd.get('email') || '').trim(),
       phone: String(fd.get('phone') || '').trim(),
-      website: String(fd.get('website') || '').trim(),
       track: String(fd.get('track') || 'commercial').trim(),
       plan: String(fd.get('plan') || '').trim(),
-      needs: String(fd.get('needs') || '').trim(),
-      pageUrl: window.location.href,
-      locale: document.documentElement.getAttribute('lang') || 'en',
-      submittedAt: new Date().toISOString(),
+      website_url: websiteUrl,
+      message: message,
+      lang: lang,
+      page_url: window.location.href,
+      _gotcha: gotcha,
     };
-    return payload;
   }
 
   function buildSummaryText(payload) {
@@ -138,16 +166,17 @@
       'Blueprint Of Art (BOA) — Project Inquiry',
       '----------------------------------------',
       'Name: ' + payload.name,
-      'Organization / District: ' + payload.organization,
+      'Organization / Agency: ' + (payload.organization || 'N/A'),
       'Email: ' + payload.email,
       'Phone: ' + (payload.phone || 'N/A'),
-      'Current Website: ' + (payload.website || 'N/A'),
+      'Current Website: ' + (payload.website_url || 'N/A'),
       'Track: ' + payload.track,
       'Selected Plan: ' + (payload.plan || 'Undecided / Scope Review'),
-      'Source Page: ' + payload.pageUrl,
+      'Language: ' + payload.lang,
+      'Source Page: ' + payload.page_url,
       '',
       'Project Scope & Needs:',
-      payload.needs,
+      payload.message,
     ];
     return lines.join('\n');
   }
@@ -155,9 +184,9 @@
   function buildMailtoHref(targetEmail, payload) {
     var subject =
       '[BOA Inquiry] ' +
-      (payload.track === 'government' ? 'Special District / Gov' : 'Commercial') +
+      (payload.track === 'government' ? 'Local Gov / Special District' : 'Commercial') +
       ' — ' +
-      payload.organization;
+      (payload.organization || payload.name);
     var body = buildSummaryText(payload);
     return (
       'mailto:' +
@@ -201,11 +230,13 @@
     strong.textContent = title;
     statusBox.appendChild(strong);
 
-    var p = document.createElement('p');
-    p.style.marginTop = '0.35rem';
-    p.style.marginBottom = '0';
-    p.textContent = bodyText;
-    statusBox.appendChild(p);
+    if (bodyText) {
+      var p = document.createElement('p');
+      p.style.marginTop = '0.35rem';
+      p.style.marginBottom = '0';
+      p.textContent = bodyText;
+      statusBox.appendChild(p);
+    }
 
     if (fallbackPayload) {
       var actions = document.createElement('div');
@@ -236,12 +267,7 @@
   }
 
   function submitToEndpoint(cfg, payload) {
-    var bodyObj = Object.assign({}, payload);
-    if (cfg.provider === 'web3forms' && cfg.web3formsAccessKey) {
-      bodyObj.access_key = cfg.web3formsAccessKey;
-      bodyObj.subject = 'BOA Inquiry: ' + payload.organization;
-    }
-
+    var endpoint = cfg.endpoint || '/api/contact';
     var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
     var timer = null;
     if (controller) {
@@ -250,23 +276,25 @@
       }, cfg.timeoutMs || 12000);
     }
 
-    return fetch(cfg.endpoint, {
+    return fetch(endpoint, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',
       },
-      body: JSON.stringify(bodyObj),
+      body: JSON.stringify(payload),
       signal: controller ? controller.signal : undefined,
     })
       .then(function (res) {
         if (timer) clearTimeout(timer);
-        if (!res.ok) {
-          throw new Error('HTTP ' + res.status);
-        }
-        return res.json().catch(function () {
-          return { ok: true };
-        });
+        return res
+          .json()
+          .catch(function () {
+            return { ok: res.ok };
+          })
+          .then(function (data) {
+            return { status: res.status, ok: res.ok && Boolean(data && data.ok), data: data || {} };
+          });
       })
       .catch(function (err) {
         if (timer) clearTimeout(timer);
@@ -293,22 +321,13 @@
         return;
       }
 
-      var cfg = (window.BOA_CONFIG && window.BOA_CONFIG.form) || {};
+      var cfg = (window.BOA_CONFIG && window.BOA_CONFIG.form) || { endpoint: '/api/contact' };
       var emails = (window.BOA_CONFIG && window.BOA_CONFIG.emails) || {};
       var targetEmail = emails.sales || 'hello@blueprintofart.com';
       var payload = buildPayload(form);
 
-      // No backend endpoint configured yet -> honest zero-drop fallback
-      if (!cfg.endpoint) {
-        renderStatus(
-          statusBox,
-          'info',
-          t.fallbackTitle,
-          formatTemplate(t.fallbackBody, { email: targetEmail }),
-          payload,
-          targetEmail,
-          t
-        );
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(payload.email)) {
+        renderStatus(statusBox, 'error', t.invalidEmail, '', null, targetEmail, t);
         return;
       }
 
@@ -317,20 +336,59 @@
       renderStatus(statusBox, 'info', t.sending, '', null, targetEmail, t);
 
       submitToEndpoint(cfg, payload)
-        .then(function () {
+        .then(function (result) {
+          if (result.ok) {
+            renderStatus(
+              statusBox,
+              'success',
+              t.sentTitle,
+              formatTemplate(t.sentBody, {
+                name: payload.name,
+                org: payload.organization || payload.email,
+              }),
+              null,
+              targetEmail,
+              t
+            );
+            form.reset();
+            return;
+          }
+
+          if (result.data && result.data.fallback) {
+            renderStatus(
+              statusBox,
+              'info',
+              t.fallbackTitle,
+              formatTemplate(t.fallbackBody, { email: targetEmail }),
+              payload,
+              targetEmail,
+              t
+            );
+            return;
+          }
+
+          if (result.status === 400) {
+            renderStatus(
+              statusBox,
+              'error',
+              t.validationTitle,
+              result.data.error || t.requiredError,
+              null,
+              targetEmail,
+              t
+            );
+            return;
+          }
+
           renderStatus(
             statusBox,
-            'success',
-            t.sentTitle,
-            formatTemplate(t.sentBody, {
-              name: payload.name,
-              org: payload.organization,
-            }),
-            null,
+            'error',
+            t.errorTitle,
+            formatTemplate(t.errorBody, { email: targetEmail }),
+            payload,
             targetEmail,
             t
           );
-          form.reset();
         })
         .catch(function () {
           renderStatus(

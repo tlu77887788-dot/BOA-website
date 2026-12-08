@@ -1,17 +1,14 @@
 /**
- * Blueprint Of Art (BOA) — Global Site & Inquiry Endpoint Configuration
+ * Blueprint Of Art (BOA) — Global Site & Self-Hosted Inquiry Endpoint Configuration
  *
- * To activate direct backend form submission later:
- * - Formspree:
- *     endpoint: "https://formspree.io/f/YOUR_FORM_ID",
- *     provider: "formspree"
- * - Web3Forms:
- *     endpoint: "https://api.web3forms.com/submit",
- *     provider: "web3forms",
- *     web3formsAccessKey: "YOUR_ACCESS_KEY"
+ * Forms submit via same-origin JSON POST to `/api/contact` (Cloudflare Pages Function
+ * at `functions/api/contact.js`), backed by Cloudflare KV (`LEADS_KV`) and Resend
+ * (`RESEND_API_KEY`) configured exclusively via Cloudflare environment variables.
+ * No API keys or secrets are ever stored in frontend code.
  *
- * When `endpoint` is empty, contact-form.js automatically provides a zero-drop
- * fallback with pre-filled `mailto:hello@blueprintofart.com` and one-click copy.
+ * If backend environment variables are not yet configured, `/api/contact` returns
+ * `{ ok: false, fallback: true }` and `contact-form.js` automatically provides a
+ * zero-drop `mailto:hello@blueprintofart.com` + one-click copy fallback.
  */
 (function initBoaConfig(global) {
   'use strict';
@@ -47,9 +44,8 @@
       terms: { en: '/terms', es: '/es/', zh: '/zh/' },
     }),
     form: Object.freeze({
-      endpoint: '',
-      provider: 'formspree',
-      web3formsAccessKey: '',
+      provider: 'cloudflare',
+      endpoint: '/api/contact',
       timeoutMs: 12000,
     }),
   });
