@@ -484,7 +484,16 @@ def build_all() -> None:
                 "url": f"{DOMAIN}/zh/",
                 "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/boa-logo.jpg"},
                 "email": "hello@blueprintofart.com",
+                "description": "面向美国商业企业、特区与地方公共机构的定制网站设计、源码级 WCAG 2.1 AA 无障碍合规、AI 搜索优化（GEO）与法定文档托管发布服务。",
                 "areaServed": {"@type": "Country", "name": "United States"},
+                "knowsAbout": [
+                    "Website Design",
+                    "Custom Website Development",
+                    "Website Accessibility Compliance (WCAG 2.1 AA)",
+                    "Small Business Websites",
+                    "Government Agency Websites",
+                    "Managed Website Publishing",
+                ],
                 "knowsLanguage": ["en", "es", "zh-Hans"],
             },
             {

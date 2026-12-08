@@ -487,7 +487,16 @@ def build_all() -> None:
                 "url": f"{DOMAIN}/es/",
                 "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/assets/boa-logo.jpg"},
                 "email": "hello@blueprintofart.com",
+                "description": "Diseño de sitios web a medida, sitios web accesibles WCAG 2.1 AA, optimización para búsqueda IA (GEO) y publicación legal gestionada para empresas y gobiernos locales en EE. UU.",
                 "areaServed": {"@type": "Country", "name": "United States"},
+                "knowsAbout": [
+                    "Website Design",
+                    "Custom Website Development",
+                    "Website Accessibility Compliance (WCAG 2.1 AA)",
+                    "Small Business Websites",
+                    "Government Agency Websites",
+                    "Managed Website Publishing",
+                ],
                 "knowsLanguage": ["en", "es", "zh-Hans"],
             },
             {
@@ -796,8 +805,8 @@ def build_all() -> None:
     </section>"""
     write_page("es/index.html", render_shell(
         "home",
-        "Blueprint Of Art (BOA) | Sitios Web de Alta Conversión, ADA WCAG 2.1 AA y GEO",
-        "Sitios web de alta conversión y máxima eficiencia. Arquitectura estática, cumplimiento WCAG 2.1 AA en código y visibilidad en búsqueda IA (GEO) para empresas y entidades locales en EE. UU.",
+        "Blueprint Of Art | Diseño de Sitios Web Accesibles WCAG 2.1 AA",
+        "Diseño de sitios web rápidos y sitios web accesibles WCAG 2.1 AA para pequeñas empresas y gobiernos locales en EE. UU., con GEO y publicación legal gestionada.",
         home_ld,
         home_body,
     ))
@@ -1228,8 +1237,8 @@ def build_all() -> None:
 
     write_page("es/pricing/index.html", render_shell(
         "pricing",
-        "Precios Transparentes de Sitios Web y Cumplimiento | Blueprint Of Art",
-        "Planes con Precio Fijado al Firmar para empresas (Basic $599, Plus $999, Pro $1,999 con Sistema Multilingüe Fluido) y Gobiernos Locales (Super desde $4,999). Incluye calculadora de 30 segundos.",
+        "Precios Transparentes de Diseño de Sitios Web y Mantenimiento | BOA",
+        "Precios transparentes de diseño de sitios web y sitios web accesibles WCAG con tarifa fijada al firmar: empresas desde $599 y gobiernos locales desde $4,999.",
         pricing_ld,
         pricing_body,
         extra_scripts=es_est_script,
