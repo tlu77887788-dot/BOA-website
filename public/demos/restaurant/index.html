@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Independent Hospitality &amp; Dining Demo | Blueprint Of Art Showcase</title>
+  <meta name="description" content="Unbranded interactive web design demonstration for an independent restaurant featuring accessible HTML menus, dietary tags, and mobile-first reservation flow.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/demos/assets/demo-shell.css">
+  <style>
+    .rs-wrap {
+      background: #F9F6F0;
+      color: #1F2421;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.62;
+    }
+    .rs-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .rs-header {
+      background: #1F2421;
+      color: #F9F6F0;
+    }
+    .rs-header__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .rs-brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #F9F6F0;
+      text-decoration: none;
+    }
+    .rs-nav {
+      display: flex;
+      gap: 22px;
+      font-size: 13px;
+    }
+    .rs-nav a {
+      color: #E7E5E4;
+      text-decoration: none;
+    }
+    .rs-nav a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .rs-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      background: #8C3B2B;
+      border: 1.5px solid #8C3B2B;
+      border-radius: 4px;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .rs-btn:hover {
+      background: #6E2C1F;
+      border-color: #6E2C1F;
+    }
+    .rs-hero {
+      padding: 52px 0;
+    }
+    .rs-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .rs-hero-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .rs-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #8C3B2B;
+      margin-bottom: 12px;
+    }
+    .rs-hero h1 {
+      margin: 0 0 16px;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(1.95rem, 3.6vw, 2.75rem);
+      line-height: 1.18;
+      color: #1F2421;
+    }
+    .rs-info-box {
+      padding: 16px 18px;
+      background: #FFFFFF;
+      border: 1px solid #D6CEC2;
+      border-left: 4px solid #8C3B2B;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .rs-photo {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #D6CEC2;
+    }
+    .rs-section {
+      padding: 48px 0;
+      border-top: 1px solid #E2DAD0;
+    }
+    .rs-section--white {
+      background: #FFFFFF;
+    }
+    .rs-menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 780px) {
+      .rs-menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .rs-dish {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed #D6CEC2;
+    }
+    .rs-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: #EFE9DF;
+      color: #3D352E;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .rs-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 680px;
+    }
+    @media (min-width: 640px) {
+      .rs-form-grid--3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .rs-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #1F2421;
+      margin-bottom: 6px;
+    }
+    .rs-field input,
+    .rs-field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #9E9589;
+      border-radius: 4px;
+      background: #FFFFFF;
+      font-size: 14px;
+    }
+    .rs-note {
+      padding: 14px;
+      background: #F4ECE1;
+      border-left: 4px solid #8C3B2B;
+      font-size: 14px;
+      color: #1F2421;
+    }
+  </style>
+</head>
+<body>
+  <a class="demo-skip" href="#demo-main">Skip to demo content</a>
+
+  <header class="demo-bar" role="banner" aria-label="Demo preview controls">
+    <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
+    <div class="demo-bar__center">
+      <span class="demo-bar__tag">Demo · Restaurant</span>
+      <div class="demo-bar__switch" role="group" aria-label="Preview viewport">
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
+      </div>
+    </div>
+    <a class="demo-bar__cta" href="/contact/?demo=restaurant">Request Similar Demo</a>
+  </header>
+
+  <div class="demo-stage">
+    <div class="demo-canvas rs-wrap">
+      <div class="rs-header">
+        <div class="rs-inner demo-pad rs-header__row">
+          <a class="rs-brand" href="#demo-main">Neighborhood Bistro &amp; Kitchen · Sample</a>
+          <nav class="rs-nav demo-nav-links" aria-label="Sample restaurant navigation">
+            <a href="#dinner-menu">Menu (HTML Accessible)</a>
+            <a href="#hours-parking">Hours &amp; Parking</a>
+            <a href="#reserve">Reserve</a>
+          </nav>
+          <a class="rs-btn" href="#reserve">Reserve a Table</a>
+        </div>
+      </div>
+
+      <main id="demo-main">
+        <section class="rs-hero">
+          <div class="rs-inner demo-pad">
+            <div class="rs-hero-grid demo-hero-grid">
+              <div>
+                <div class="rs-kicker">Local Dining · Zero PDF Menus</div>
+                <h1 class="demo-hero-title">Tonight's Menu, Hours &amp; Table Booking in One Tap.</h1>
+                <p style="margin: 0 0 20px; font-size: 15px; color: #3D352E;">Replaces hard-to-read scanned PDF menus with fast, mobile-first HTML menus that both hungry diners and AI search engines (ChatGPT / Google Maps) can read effortlessly, including dietary tags and parking directions.</p>
+                <div class="rs-info-box">
+                  <div style="margin-bottom: 4px;"><strong>Dinner Hours:</strong> Tue–Sun &middot; 5:00 PM – 10:00 PM</div>
+                  <div><strong>Dietary Tags:</strong> Gluten-Free (GF), Vegetarian (V) &amp; Allergen Notes Built-In</div>
+                </div>
+              </div>
+              <div>
+                <img class="rs-photo" src="/demos/assets/restaurant-hero.jpg" alt="Independent neighborhood restaurant warm dining room demonstration" width="1376" height="768">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="dinner-menu" class="rs-section rs-section--white">
+          <div class="rs-inner demo-pad">
+            <div class="rs-kicker">Seasonal Dinner Menu (Screen-Reader &amp; AI Friendly)</div>
+            <h2 style="margin: 0 0 26px; font-family: Georgia, serif; font-size: 1.85rem;">Highlights From Tonight's Kitchen</h2>
+            <div class="rs-menu-grid demo-grid-2">
+              <div class="rs-dish">
+                <div>
+                  <strong>Charred Broccolini &amp; Preserved Lemon</strong><span class="rs-tag">GF</span><span class="rs-tag">V</span>
+                  <div style="font-size: 13px; color: #57534E; margin-top: 3px;">Toasted Marcona almonds, whipped ricotta, chili oil.</div>
+                </div>
+                <strong style="white-space: nowrap;">$15</strong>
+              </div>
+
+              <div class="rs-dish">
+                <div>
+                  <strong>Hand-Cut Tagliatelle &amp; Wild Mushroom</strong><span class="rs-tag">V</span>
+                  <div style="font-size: 13px; color: #57534E; margin-top: 3px;">Chanterelles, thyme butter, 24-month Parmigiano.</div>
+                </div>
+                <strong style="white-space: nowrap;">$27</strong>
+              </div>
+
+              <div class="rs-dish">
+                <div>
+                  <strong>Wood-Roasted Sea Bass</strong><span class="rs-tag">GF</span>
+                  <div style="font-size: 13px; color: #57534E; margin-top: 3px;">Fennel pollen, saffron potatoes, Castelvetrano olives.</div>
+                </div>
+                <strong style="white-space: nowrap;">$36</strong>
+              </div>
+
+              <div class="rs-dish">
+                <div>
+                  <strong>Dry-Aged Strip Steak (12 oz)</strong><span class="rs-tag">GF</span>
+                  <div style="font-size: 13px; color: #57534E; margin-top: 3px;">Herb compound butter, roasted shallots, crisp fingerlings.</div>
+                </div>
+                <strong style="white-space: nowrap;">$48</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="hours-parking" class="rs-section">
+          <div class="rs-inner demo-pad">
+            <div class="rs-kicker">Instant Practical Signals</div>
+            <div class="rs-menu-grid demo-grid-2">
+              <div class="rs-info-box">
+                <strong style="display: block; margin-bottom: 6px;">Parking &amp; Accessibility</strong>
+                <p style="margin: 0; font-size: 14px; color: #44403C;">Complimentary rear lot after 5:00 PM, step-free main entrance, accessible patio seating, and high-contrast printed menus on request.</p>
+              </div>
+              <div class="rs-info-box">
+                <strong style="display: block; margin-bottom: 6px;">Local SEO &amp; GEO Schema</strong>
+                <p style="margin: 0; font-size: 14px; color: #44403C;">Engineered with structured <code>Restaurant</code> &amp; <code>Menu</code> schema so diners asking AI assistants for gluten-free or patio dining find you first.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="reserve" class="rs-section rs-section--white">
+          <div class="rs-inner demo-pad">
+            <div class="rs-kicker">One-Tap Reservation Sample</div>
+            <h2 style="margin: 0 0 18px; font-family: Georgia, serif; font-size: 1.75rem;">Reserve Your Table</h2>
+            <form class="rs-form-grid" data-demo-sample-form>
+              <div class="rs-form-grid rs-form-grid--3 demo-grid-3">
+                <div class="rs-field">
+                  <label for="rs-party">Party Size</label>
+                  <select id="rs-party">
+                    <option>2 Guests</option>
+                    <option>4 Guests</option>
+                    <option>6+ Private Table</option>
+                  </select>
+                </div>
+                <div class="rs-field">
+                  <label for="rs-time">Preferred Time</label>
+                  <select id="rs-time">
+                    <option>6:00 PM</option>
+                    <option>7:15 PM</option>
+                    <option>8:30 PM</option>
+                  </select>
+                </div>
+                <div class="rs-field">
+                  <label for="rs-name">Guest Name</label>
+                  <input id="rs-name" type="text" placeholder="Alex Rivera" required>
+                </div>
+              </div>
+              <div>
+                <button class="rs-btn" type="submit">Preview Table Reservation</button>
+              </div>
+              <div class="rs-note" data-demo-sample-note tabindex="-1" hidden>
+                <strong>Interactive Demo Preview:</strong> This hospitality demo pairs accessible HTML menus with direct reservation UX. <a href="/contact/?demo=restaurant" style="color: #8C3B2B; font-weight: 700;">Request this layout for your restaurant &rarr;</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="demo-footnote">
+        Unbranded industry demonstration engineered by <a href="/work/">Blueprint Of Art (BOA)</a> &middot; <a href="/contact/?demo=restaurant">Request a tailored Restaurant demo &rarr;</a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/demos/assets/demo-shell.js" defer></script>
+</body>
+</html>

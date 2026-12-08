@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Veterinary &amp; Specialty Clinic Demo | Blueprint Of Art Showcase</title>
+  <meta name="description" content="Unbranded interactive web design demonstration for a veterinary hospital featuring calm visual hierarchy, urgent care triage cues, and WCAG 2.1 AA appointment intake.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/demos/assets/demo-shell.css">
+  <style>
+    .vc-wrap {
+      background: #FBF9F5;
+      color: #24332C;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.62;
+    }
+    .vc-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .vc-header {
+      background: #FFFFFF;
+      border-bottom: 1px solid #E5DFD5;
+    }
+    .vc-header__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .vc-brand {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #1F4A3D;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .vc-nav {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+    }
+    .vc-nav a {
+      color: #3D5248;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .vc-nav a:hover {
+      color: #1F4A3D;
+      text-decoration: underline;
+    }
+    .vc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      background: #A84B2B;
+      border: 1.5px solid #A84B2B;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .vc-btn:hover {
+      background: #87391E;
+      border-color: #87391E;
+    }
+    .vc-btn--sage {
+      background: #1F4A3D;
+      border-color: #1F4A3D;
+    }
+    .vc-btn--sage:hover {
+      background: #16362C;
+    }
+    .vc-hero {
+      padding: 52px 0;
+    }
+    .vc-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .vc-hero-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .vc-pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      background: #E2EFE9;
+      color: #1F4A3D;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .vc-hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.9rem, 3.5vw, 2.65rem);
+      line-height: 1.18;
+      color: #1A3B31;
+    }
+    .vc-photo {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid #E5DFD5;
+    }
+    .vc-triage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    @media (min-width: 560px) {
+      .vc-triage-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .vc-triage-card {
+      padding: 16px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid #E5DFD5;
+    }
+    .vc-section {
+      padding: 48px 0;
+      border-top: 1px solid #E5DFD5;
+    }
+    .vc-section--white {
+      background: #FFFFFF;
+    }
+    .vc-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 780px) {
+      .vc-grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .vc-card {
+      padding: 22px;
+      border-radius: 10px;
+      background: #FBF9F5;
+      border: 1px solid #E5DFD5;
+    }
+    .vc-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: #1F4A3D;
+    }
+    .vc-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #3D5248;
+    }
+    .vc-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 680px;
+    }
+    @media (min-width: 640px) {
+      .vc-form-grid--2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .vc-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #1F4A3D;
+      margin-bottom: 6px;
+    }
+    .vc-field input,
+    .vc-field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #9EB3A8;
+      border-radius: 8px;
+      background: #FFFFFF;
+      font-size: 14px;
+    }
+    .vc-note {
+      padding: 14px;
+      border-radius: 8px;
+      background: #E2EFE9;
+      border-left: 4px solid #1F4A3D;
+      font-size: 14px;
+      color: #1A3B31;
+    }
+  </style>
+</head>
+<body>
+  <a class="demo-skip" href="#demo-main">Skip to demo content</a>
+
+  <header class="demo-bar" role="banner" aria-label="Demo preview controls">
+    <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
+    <div class="demo-bar__center">
+      <span class="demo-bar__tag">Demo · Vet Clinic</span>
+      <div class="demo-bar__switch" role="group" aria-label="Preview viewport">
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
+      </div>
+    </div>
+    <a class="demo-bar__cta" href="/contact/?demo=vet-clinic">Request Similar Demo</a>
+  </header>
+
+  <div class="demo-stage">
+    <div class="demo-canvas vc-wrap">
+      <div class="vc-header">
+        <div class="vc-inner demo-pad vc-header__row">
+          <a class="vc-brand" href="#demo-main">Companion Animal Hospital · Sample</a>
+          <nav class="vc-nav demo-nav-links" aria-label="Sample clinic navigation">
+            <a href="#care-tracks">Wellness &amp; Vaccines</a>
+            <a href="#care-tracks">Urgent Care</a>
+            <a href="#book-visit">New Pet Forms</a>
+          </nav>
+          <a class="vc-btn" href="#book-visit">Book Pet Visit</a>
+        </div>
+      </div>
+
+      <main id="demo-main">
+        <section class="vc-hero">
+          <div class="vc-inner demo-pad">
+            <div class="vc-hero-grid demo-hero-grid">
+              <div>
+                <span class="vc-pill">Fear-Free Certified Approach</span>
+                <h1 class="demo-hero-title">Gentle Care for Every Wag, Purr, and Milestone.</h1>
+                <p style="margin: 0; font-size: 15px; color: #3D5248;">Designed to calm anxious pet parents immediately: warm earth-and-sage tones, clear separation between Routine Wellness and Same-Day Urgent Care, transparent first-visit checklists, and mobile-friendly appointment requests.</p>
+
+                <div class="vc-triage-grid demo-grid-2">
+                  <div class="vc-triage-card">
+                    <strong style="display: block; color: #1F4A3D; margin-bottom: 4px;">Routine Wellness</strong>
+                    <span style="font-size: 13px; color: #4A5D54;">Annual exams, dental prophylaxis &amp; core vaccines</span>
+                  </div>
+                  <div class="vc-triage-card" style="border-left: 4px solid #A84B2B;">
+                    <strong style="display: block; color: #A84B2B; margin-bottom: 4px;">Urgent Care Triage</strong>
+                    <span style="font-size: 13px; color: #4A5D54;">Same-day sick visits &amp; direct nurse triage line</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <img class="vc-photo" src="/demos/assets/vet-clinic-hero.jpg" alt="Warm modern veterinary clinic reception demonstration" width="1376" height="768">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="care-tracks" class="vc-section vc-section--white">
+          <div class="vc-inner demo-pad">
+            <span class="vc-pill">Frictionless Care Navigation</span>
+            <h2 style="margin: 0 0 24px; color: #1A3B31; font-size: 1.75rem;">Clear Expectations Before You Arrive</h2>
+            <div class="vc-grid-3 demo-grid-3">
+              <article class="vc-card">
+                <h3>Preventive Wellness Plans</h3>
+                <p>Puppy, kitten, and senior diagnostic checklists written in accessible HTML — no unreadable PDF brochures.</p>
+              </article>
+              <article class="vc-card">
+                <h3>Same-Day Urgent Care</h3>
+                <p>Clear symptom guidance helping worried owners immediately decide between same-day clinic triage and 24-hour ER care.</p>
+              </article>
+              <article class="vc-card">
+                <h3>First-Visit Checklist</h3>
+                <p>Prior vaccine upload notes, parking directions, separate cat/dog waiting lobbies, and upfront exam fee transparency.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="book-visit" class="vc-section">
+          <div class="vc-inner demo-pad">
+            <span class="vc-pill">Accessible Mobile Intake</span>
+            <h2 style="margin: 0 0 18px; color: #1A3B31; font-size: 1.75rem;">Request an Appointment</h2>
+            <form class="vc-form-grid" data-demo-sample-form>
+              <div class="vc-form-grid vc-form-grid--2 demo-grid-2">
+                <div class="vc-field">
+                  <label for="vc-pet">Pet Name &amp; Species</label>
+                  <input id="vc-pet" type="text" placeholder="Milo (Golden Retriever)" required>
+                </div>
+                <div class="vc-field">
+                  <label for="vc-type">Visit Urgency</label>
+                  <select id="vc-type">
+                    <option>Routine Wellness / Vaccines</option>
+                    <option>Same-Day Urgent Care Triage</option>
+                    <option>Dental / Diagnostics</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <button class="vc-btn vc-btn--sage" type="submit">Preview Appointment Request</button>
+              </div>
+              <div class="vc-note" data-demo-sample-note tabindex="-1" hidden>
+                <strong>Interactive Demo Preview:</strong> This sample clinic form demonstrates clear urgent-care routing and mobile-first accessibility. <a href="/contact/?demo=vet-clinic" style="color: #1F4A3D; font-weight: 700;">Request this layout for your practice &rarr;</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="demo-footnote">
+        Unbranded industry demonstration engineered by <a href="/work/">Blueprint Of Art (BOA)</a> &middot; <a href="/contact/?demo=vet-clinic">Request a tailored Vet Clinic demo &rarr;</a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/demos/assets/demo-shell.js" defer></script>
+</body>
+</html>

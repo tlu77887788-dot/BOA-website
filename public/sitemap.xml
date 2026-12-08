@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home -->
+  <url>
+    <loc>https://blueprintofart.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Government & Special Districts -->
+  <url>
+    <loc>https://blueprintofart.com/government</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/government"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/government"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/government"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/government"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Services -->
+  <url>
+    <loc>https://blueprintofart.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/services"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/services"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/services"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Pricing -->
+  <url>
+    <loc>https://blueprintofart.com/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/pricing"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/pricing"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/pricing"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Work / Portfolio Showcase -->
+  <url>
+    <loc>https://blueprintofart.com/work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/work"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/work"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/work"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- FAQ -->
+  <url>
+    <loc>https://blueprintofart.com/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blueprintofart.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/faq"/>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Insights Hub -->
+  <url>
+    <loc>https://blueprintofart.com/insights</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Accessibility Statement & Self-Audit -->
+  <url>
+    <loc>https://blueprintofart.com/accessibility</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- About & Contact -->
+  <url>
+    <loc>https://blueprintofart.com/about</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://blueprintofart.com/contact</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Spanish & Simplified Chinese Mirrors -->
+  <url><loc>https://blueprintofart.com/es/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://blueprintofart.com/es/government</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/es/services</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/es/pricing</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/es/faq</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/zh/</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://blueprintofart.com/zh/government</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/zh/services</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/zh/pricing</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+  <url><loc>https://blueprintofart.com/zh/faq</loc><lastmod>2026-12-08</lastmod><priority>0.75</priority></url>
+
+</urlset>

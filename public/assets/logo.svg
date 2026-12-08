@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Blueprint Of Art (BOA) Emblem">
+  <title>Blueprint Of Art (BOA)</title>
+  <!-- Architectural squircle base inspired by BOA central O emblem -->
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#002757"/>
+  <!-- Secondary steel-blue structural facet -->
+  <path d="M36 38 L58 46 C55.6 54.1 48.2 60 39.2 60 L34 60 L27 49 Z" fill="#0C4A7E"/>
+  <!-- Crisp architectural upward-right prism cutout -->
+  <polygon points="15,44 26,25 40,8 41,38 27,49 21,39" fill="#FFFFFF"/>
+  <!-- Precision drafting crimson accent mark -->
+  <rect x="10" y="10" width="8" height="3" rx="1" fill="#A61B1C"/>
+  <rect x="10" y="10" width="3" height="8" rx="1" fill="#A61B1C"/>
+</svg>

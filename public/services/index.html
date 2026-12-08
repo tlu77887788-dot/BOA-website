@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; 4-in-1 Web Engineering Standards | Blueprint Of Art</title>
+  <meta name="description" content="Explore BOA's 4-in-1 web engineering program: static-first Cloudflare architecture, code-level WCAG 2.1 AA remediation vs overlays, GEO AI-search visibility, and documented monthly executive reports.">
+  <link rel="canonical" href="https://blueprintofart.com/services">
+  <link rel="alternate" hreflang="en" href="https://blueprintofart.com/services">
+  <link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/services">
+  <link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/services">
+  <link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/services">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blueprint Of Art (BOA)">
+  <meta property="og:title" content="Services &amp; 4-in-1 Web Engineering Standards | Blueprint Of Art">
+  <meta property="og:description" content="Static-first Cloudflare architecture, code-level WCAG 2.1 AA remediation vs overlays, GEO AI-search visibility, and documented monthly executive reports.">
+  <meta property="og:url" content="https://blueprintofart.com/services">
+  <meta property="og:image" content="https://blueprintofart.com/assets/boa-logo.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://blueprintofart.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services & Engineering Standards",
+            "item": "https://blueprintofart.com/services"
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://blueprintofart.com/services#program",
+        "name": "BOA 4-in-1 Web Engineering, ADA WCAG 2.1 AA & GEO Program",
+        "provider": {
+          "@type": "Organization",
+          "@id": "https://blueprintofart.com/#organization",
+          "name": "Blueprint Of Art",
+          "url": "https://blueprintofart.com/"
+        },
+        "areaServed": "United States",
+        "serviceType": [
+          "Static-First Website Engineering",
+          "Code-Level WCAG 2.1 AA Remediation",
+          "Generative Engine Optimization (GEO)",
+          "Monthly Executive Reporting & Audit Logging"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .report-mock {
+      border: 1px solid var(--boa-navy);
+      border-radius: var(--radius-sm);
+      background: var(--boa-surface);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .report-mock__head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      padding: var(--space-4) var(--space-5);
+      background: var(--boa-navy);
+      color: #FFFFFF;
+    }
+    .report-mock__body {
+      padding: var(--space-5);
+    }
+    .report-kpi-grid {
+      display: grid;
+      gap: var(--space-4);
+      grid-template-columns: 1fr;
+      margin-bottom: var(--space-5);
+    }
+    @media (min-width: 720px) {
+      .report-kpi-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .report-kpi {
+      padding: var(--space-4);
+      border: 1px solid var(--boa-border);
+      background: var(--boa-surface-alt);
+      border-radius: var(--radius-sm);
+    }
+    .report-kpi__num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--boa-navy);
+      margin-bottom: 0.25rem;
+    }
+    .report-kpi__lbl {
+      font-size: var(--text-xs);
+      color: var(--boa-ink-muted);
+    }
+    .status-pass {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: var(--radius-pill);
+      background: var(--boa-success-bg);
+      border: 1px solid var(--boa-success-border);
+      color: var(--boa-success);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="/" aria-label="Blueprint Of Art (BOA) Home">
+        <img class="site-brand__logo" src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="160" height="80">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            <span>Services</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Commercial Websites</span><span class="nav-dropdown__desc">Fast static architecture &amp; monthly care</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">ADA WCAG 2.1 AA</span><span class="nav-dropdown__desc">Code-level remediation, zero overlays</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">AI Search (GEO)</span><span class="nav-dropdown__desc">JSON-LD graphs &amp; /llms.txt citations</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Monthly Reporting</span><span class="nav-dropdown__desc">Verified traffic, leads &amp; audit logs</span></a>
+          </div>
+        </div>
+
+        <a class="site-nav__link" href="/work">Industries</a>
+        <a class="site-nav__link" href="/government">Government</a>
+        <a class="site-nav__link" href="/pricing">Pricing</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            <span>About</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/about" role="menuitem"><span class="nav-dropdown__title">About BOA</span><span class="nav-dropdown__desc">100% ownership &amp; edge security</span></a>
+            <a class="nav-dropdown__item" href="/faq" role="menuitem"><span class="nav-dropdown__title">FAQ Center</span><span class="nav-dropdown__desc">16 direct answers before you commit</span></a>
+            <a class="nav-dropdown__item" href="/insights" role="menuitem"><span class="nav-dropdown__title">Insights</span><span class="nav-dropdown__desc">ADA Title II &amp; GEO practical guides</span></a>
+            <a class="nav-dropdown__item" href="/accessibility" role="menuitem"><span class="nav-dropdown__title">Public WCAG Audit</span><span class="nav-dropdown__desc">Our own live compliance log</span></a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang-switch" role="navigation" aria-label="Language switcher">
+          <a class="lang-switch__link" href="/services" hreflang="en" data-locale="en" aria-current="page">EN</a>
+          <span aria-hidden="true" style="color: var(--boa-border-strong); font-size: 0.75rem;">&middot;</span>
+          <a class="lang-switch__link" href="/es/services" hreflang="es" data-locale="es">ES</a>
+          <span aria-hidden="true" style="color: var(--boa-border-strong); font-size: 0.75rem;">&middot;</span>
+          <a class="lang-switch__link" href="/zh/services" hreflang="zh-Hans" data-locale="zh">中文</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+      </div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-nav" data-mobile-nav hidden>
+      <div class="container">
+        <nav aria-label="Mobile primary">
+          <ul class="mobile-nav__list">
+            <li><a class="mobile-nav__link" href="/services">Services</a></li>
+            <li><a class="mobile-nav__link" href="/work">Industries</a></li>
+            <li><a class="mobile-nav__link" href="/government">Government</a></li>
+            <li><a class="mobile-nav__link" href="/pricing">Pricing</a></li>
+            <li><a class="mobile-nav__link" href="/about">About BOA</a></li>
+            <li><a class="mobile-nav__link" href="/faq">FAQ</a></li>
+            <li><a class="mobile-nav__link" href="/insights">Insights</a></li>
+            <li><a class="mobile-nav__link" href="/accessibility">Public WCAG Audit</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav__footer">
+          <div class="lang-switch" role="navigation" aria-label="Mobile language switcher">
+            <a class="lang-switch__link" href="/services" hreflang="en" data-locale="en" aria-current="page">EN</a>
+            <a class="lang-switch__link" href="/es/services" hreflang="es" data-locale="es">ES</a>
+            <a class="lang-switch__link" href="/zh/services" hreflang="zh-Hans" data-locale="zh">中文</a>
+          </div>
+          <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb__list">
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Services &amp; Engineering Standards</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="section section--blueprint hero">
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow">4-IN-1 WEB &amp; COMPLIANCE ENGINEERING</span>
+          <h1>Documented Engineering Across Four Verifiable Layers.</h1>
+          <p class="lead">Most agencies deliver an unmaintained template and walk away. Blueprint Of Art (BOA) delivers static-first architecture, code-level WCAG 2.1 AA accessibility, AI-search visibility (GEO), and dated monthly proof — all under 100% client ownership.</p>
+          <div class="btn-group hero__actions">
+            <a class="btn btn-primary" href="/contact">Request a Free Technical Scope</a>
+            <a class="btn btn-outline" href="/pricing">Compare Commercial &amp; Gov Plans</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-in-1 Engineering Breakdown -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">ENGINEERING DELIVERABLES</span>
+          <h2>Inside the BOA 4-in-1 Program</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card--accent-top">
+            <span class="spec-index">LAYER 01 · ARCHITECTURE &amp; EDGE SECURITY</span>
+            <h3>Static-First Cloudflare Architecture</h3>
+            <p>We compile clean semantic HTML and modular CSS deployed directly on Cloudflare Pages' global edge network — eliminating vulnerable WordPress plugin stacks and slow database queries.</p>
+            <ul class="check-list" style="margin-top: var(--space-3); margin-bottom: 0;">
+              <li>Sub-second Time to First Byte (TTFB) &amp; automated SSL</li>
+              <li>Zero proprietary page-builder lock-in; exportable source files</li>
+              <li>Scheduled routine content updates &amp; uptime monitoring</li>
+            </ul>
+          </article>
+
+          <article class="card card--red-top">
+            <span class="spec-index">LAYER 02 · ADA WCAG 2.1 AA COMPLIANCE</span>
+            <h3>Code-Level Accessibility Remediation</h3>
+            <p>We audit and repair templates, landmarks, keyboard focus order, form labels, color contrast, and public documents directly in source code — creating a dated compliance evidence chain.</p>
+            <ul class="check-list" style="margin-top: var(--space-3); margin-bottom: 0;">
+              <li>Automated + manual keyboard &amp; screen-reader verification</li>
+              <li>Dated remediation logs &amp; recurring scheduled re-audits</li>
+              <li>Aligned with DOJ ADA Title II &amp; Title III WCAG 2.1 AA standards</li>
+            </ul>
+          </article>
+
+          <article class="card card--accent-top">
+            <span class="spec-index">LAYER 03 · GEO (AI-SEARCH VISIBILITY)</span>
+            <h3>Structured Entity &amp; AI Citation Stack</h3>
+            <p>We engineer your pages so both Google Search and AI answer engines (ChatGPT, Perplexity, Claude, Google AI Overviews) accurately extract, verify, and cite your services.</p>
+            <ul class="check-list" style="margin-top: var(--space-3); margin-bottom: 0;">
+              <li>Interconnected JSON-LD graphs (<code>Organization</code>, <code>Service</code>, <code>FAQPage</code>)</li>
+              <li>Root-level <code>/llms.txt</code> machine-readable index &amp; clean <code>robots.txt</code></li>
+              <li>Answer-first Q&amp;A copy &amp; monthly AI citation tracking (Pro &amp; Super)</li>
+            </ul>
+          </article>
+
+          <article class="card card--accent-top">
+            <span class="spec-index">LAYER 04 · MONTHLY EXECUTIVE PROOF</span>
+            <h3>Monthly Data, Lead &amp; Audit Reporting</h3>
+            <p>Every month you receive a plain-English executive packet proving your site is fast, compliant, receiving inquiries properly, and building organic &amp; AI visibility.</p>
+            <ul class="check-list" style="margin-top: var(--space-3); margin-bottom: 0;">
+              <li>Verified inquiry form delivery &amp; routing checks</li>
+              <li>Traffic, inquiry trends, and accessibility scan status</li>
+              <li>Timestamped statutory publish ledger for Special Districts</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code-Level Remediation vs Overlay Widgets -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">ACCESSIBILITY ENGINEERING COMPARISON</span>
+          <h2>Code-Level WCAG 2.1 AA Remediation vs. JavaScript Overlay Widgets</h2>
+          <p>Overlay toolbars sit on top of broken code without fixing underlying HTML, ARIA semantics, or PDF tags. Here is the engineering difference.</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Code-level remediation versus overlay widgets comparison" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Technical Dimension</th>
+                <th scope="col">JavaScript Overlay Widget ($49/mo)</th>
+                <th scope="col" class="is-boa">BOA Code-Level Remediation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Underlying HTML &amp; Landmarks</th>
+                <td>Leaves broken headings, missing <code>&lt;main&gt;</code>/<code>&lt;nav&gt;</code>, and div-soup untouched</td>
+                <td class="is-boa">Rebuilds semantic HTML5 landmarks, heading hierarchy, and skip-navigation directly in source</td>
+              </tr>
+              <tr>
+                <th scope="row">Keyboard &amp; Screen-Reader UX</th>
+                <td>Often conflicts with NVDA, JAWS, and VoiceOver; focus traps remain broken</td>
+                <td class="is-boa">Full <code>Tab</code> / <code>Enter</code> / <code>Esc</code> / arrow-key support with high-contrast 3px focus indicators</td>
+              </tr>
+              <tr>
+                <th scope="row">PDF &amp; Statutory Documents</th>
+                <td>Cannot remediate untagged board agendas, minutes, budgets, or menus</td>
+                <td class="is-boa">Converts newly issued documents to accessible HTML or tagged PDF/UA before posting</td>
+              </tr>
+              <tr>
+                <th scope="row">DOJ &amp; Audit Evidence Chain</th>
+                <td>Provides no verifiable engineering trail; frequently cited in ADA demand letters</td>
+                <td class="is-boa">Delivers dated remediation logs, recurring scan snapshots, and a public self-audit log</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Anonymized Monthly Report Sample Card -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TRANSPARENT MONTHLY DELIVERABLE</span>
+          <h2>Sample Monthly Engineering &amp; AI Citation Report (Anonymized)</h2>
+          <p>Every Pro and Super client receives a concise, board-ready monthly ledger like the sanitized sample below — no vanity fluff, only verifiable checks.</p>
+        </div>
+
+        <article class="report-mock" aria-label="Anonymized sample monthly audit and AI citation report">
+          <div class="report-mock__head">
+            <div>
+              <span class="mono-label" style="color: #93C5FD;">BOA MONTHLY EXECUTIVE LEDGER · SANITIZED SAMPLE</span>
+              <h3 style="color: #FFFFFF; margin: 0.25rem 0 0; font-size: var(--text-lg);">Client: Regional Specialty Practice (Pro 4-in-1 Tier)</h3>
+            </div>
+            <span class="mono-label" style="color: #E2E8F0;">REPORT CYCLE: NOVEMBER 2026</span>
+          </div>
+
+          <div class="report-mock__body">
+            <div class="report-kpi-grid">
+              <div class="report-kpi">
+                <span class="report-kpi__num tabular-nums">100 / 100</span>
+                <span class="report-kpi__lbl">Lighthouse Accessibility (WCAG 2.1 AA)</span>
+              </div>
+              <div class="report-kpi">
+                <span class="report-kpi__num tabular-nums">99.99%</span>
+                <span class="report-kpi__lbl">Cloudflare Edge Uptime · 0.34s LCP</span>
+              </div>
+              <div class="report-kpi">
+                <span class="report-kpi__num tabular-nums">4 / 4</span>
+                <span class="report-kpi__lbl">AI Engines Citing Brand (GPT/Perplexity/AI)</span>
+              </div>
+              <div class="report-kpi">
+                <span class="report-kpi__num tabular-nums">38</span>
+                <span class="report-kpi__lbl">Verified Form Inquiries (Routing Tested)</span>
+              </div>
+            </div>
+
+            <div class="table-wrap" role="region" aria-label="Sample monthly audit check log" tabindex="0">
+              <table class="compare-table" style="min-width: 560px;">
+                <thead>
+                  <tr>
+                    <th scope="col">Monthly Verification Check</th>
+                    <th scope="col">Evidence Recorded</th>
+                    <th scope="col">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">WCAG 2.1 AA Automated + Keyboard Audit</th>
+                    <td>0 contrast failures, 0 missing alt attributes, skip-link &amp; form labels verified</td>
+                    <td><span class="status-pass">PASS</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">JSON-LD &amp; /llms.txt Validation</th>
+                    <td>Organization, Service &amp; FAQPage schemas valid; /llms.txt returning HTTP 200</td>
+                    <td><span class="status-pass">PASS</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">AI Citation Monitoring Snapshot</th>
+                    <td>Accurate service scope &amp; hours cited in ChatGPT Search, Perplexity, and Google AI Overviews</td>
+                    <td><span class="status-pass">VERIFIED</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Lead Form End-to-End Routing Test</th>
+                    <td>Test submission delivered to client inbox in &lt;4 seconds; zero dropped leads</td>
+                    <td><span class="status-pass">VERIFIED</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--navy">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Want a Baseline Audit of Your Current Website?</h2>
+            <p class="lead">Send us your domain. We include a high-level WCAG 2.1 AA and AI-search readiness snapshot alongside your written proposal.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="/contact">Request Free Readiness Check</a>
+            <a class="btn btn-outline-light" href="/accessibility">See BOA's Own Audit Log</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__logo-badge" href="/" aria-label="Blueprint Of Art (BOA) Home">
+            <img src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="144" height="72">
+          </a>
+          <p style="font-size: var(--text-sm); color: #CBD5E1; max-width: 34ch;">Web engineering, code-level WCAG 2.1 AA accessibility compliance, GEO AI-search visibility, and statutory managed document publishing for U.S. businesses and special districts.</p>
+          <ul class="site-footer__list" style="margin-top: var(--space-4);">
+            <li><a href="mailto:hello@blueprintofart.com">Sales &amp; Demos: hello@blueprintofart.com</a></li>
+            <li><a href="mailto:support@blueprintofart.com">Support &amp; Publishing: support@blueprintofart.com</a></li>
+            <li><a href="mailto:billing@blueprintofart.com">Billing &amp; Contracts: billing@blueprintofart.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Core Pages</h2>
+          <ul class="site-footer__list">
+            <li><a href="/services">Services &amp; 4-in-1 Program</a></li>
+            <li><a href="/pricing">Pricing &amp; Estimator</a></li>
+            <li><a href="/work">Portfolio Showcase</a></li>
+            <li><a href="/faq">FAQ Center (16 Questions)</a></li>
+            <li><a href="/insights">Insights &amp; Guides</a></li>
+            <li><a href="/about">About BOA</a></li>
+            <li><a href="/contact">Contact &amp; Free Demo</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Government &amp; Compliance</h2>
+          <ul class="site-footer__list">
+            <li><a href="/government">Special Districts &amp; ADA Title II</a></li>
+            <li><a href="/government#gov-pricing">Super Tier Managed Publishing</a></li>
+            <li><a href="/accessibility">WCAG 2.1 AA Self-Audit Log</a></li>
+            <li><a href="/llms.txt">AI Index (/llms.txt)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Legal &amp; Languages</h2>
+          <ul class="site-footer__list">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/services" hreflang="en">English (US)</a></li>
+            <li><a href="/es/services" hreflang="es">Español</a></li>
+            <li><a href="/zh/services" hreflang="zh-Hans">简体中文</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Blueprint Of Art (BOA). All rights reserved. 100% Client-Owned Web Engineering.</span>
+        <div class="a11y-tools" role="group" aria-label="Reading accessibility controls">
+          <button class="a11y-btn" type="button" data-a11y-toggle="text-lg" aria-pressed="false">Text Size +</button>
+          <button class="a11y-btn" type="button" data-a11y-toggle="high-contrast" aria-pressed="false">High Contrast</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site-config.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Litigation &amp; Counsel Law Firm Demo | Blueprint Of Art Showcase</title>
+  <meta name="description" content="Unbranded interactive web design demonstration for a U.S. law firm featuring 3-second practice-area routing, bar admission clarity, and WCAG 2.1 AA intake.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/demos/assets/demo-shell.css">
+  <style>
+    .lf-wrap {
+      background: #FFFFFF;
+      color: #1A202C;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    .lf-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .lf-header {
+      background: #0F1E36;
+      color: #FFFFFF;
+    }
+    .lf-header__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .lf-brand {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .lf-nav {
+      display: flex;
+      gap: 22px;
+      font-size: 13px;
+    }
+    .lf-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+    }
+    .lf-nav a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .lf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      background: #8B2635;
+      color: #FFFFFF;
+      border: 1.5px solid #8B2635;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .lf-btn:hover {
+      background: #6D1C28;
+      border-color: #6D1C28;
+    }
+    .lf-btn--outline {
+      background: #FFFFFF;
+      color: #0F1E36;
+      border-color: #0F1E36;
+    }
+    .lf-btn--outline:hover {
+      background: #EEF2F7;
+    }
+    .lf-hero {
+      background: #F4F6F9;
+      border-bottom: 1px solid #CBD5E1;
+      padding: 52px 0;
+    }
+    .lf-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .lf-hero-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .lf-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8B2635;
+      margin-bottom: 12px;
+    }
+    .lf-hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.9rem, 3.4vw, 2.65rem);
+      line-height: 1.15;
+      color: #0F1E36;
+    }
+    .lf-photo {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #CBD5E1;
+    }
+    .lf-section {
+      padding: 48px 0;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .lf-grid-4 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 680px) {
+      .lf-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 960px) {
+      .lf-grid-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .lf-card {
+      padding: 20px;
+      border: 1px solid #CBD5E1;
+      border-top: 3px solid #0F1E36;
+      border-radius: 4px;
+      background: #FFFFFF;
+    }
+    .lf-card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #0F1E36;
+    }
+    .lf-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #475569;
+    }
+    .lf-bar-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding: 22px;
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+    }
+    @media (min-width: 720px) {
+      .lf-bar-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .lf-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 720px;
+    }
+    @media (min-width: 640px) {
+      .lf-form-grid--2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .lf-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #0F1E36;
+      margin-bottom: 6px;
+    }
+    .lf-field input,
+    .lf-field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #94A3B8;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .lf-note {
+      padding: 14px;
+      background: #EEF2F7;
+      border-left: 4px solid #0F1E36;
+      font-size: 14px;
+      color: #0F1E36;
+    }
+  </style>
+</head>
+<body>
+  <a class="demo-skip" href="#demo-main">Skip to demo content</a>
+
+  <header class="demo-bar" role="banner" aria-label="Demo preview controls">
+    <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
+    <div class="demo-bar__center">
+      <span class="demo-bar__tag">Demo · Law Firm</span>
+      <div class="demo-bar__switch" role="group" aria-label="Preview viewport">
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
+      </div>
+    </div>
+    <a class="demo-bar__cta" href="/contact/?demo=law-firm">Request Similar Demo</a>
+  </header>
+
+  <div class="demo-stage">
+    <div class="demo-canvas lf-wrap">
+      <div class="lf-header">
+        <div class="lf-inner demo-pad lf-header__row">
+          <a class="lf-brand" href="#demo-main">Counsel &amp; Litigation Partners · Sample</a>
+          <nav class="lf-nav demo-nav-links" aria-label="Sample law firm navigation">
+            <a href="#practice-areas">Practice Areas</a>
+            <a href="#admissions">Bar Admissions</a>
+            <a href="#case-intake">Case Intake</a>
+          </nav>
+          <a class="lf-btn" href="#case-intake">Request Case Evaluation</a>
+        </div>
+      </div>
+
+      <main id="demo-main">
+        <section class="lf-hero">
+          <div class="lf-inner demo-pad">
+            <div class="lf-hero-grid demo-hero-grid">
+              <div>
+                <div class="lf-kicker">Practical · Structured · Jurisdiction-Ready</div>
+                <h1 class="demo-hero-title">Clear Legal Guidance. Direct Case Evaluation.</h1>
+                <p style="margin: 0 0 22px; color: #334155; font-size: 15px;">Built for maximum utility: clients find their exact practice area within 3 seconds, verify state bar admissions and office hours immediately, and complete a structured conflict-check intake form.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                  <a class="lf-btn" href="#case-intake">Request Case Evaluation</a>
+                  <a class="lf-btn lf-btn--outline" href="#practice-areas">View Practice Areas</a>
+                </div>
+              </div>
+              <div>
+                <img class="lf-photo" src="/demos/assets/law-firm-hero.jpg" alt="Modern American law firm conference room demonstration" width="1376" height="768">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="practice-areas" class="lf-section">
+          <div class="lf-inner demo-pad">
+            <div class="lf-kicker">3-Second Practice Routing</div>
+            <h2 style="margin: 0 0 24px; color: #0F1E36; font-size: 1.75rem;">Core Practice Areas</h2>
+            <div class="lf-grid-4 demo-grid-4">
+              <article class="lf-card">
+                <h3>Business &amp; Corporate</h3>
+                <p>Entity formation, commercial contracts, shareholder disputes, and regulatory filings.</p>
+              </article>
+              <article class="lf-card">
+                <h3>Real Estate &amp; Zoning</h3>
+                <p>Commercial leases, closings, title review, and municipal land-use representation.</p>
+              </article>
+              <article class="lf-card">
+                <h3>Estate &amp; Probate</h3>
+                <p>Wills, revocable trusts, business succession planning, and probate administration.</p>
+              </article>
+              <article class="lf-card">
+                <h3>Bilingual Intake (EN / ES)</h3>
+                <p>Structured Q&amp;A pages and WCAG 2.1 AA intake accessible to English and Spanish clients.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="admissions" class="lf-section">
+          <div class="lf-inner demo-pad">
+            <div class="lf-kicker">Jurisdiction &amp; Credential Clarity</div>
+            <div class="lf-bar-strip demo-grid-3">
+              <div>
+                <strong style="color: #0F1E36; display: block; margin-bottom: 4px;">State &amp; Federal Admissions</strong>
+                <span style="font-size: 14px; color: #475569;">Sample Bar Listings · U.S. District Courts · Appellate Practice</span>
+              </div>
+              <div>
+                <strong style="color: #0F1E36; display: block; margin-bottom: 4px;">Office Hours &amp; Response</strong>
+                <span style="font-size: 14px; color: #475569;">Mon–Fri · 8:30 AM – 5:30 PM · Conflict check within 1 business day</span>
+              </div>
+              <div>
+                <strong style="color: #0F1E36; display: block; margin-bottom: 4px;">ADA &amp; Ethics Ready</strong>
+                <span style="font-size: 14px; color: #475569;">Code-level WCAG 2.1 AA compliance &amp; clear attorney-advertising disclaimer slot</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="case-intake" class="lf-section">
+          <div class="lf-inner demo-pad">
+            <div class="lf-kicker">Structured Conflict-Check Intake</div>
+            <h2 style="margin: 0 0 18px; color: #0F1E36; font-size: 1.75rem;">Request a Preliminary Case Evaluation</h2>
+            <form class="lf-form-grid" data-demo-sample-form>
+              <div class="lf-form-grid lf-form-grid--2 demo-grid-2">
+                <div class="lf-field">
+                  <label for="lf-name">Your Name</label>
+                  <input id="lf-name" type="text" placeholder="Jordan Miller" required>
+                </div>
+                <div class="lf-field">
+                  <label for="lf-area">Matter Category</label>
+                  <select id="lf-area">
+                    <option>Business &amp; Corporate</option>
+                    <option>Real Estate &amp; Zoning</option>
+                    <option>Estate &amp; Probate</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <button class="lf-btn" type="submit">Preview Conflict-Check Submission</button>
+              </div>
+              <div class="lf-note" data-demo-sample-note tabindex="-1" hidden>
+                <strong>Interactive Demo Preview:</strong> This sample legal intake demonstrates clear jurisdiction routing and accessible form structure. <a href="/contact/?demo=law-firm" style="color: #8B2635; font-weight: 700;">Request this layout for your firm &rarr;</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="demo-footnote">
+        Unbranded industry demonstration engineered by <a href="/work/">Blueprint Of Art (BOA)</a> &middot; <a href="/contact/?demo=law-firm">Request a tailored Law Firm demo &rarr;</a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/demos/assets/demo-shell.js" defer></script>
+</body>
+</html>

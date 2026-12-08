@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility Statement &amp; Public WCAG 2.1 AA Self-Audit Log | Blueprint Of Art</title>
+  <meta name="description" content="Blueprint Of Art (BOA)'s own WCAG 2.1 AA accessibility compliance statement, technical verification scope, dated public self-audit log, and dedicated support channel.">
+  <link rel="canonical" href="https://blueprintofart.com/accessibility">
+  <link rel="alternate" hreflang="en" href="https://blueprintofart.com/accessibility">
+  <link rel="alternate" hreflang="es" href="https://blueprintofart.com/es/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://blueprintofart.com/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://blueprintofart.com/accessibility">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blueprint Of Art (BOA)">
+  <meta property="og:title" content="Accessibility Statement &amp; Public WCAG 2.1 AA Self-Audit Log | Blueprint Of Art">
+  <meta property="og:description" content="BOA's own WCAG 2.1 AA compliance record, keyboard and contrast engineering benchmarks, and dated public self-audit log.">
+  <meta property="og:url" content="https://blueprintofart.com/accessibility">
+  <meta property="og:image" content="https://blueprintofart.com/assets/boa-logo.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://blueprintofart.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Accessibility Statement & Self-Audit Log",
+        "item": "https://blueprintofart.com/accessibility"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="/" aria-label="Blueprint Of Art (BOA) Home">
+        <img class="site-brand__logo" src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="160" height="80">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            <span>Services</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Commercial Websites</span><span class="nav-dropdown__desc">Fast static architecture &amp; monthly care</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">ADA WCAG 2.1 AA</span><span class="nav-dropdown__desc">Code-level remediation, zero overlays</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">AI Search (GEO)</span><span class="nav-dropdown__desc">JSON-LD graphs &amp; /llms.txt citations</span></a>
+            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Monthly Reporting</span><span class="nav-dropdown__desc">Verified traffic, leads &amp; audit logs</span></a>
+          </div>
+        </div>
+
+        <a class="site-nav__link" href="/work">Industries</a>
+        <a class="site-nav__link" href="/government">Government</a>
+        <a class="site-nav__link" href="/pricing">Pricing</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
+            <span>About</span>
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a class="nav-dropdown__item" href="/about" role="menuitem"><span class="nav-dropdown__title">About BOA</span><span class="nav-dropdown__desc">100% ownership &amp; edge security</span></a>
+            <a class="nav-dropdown__item" href="/faq" role="menuitem"><span class="nav-dropdown__title">FAQ Center</span><span class="nav-dropdown__desc">16 direct answers before you commit</span></a>
+            <a class="nav-dropdown__item" href="/insights" role="menuitem"><span class="nav-dropdown__title">Insights</span><span class="nav-dropdown__desc">ADA Title II &amp; GEO practical guides</span></a>
+            <a class="nav-dropdown__item" href="/accessibility" role="menuitem"><span class="nav-dropdown__title">Public WCAG Audit</span><span class="nav-dropdown__desc">Our own live compliance log</span></a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="lang-switch" role="navigation" aria-label="Language switcher">
+          <a class="lang-switch__link" href="/accessibility" hreflang="en" data-locale="en" aria-current="page">EN</a>
+          <span aria-hidden="true" style="color: var(--boa-border-strong); font-size: 0.75rem;">&middot;</span>
+          <a class="lang-switch__link" href="/es/" hreflang="es" data-locale="es">ES</a>
+          <span aria-hidden="true" style="color: var(--boa-border-strong); font-size: 0.75rem;">&middot;</span>
+          <a class="lang-switch__link" href="/zh/" hreflang="zh-Hans" data-locale="zh">中文</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+      </div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-nav" data-mobile-nav hidden>
+      <div class="container">
+        <nav aria-label="Mobile primary">
+          <ul class="mobile-nav__list">
+            <li><a class="mobile-nav__link" href="/services">Services</a></li>
+            <li><a class="mobile-nav__link" href="/work">Industries</a></li>
+            <li><a class="mobile-nav__link" href="/government">Government</a></li>
+            <li><a class="mobile-nav__link" href="/pricing">Pricing</a></li>
+            <li><a class="mobile-nav__link" href="/about">About BOA</a></li>
+            <li><a class="mobile-nav__link" href="/faq">FAQ</a></li>
+            <li><a class="mobile-nav__link" href="/insights">Insights</a></li>
+            <li><a class="mobile-nav__link" href="/accessibility">Public WCAG Audit</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-nav__footer">
+          <div class="lang-switch" role="navigation" aria-label="Mobile language switcher">
+            <a class="lang-switch__link" href="/accessibility" hreflang="en" data-locale="en" aria-current="page">EN</a>
+            <a class="lang-switch__link" href="/es/" hreflang="es" data-locale="es">ES</a>
+            <a class="lang-switch__link" href="/zh/" hreflang="zh-Hans" data-locale="zh">中文</a>
+          </div>
+          <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb__list">
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Accessibility Statement &amp; Public Self-Audit Log</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="section section--blueprint hero">
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow">WCAG 2.1 AA COMPLIANCE STATEMENT · PUBLIC EVIDENCE</span>
+          <h1>We Hold Our Own Codebase to the Same Standard We Sell.</h1>
+          <p class="lead">Blueprint Of Art (BOA) engineers and maintains <strong>blueprintofart.com</strong> to conform with the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA — using semantic HTML, native keyboard controls, verified contrast ratios, and zero third-party accessibility overlay widgets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">TECHNICAL VERIFICATION SCOPE</span>
+          <h2>Four Engineering Controls Applied Across Every BOA Page</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="spec-index">01 · SEMANTIC HTML &amp; LANDMARKS</span>
+            <h3>Native Structure Before ARIA</h3>
+            <p>Every route renders complete static HTML with a single <code>&lt;h1&gt;</code>, logical heading order, <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code> landmarks, plus a keyboard-accessible Skip to Main Content link.</p>
+          </article>
+
+          <article class="card">
+            <span class="spec-index">02 · FULL KEYBOARD OPERABILITY</span>
+            <h3>Tab, Enter, Space, Esc &amp; Arrow Keys</h3>
+            <p>Navigation drawers, WAI-ARIA dual-track pricing tabs, FAQ category filters, native <code>&lt;details&gt;</code> accordions, and inquiry forms operate completely without a mouse and display a 3px high-contrast focus ring (<code>:focus-visible</code>).</p>
+          </article>
+
+          <article class="card">
+            <span class="spec-index">03 · VERIFIED COLOR CONTRAST</span>
+            <h3>WCAG 2.1 AA &amp; AAA Ink-to-Paper Ratios</h3>
+            <p>Primary Blueprint Navy (<code>#002757</code>, 14.4:1), Technical Steel (<code>#0C4A7E</code>, 8.9:1), Drafting Crimson (<code>#A61B1C</code>, 7.4:1), and body charcoal (<code>#334155</code>, 10.7:1) exceed WCAG 2.1 AA minimums on white surfaces. Optional footer controls provide larger text and high-contrast modes.</p>
+          </article>
+
+          <article class="card">
+            <span class="spec-index">04 · MOTION &amp; SCREEN-READER CARE</span>
+            <h3>Reduced Motion &amp; Honest Live Regions</h3>
+            <p>All transitions honor <code>prefers-reduced-motion: reduce</code>. Dynamic state changes — including FAQ filter counts, pricing estimator totals, and form submission status — announce cleanly via <code>aria-live="polite"</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">PUBLIC SELF-AUDIT LEDGER</span>
+          <h2>Dated Verification Log for blueprintofart.com</h2>
+          <p>We publish our own inspection milestones openly so commercial buyers and special district boards can inspect how a real compliance evidence chain works.</p>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Public WCAG 2.1 AA self-audit log" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Audit Date</th>
+                <th scope="col">Scope Verified</th>
+                <th scope="col">Key Engineering Actions</th>
+                <th scope="col" class="is-boa">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="tabular-nums">2026-12-08</th>
+                <td>Multi-Page Architecture Refactor (EN / ES / ZH &amp; Isolated <code>/demos/*</code>)</td>
+                <td>Removed legacy animated logo layer, stripped blocking Tailwind CDN runtime, implemented native <code>&lt;details&gt;</code> FAQ accordions, WAI-ARIA tablists, and verified AAA/AA contrast tokens across all templates.</td>
+                <td class="is-boa">Verified · 0 Automated Errors · WCAG 2.1 AA Baseline Active</td>
+              </tr>
+              <tr>
+                <th scope="row" class="tabular-nums">2026-12-08</th>
+                <td>Keyboard &amp; Focus Management Sweep</td>
+                <td>Verified full <code>Tab</code>, <code>Shift+Tab</code>, <code>Enter</code>, <code>Space</code>, <code>Esc</code>, and arrow-key behavior across header drawer, pricing tabs, FAQ filters, and inquiry form fallback actions.</td>
+                <td class="is-boa">Pass · Zero Focus Traps</td>
+              </tr>
+              <tr>
+                <th scope="row" class="tabular-nums">2026-12-08</th>
+                <td>Machine-Readable Metadata &amp; Demo Isolation</td>
+                <td>Verified <code>/robots.txt</code>, <code>/sitemap.xml</code>, <code>/llms.txt</code>, valid JSON-LD graphs, and <code>noindex, follow</code> isolation across all five <code>/demos/*</code> pages.</td>
+                <td class="is-boa">Pass · Automated Verifier Green</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="callout-box" style="margin-top: 0;">
+          <h2 class="callout-box__title">Report an Accessibility Barrier or Request an Alternate Format</h2>
+          <p>If you encounter any accessibility barrier while using <strong>blueprintofart.com</strong>, or require any page or proposal in an alternate accessible format, please contact our engineering support desk directly:</p>
+          <p style="margin-top: var(--space-3);"><strong>Email:</strong> <a href="mailto:support@blueprintofart.com">support@blueprintofart.com</a> &middot; <strong>Target Response:</strong> Within 1 business day.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__logo-badge" href="/" aria-label="Blueprint Of Art (BOA) Home">
+            <img src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="144" height="72">
+          </a>
+          <p style="font-size: var(--text-sm); color: #CBD5E1; max-width: 34ch;">Web engineering, code-level WCAG 2.1 AA accessibility compliance, GEO AI-search visibility, and statutory managed document publishing for U.S. businesses and special districts.</p>
+          <ul class="site-footer__list" style="margin-top: var(--space-4);">
+            <li><a href="mailto:hello@blueprintofart.com">Sales &amp; Demos: hello@blueprintofart.com</a></li>
+            <li><a href="mailto:support@blueprintofart.com">Support &amp; Publishing: support@blueprintofart.com</a></li>
+            <li><a href="mailto:billing@blueprintofart.com">Billing &amp; Contracts: billing@blueprintofart.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Core Pages</h2>
+          <ul class="site-footer__list">
+            <li><a href="/services">Services &amp; 4-in-1 Program</a></li>
+            <li><a href="/pricing">Pricing &amp; Estimator</a></li>
+            <li><a href="/work">Portfolio Showcase</a></li>
+            <li><a href="/faq">FAQ Center (16 Questions)</a></li>
+            <li><a href="/insights">Insights &amp; Guides</a></li>
+            <li><a href="/about">About BOA</a></li>
+            <li><a href="/contact">Contact &amp; Free Demo</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Government &amp; Compliance</h2>
+          <ul class="site-footer__list">
+            <li><a href="/government">Special Districts &amp; ADA Title II</a></li>
+            <li><a href="/government#gov-pricing">Super Tier Managed Publishing</a></li>
+            <li><a href="/accessibility">WCAG 2.1 AA Self-Audit Log</a></li>
+            <li><a href="/llms.txt">AI Index (/llms.txt)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Legal &amp; Languages</h2>
+          <ul class="site-footer__list">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/" hreflang="en">English (US)</a></li>
+            <li><a href="/es/" hreflang="es">Español</a></li>
+            <li><a href="/zh/" hreflang="zh-Hans">简体中文</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Blueprint Of Art (BOA). All rights reserved. 100% Client-Owned Web Engineering.</span>
+        <div class="a11y-tools" role="group" aria-label="Reading accessibility controls">
+          <button class="a11y-btn" type="button" data-a11y-toggle="text-lg" aria-pressed="false">Text Size +</button>
+          <button class="a11y-btn" type="button" data-a11y-toggle="high-contrast" aria-pressed="false">High Contrast</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site-config.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

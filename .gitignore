@@ -1,0 +1,18 @@
+# Legacy backup (read-only local reference, excluded from GitHub)
+docs/legacy-backup/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python cache (for local verification scripts)
+__pycache__/
+*.py[cod]
+
+# Temporary local logs
+*.log

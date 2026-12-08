@@ -1,0 +1,43 @@
+# Blueprint Of Art (BOA)
+
+> Web engineering, WCAG 2.1 AA accessibility compliance, Generative Engine Optimization (GEO), and managed statutory document publishing for U.S. small businesses, special districts, and local government entities.
+
+## Core Positioning
+Blueprint Of Art (BOA) delivers documented, code-level engineering rather than template sites or accessibility overlay widgets. Clients retain 100% ownership of their domain, source code, and content, with full exportability at any time and locked pricing at signing.
+
+## Primary Services (4-in-1 Program)
+1. **Website Engineering & Routine Care**: Fast, responsive, static/edge-hosted websites with ongoing maintenance and monthly updates.
+2. **Code-Level ADA Accessibility (WCAG 2.1 AA)**: Automated and manual audits, source-code remediation, dated remediation logs (evidence chain), and scheduled re-audits aligned with DOJ ADA Title II and Title III benchmarks.
+3. **GEO (AI-Search Visibility)**: Interconnected JSON-LD structured data, `llms.txt`, Q&A semantic architecture, entity consistency, and monthly AI citation monitoring reports.
+4. **Monthly Data Reporting**: Analytics integration, verified inquiry notification routing, and concise monthly executive summaries.
+
+## Special Districts & Local Government Track
+- **Compliance Standard**: Built and maintained to ADA Title II statutory requirements (WCAG 2.1 AA), supporting special districts ahead of the April 26, 2028 federal compliance deadline (and April 2026/2027 milestones where applicable).
+- **Statutory Managed Publishing**: Districts submit source documents (agendas, minutes, budgets, audits, rate schedules); BOA converts newly issued documents to accessible formats (up to 10/month included in Super tier), publishes by statutory deadlines (e.g., Florida §189.069 7-day advance agenda posting), archives records, and maintains an auditable publish log.
+- **Data Boundary**: Client owns all records; private or internal files remain with the district.
+
+## Transparent Pricing Tiers (Locked at Signing)
+- **Basic**: $599 one-time setup + $59/month (3–5 pages, baseline WCAG 2.1 AA scan, analytics, 1 monthly edit).
+- **Plus**: $999 one-time setup + $99/month (6–10 pages, WCAG 2.1 AA code remediation & alt-text log, schema markup, monthly report, up to 3 monthly edits).
+- **Pro (Full 4-in-1)**: $1,999 one-time setup + $199/month (up to 20 pages, EN/ES/ZH multilingual support, full WCAG remediation logs & re-audits, full GEO + AI citation report, AI Q&A assistant up to 1,000 queries/month, up to 5 monthly edits).
+- **Super (Gov / Fully Managed)**: From $4,999 one-time setup + $499/month (multi-department portal, statutory managed publishing up to 10 newly issued accessible documents/month, BYOK API support, historical archive remediation quoted separately).
+
+## Key Pages
+- [Home](https://blueprintofart.com/): Overview of BOA web engineering, accessibility, and GEO services.
+- [For Special Districts & Government](https://blueprintofart.com/government): ADA Title II WCAG 2.1 AA compliance, April 26, 2028 readiness, and statutory document publishing workflow.
+- [Services & Engineering Standards](https://blueprintofart.com/services): Technical breakdown of code-level accessibility remediation vs. overlays, GEO deliverables, and monthly reporting.
+- [Pricing & Cost Estimator](https://blueprintofart.com/pricing): Transparent business and government pricing plans with locked-rate guarantees.
+- [Portfolio Showcase](https://blueprintofart.com/work): Unbranded industry design demonstrations across healthcare, legal, hospitality, and civic portals.
+- [Frequently Asked Questions](https://blueprintofart.com/faq): Detailed answers on domain ownership, ADA Title II deadlines, GEO methodology, and workflow.
+- [Accessibility Statement & Public Audit Log](https://blueprintofart.com/accessibility): BOA's own WCAG 2.1 AA compliance record and audit evidence.
+- [Contact & Free Demo](https://blueprintofart.com/contact): Request a live unbranded demo or written project scope.
+
+## Supported Languages
+- English: https://blueprintofart.com/
+- Español: https://blueprintofart.com/es/
+- 简体中文: https://blueprintofart.com/zh/
+
+## Official Contact
+- General & Sales: hello@blueprintofart.com
+- Support & Statutory Publishing: support@blueprintofart.com
+- Billing & Contracts: billing@blueprintofart.com

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Civic &amp; Special District Portal Demo | Blueprint Of Art Showcase</title>
+  <meta name="description" content="Unbranded interactive ADA Title II WCAG 2.1 AA civic portal demonstration for U.S. special districts featuring a 7-day statutory agenda archive and accessible document ledger.">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/demos/assets/demo-shell.css">
+  <style>
+    .sd-wrap {
+      background: #FFFFFF;
+      color: #1A1A1A;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.62;
+    }
+    .sd-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    .sd-header {
+      background: #002757;
+      color: #FFFFFF;
+    }
+    .sd-header__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .sd-brand {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .sd-nav {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+    }
+    .sd-nav a {
+      color: #E2E8F0;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .sd-nav a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+    .sd-notice {
+      background: #EBF3FA;
+      border-bottom: 1px solid #C6DBEE;
+      padding: 12px 0;
+      font-size: 13px;
+      color: #002757;
+    }
+    .sd-hero {
+      padding: 44px 0;
+      border-bottom: 1px solid #D6E0EC;
+      background: #F8FAFC;
+    }
+    .sd-kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0C4A7E;
+      margin-bottom: 10px;
+    }
+    .sd-hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.8rem, 3.2vw, 2.45rem);
+      line-height: 1.18;
+      color: #002757;
+    }
+    .sd-callout {
+      padding: 16px 18px;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-left: 4px solid #A61B1C;
+      border-radius: 4px;
+      font-size: 14px;
+      color: #1E293B;
+      margin-top: 20px;
+    }
+    .sd-section {
+      padding: 44px 0;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .sd-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 760px) {
+      .sd-grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .sd-card {
+      padding: 20px;
+      border: 1px solid #CBD5E1;
+      border-top: 3px solid #002757;
+      border-radius: 4px;
+      background: #FFFFFF;
+    }
+    .sd-card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #002757;
+    }
+    .sd-card p {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #334155;
+    }
+    .sd-table-wrap {
+      overflow-x: auto;
+      border: 1px solid #CBD5E1;
+      border-radius: 4px;
+    }
+    .sd-table {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+    }
+    .sd-table th,
+    .sd-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .sd-table thead th {
+      background: #F1F5F9;
+      color: #002757;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .sd-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      background: #ECFDF5;
+      border: 1px solid #A7F3D0;
+      color: #0F5132;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .sd-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      background: #002757;
+      color: #FFFFFF;
+      border: 1.5px solid #002757;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .sd-btn:hover {
+      background: #001B3D;
+    }
+    .sd-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      max-width: 680px;
+    }
+    @media (min-width: 640px) {
+      .sd-form-grid--2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .sd-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #002757;
+      margin-bottom: 6px;
+    }
+    .sd-field input,
+    .sd-field select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #64748B;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .sd-note {
+      padding: 14px;
+      background: #EBF3FA;
+      border-left: 4px solid #002757;
+      font-size: 14px;
+      color: #002757;
+    }
+  </style>
+</head>
+<body>
+  <a class="demo-skip" href="#demo-main">Skip to demo content</a>
+
+  <header class="demo-bar" role="banner" aria-label="Demo preview controls">
+    <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
+    <div class="demo-bar__center">
+      <span class="demo-bar__tag">Demo · Special District</span>
+      <div class="demo-bar__switch" role="group" aria-label="Preview viewport">
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
+        <button class="demo-bar__vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
+      </div>
+    </div>
+    <a class="demo-bar__cta" href="/contact/?track=government&amp;demo=special-district">Request Similar Demo</a>
+  </header>
+
+  <div class="demo-stage">
+    <div class="demo-canvas sd-wrap">
+      <div class="sd-header">
+        <div class="sd-inner demo-pad sd-header__row">
+          <a class="sd-brand" href="#demo-main">Independent Special District Portal · Sample</a>
+          <nav class="sd-nav demo-nav-links" aria-label="Sample district navigation">
+            <a href="#public-records">Agendas &amp; Minutes</a>
+            <a href="#publish-ledger">Budgets &amp; Audits</a>
+            <a href="#resident-request">Public Notices</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="sd-notice" role="region" aria-label="Upcoming board meeting notice">
+        <div class="sd-inner demo-pad">
+          <strong>Public Meeting Notice:</strong> Next Regular Board of Supervisors Meeting &middot; Posted 10 days in advance in accordance with state 7-day statutory notice rules (e.g., FL §189.069).
+        </div>
+      </div>
+
+      <main id="demo-main">
+        <section class="sd-hero">
+          <div class="sd-inner demo-pad">
+            <div class="sd-kicker">WCAG 2.1 AA · ADA Title II Civic Portal Model</div>
+            <h1 class="demo-hero-title">Accessible Public Records, Agendas &amp; Resident Services</h1>
+            <p style="max-width: 70ch; margin: 0; color: #334155;">Engineered for water, fire, parks, and community special districts ahead of the April 26, 2028 federal ADA Title II compliance mandate — with zero third-party overlay widgets.</p>
+            <div class="sd-callout">
+              <strong>ADA Title II Public Transparency Layout:</strong> Built and maintained to WCAG 2.1 AA with timestamped statutory document publishing, 7-day advance agenda posting structure, and screen-reader-verified archive links.
+            </div>
+          </div>
+        </section>
+
+        <section id="public-records" class="sd-section">
+          <div class="sd-inner demo-pad">
+            <div class="sd-kicker">Core Civic Repositories</div>
+            <h2 style="margin: 0 0 22px; color: #002757; font-size: 1.65rem;">Public Governance &amp; Statutory Archives</h2>
+            <div class="sd-grid-3 demo-grid-3">
+              <article class="sd-card">
+                <h3>Board Meeting Agendas</h3>
+                <p>Posted ahead of statutory deadlines with accessible HTML summaries and tagged PDF/UA packets.</p>
+                <a href="#publish-ledger" style="color: #0C4A7E; font-weight: 700; font-size: 13px;">View Current Agenda Ledger &rarr;</a>
+              </article>
+
+              <article class="sd-card">
+                <h3>Adopted Budgets &amp; Audits</h3>
+                <p>Annual financial reports organized by fiscal year with verified accessibility conversion dates.</p>
+                <a href="#publish-ledger" style="color: #0C4A7E; font-weight: 700; font-size: 13px;">Browse Financial Archive &rarr;</a>
+              </article>
+
+              <article class="sd-card">
+                <h3>Utility Rates &amp; Notices</h3>
+                <p>Clear resident fee schedules, board contact directory, and public hearing dates in plain HTML.</p>
+                <a href="#resident-request" style="color: #0C4A7E; font-weight: 700; font-size: 13px;">Submit Records Inquiry &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="publish-ledger" class="sd-section" style="background: #F8FAFC;">
+          <div class="sd-inner demo-pad">
+            <div class="sd-kicker">Timestamped Statutory Publish Log (Sample)</div>
+            <h2 style="margin: 0 0 18px; color: #002757; font-size: 1.65rem;">Recent Accessible Public Documents</h2>
+            <div class="sd-table-wrap" role="region" aria-label="Sample statutory document archive" tabindex="0">
+              <table class="sd-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Document Title</th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Posted Timestamp</th>
+                    <th scope="col">Format &amp; Audit Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Regular Board Meeting Agenda &amp; Packet</strong></td>
+                    <td>Agenda</td>
+                    <td>10 Days Prior (On Time)</td>
+                    <td><span class="sd-badge">HTML + PDF/UA · WCAG 2.1 AA</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Approved Prior Meeting Minutes</strong></td>
+                    <td>Minutes</td>
+                    <td>Posted Within 48 Hours</td>
+                    <td><span class="sd-badge">HTML Verified · WCAG 2.1 AA</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Adopted FY 2026–2027 Operating Budget</strong></td>
+                    <td>Budget</td>
+                    <td>Statutory Fiscal Window</td>
+                    <td><span class="sd-badge">Accessible Table + PDF/UA</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Annual Independent Financial Audit</strong></td>
+                    <td>Audit</td>
+                    <td>Public Archive Verified</td>
+                    <td><span class="sd-badge">Tagged PDF/UA · WCAG 2.1 AA</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="resident-request" class="sd-section">
+          <div class="sd-inner demo-pad">
+            <div class="sd-kicker">Accessible Resident Portal</div>
+            <h2 style="margin: 0 0 16px; color: #002757; font-size: 1.65rem;">Public Records &amp; Accessibility Assistance Request</h2>
+            <form class="sd-form-grid" data-demo-sample-form>
+              <div class="sd-form-grid sd-form-grid--2 demo-grid-2">
+                <div class="sd-field">
+                  <label for="sd-name">Resident Name</label>
+                  <input id="sd-name" type="text" placeholder="Morgan Taylor" required>
+                </div>
+                <div class="sd-field">
+                  <label for="sd-topic">Request Type</label>
+                  <select id="sd-topic">
+                    <option>Board Agenda / Minutes Copy</option>
+                    <option>Alternate Accessible Document Format</option>
+                    <option>Public Hearing Comment Registration</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <button class="sd-btn" type="submit">Preview Records Request</button>
+              </div>
+              <div class="sd-note" data-demo-sample-note tabindex="-1" hidden>
+                <strong>Interactive Demo Preview:</strong> This civic portal demonstrates ADA Title II public transparency structure and timestamped document publishing. <a href="/contact/?track=government&amp;demo=special-district" style="color: #A61B1C; font-weight: 700;">Request a written district proposal &rarr;</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="demo-footnote">
+        Unbranded civic portal demonstration engineered by <a href="/work/">Blueprint Of Art (BOA)</a> &middot; <a href="/government">Read Full Government Track Specs &rarr;</a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/demos/assets/demo-shell.js" defer></script>
+</body>
+</html>

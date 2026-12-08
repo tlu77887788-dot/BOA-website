@@ -1,0 +1,228 @@
+/* ==========================================================================
+   Blueprint Of Art (BOA) — Isolated Demo Preview Shell (40px Control Bar)
+   Completely decoupled from main BOA site stylesheets.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding-top: 40px;
+  min-height: 100vh;
+  background-color: #E2E8F0;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid #A61B1C;
+  outline-offset: 2px;
+}
+
+.demo-skip {
+  position: absolute;
+  left: 12px;
+  top: -80px;
+  z-index: 2000;
+  padding: 6px 12px;
+  background: #002757;
+  color: #FFFFFF;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.demo-skip:focus {
+  top: 46px;
+}
+
+/* ---------- 40px Fixed Top Preview Control Bar ---------- */
+.demo-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 14px;
+  background-color: #0B192C;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  color: #F8FAFC;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.demo-bar__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #E2E8F0;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.demo-bar__back:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+.demo-bar__center {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.demo-bar__tag {
+  display: none;
+  color: #94A3B8;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.demo-bar__switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.demo-bar__vp-btn {
+  height: 24px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: #CBD5E1;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.demo-bar__vp-btn:hover {
+  color: #FFFFFF;
+}
+
+.demo-bar__vp-btn[aria-pressed="true"] {
+  background: #FFFFFF;
+  color: #0B192C;
+}
+
+.demo-bar__cta {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 11px;
+  border-radius: 3px;
+  background-color: #A61B1C;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.demo-bar__cta:hover {
+  background-color: #7E1011;
+  color: #FFFFFF;
+}
+
+@media (min-width: 820px) {
+  .demo-bar__tag {
+    display: inline-block;
+  }
+}
+
+/* ---------- Viewport Frame (Desktop Fluid vs Mobile 390px) ---------- */
+.demo-stage {
+  width: 100%;
+  min-height: calc(100vh - 40px);
+  transition: padding 200ms ease;
+}
+
+.demo-canvas {
+  width: 100%;
+  min-height: calc(100vh - 40px);
+  margin: 0 auto;
+  transition: max-width 220ms ease, box-shadow 220ms ease;
+}
+
+body.is-mobile-viewport .demo-stage {
+  padding: 24px 12px 48px;
+  background-color: #1E293B;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+body.is-mobile-viewport .demo-canvas {
+  max-width: 390px;
+  min-height: 760px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 6px solid #0F172A;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* Force single-column responsive collapse inside 390px Mobile Preview mode */
+body.is-mobile-viewport .demo-nav-links {
+  display: none !important;
+}
+
+body.is-mobile-viewport .demo-grid-2,
+body.is-mobile-viewport .demo-grid-3,
+body.is-mobile-viewport .demo-grid-4,
+body.is-mobile-viewport .demo-hero-grid {
+  grid-template-columns: 1fr !important;
+}
+
+body.is-mobile-viewport .demo-pad {
+  padding-left: 18px !important;
+  padding-right: 18px !important;
+}
+
+body.is-mobile-viewport .demo-hero-title {
+  font-size: 1.85rem !important;
+}
+
+/* Reusable Demo Disclaimer Footer Strip */
+.demo-footnote {
+  padding: 16px 24px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  text-align: center;
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
+  background: #F8FAFC;
+  color: #334155;
+}
+
+.demo-footnote a {
+  color: #002757;
+  font-weight: 700;
+}

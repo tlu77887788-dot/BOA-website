@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Blueprint Of Art (BOA) — Warm Editorial Tech Design System Tokens
+   Accessibility: WCAG 2.1 AA / AAA Verified Contrast Pairs
+   ========================================================================== */
+
+:root {
+  /* Warm Editorial Tech Brand Palette */
+  --boa-navy: #0F1E36;          /* 16.4:1 on #FAF8F5 (AAA) */
+  --boa-navy-deep: #0B1629;     /* 18.0:1 on #FFFFFF (AAA) */
+  --boa-accent: #0D6E64;        /* Deep Emerald Teal · 6.08:1 on #FFFFFF (AA+) */
+  --boa-accent-hover: #09574F;  /* 8.1:1 on #FFFFFF (AAA) */
+  --boa-accent-soft: #EDF7F5;   /* Soft Warm Teal Tint */
+  --boa-accent-border: #C3E3DC;
+
+  --boa-red: #C84B1C;           /* Warm Vibrant CTA · 4.74:1 with #FFFFFF (AA) */
+  --boa-red-dark: #A83B12;      /* Hover CTA · 6.72:1 with #FFFFFF (AA+) */
+  --boa-red-soft: #FEF2EC;      /* Soft Terracotta Pill Tint */
+  --boa-red-border: #F5CDBB;
+
+  /* Dark-Surface Accents (Verified High Contrast on #0F1E36) */
+  --boa-amber: #F5B841;         /* 9.7:1 on #0F1E36 (AAA) */
+  --boa-mint: #7EE2C8;          /* 10.9:1 on #0F1E36 (AAA) */
+
+  /* Warm Ivory Canvas & Crisp Paper Surfaces */
+  --boa-ink: #0F1E36;
+  --boa-ink-secondary: #3B4A61; /* 8.5:1 on #FAF8F5 (AAA) */
+  --boa-ink-muted: #52627A;     /* 5.9:1 on #FFFFFF (AA+) */
+  --boa-surface: #FAF8F5;       /* Warm Ivory Canvas */
+  --boa-card: #FFFFFF;          /* Pure White Elevated Card */
+  --boa-surface-alt: #EDF7F5;   /* Soft Warm Teal Alternate Band */
+  --boa-surface-subtle: #F2EDE6;
+
+  /* Soft Warm Borders */
+  --boa-border: #E5E0D8;
+  --boa-border-strong: #C9C1B6;
+
+  /* Semantic Status Colors */
+  --boa-success: #0D6E64;
+  --boa-success-bg: #EDF7F5;
+  --boa-success-border: #B5E0D7;
+  --boa-warn: #9A3412;
+  --boa-warn-bg: #FFF7ED;
+  --boa-warn-border: #FED7AA;
+
+  /* Modern Humanist & Sector Editorial Typography (Windows Noto SC Safe) */
+  --font-display: 'Plus Jakarta Sans', 'Noto Sans SC', 'Inter', -apple-system, BlinkMacSystemFont,
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-serif-editorial: 'Playfair Display', 'Noto Serif SC', Georgia, 'Times New Roman', serif;
+  --font-serif-legal: 'Libre Baskerville', 'Noto Serif SC', Georgia, 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Calibrated Editorial Type Scale (Zero orphan wraps across 1440/1280/390px) */
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-base: 1.01rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.28rem;
+  --text-2xl: 1.55rem;
+  --text-3xl: clamp(1.75rem, 2.6vw, 2.38rem);
+  --text-4xl: clamp(2.05rem, 3.5vw, 3.05rem);
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.28;
+  --leading-normal: 1.65;
+  --leading-relaxed: 1.75;
+
+  /* Breathing Room Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3.25rem;
+  --space-8: 5rem;
+  --space-9: 6.5rem;
+
+  /* Warm Rounded Geometry */
+  --container-max: 1220px;
+  --container-narrow: 860px;
+  --header-height: 78px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Warm Multi-Layered Shadows */
+  --shadow-sm: 0 4px 16px -4px rgba(15, 30, 54, 0.06), 0 1px 3px rgba(15, 30, 54, 0.04);
+  --shadow-md: 0 10px 30px -10px rgba(15, 30, 54, 0.08), 0 4px 12px -4px rgba(15, 30, 54, 0.04);
+  --shadow-lg: 0 24px 50px -14px rgba(15, 30, 54, 0.14), 0 8px 20px -6px rgba(15, 30, 54, 0.06);
+
+  /* Keyboard Focus Ring */
+  --focus-ring: 3px solid var(--boa-red);
+  --focus-offset: 3px;
+
+  /* Smooth Organic Transitions */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 170ms;
+  --duration-base: 260ms;
+}
+
+/* Optional Footer Accessibility Reading Aids */
+html.boa-text-lg {
+  font-size: 112.5%;
+}
+
+html.boa-high-contrast {
+  --boa-ink: #000000;
+  --boa-ink-secondary: #0F172A;
+  --boa-ink-muted: #1E293B;
+  --boa-border: #334155;
+  --boa-border-strong: #000000;
+  --boa-surface: #FFFFFF;
+  --boa-surface-alt: #FFFFFF;
+}
