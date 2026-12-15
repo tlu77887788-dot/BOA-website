@@ -216,40 +216,67 @@ async function handleChat(request, env, raw) {
     : [];
 
   // Primary engine: Cloudflare Workers AI binding (`env.AI`)
+  let aiDiag = env && env.AI ? 'attempted' : 'no-binding';
   if (env && env.AI && typeof env.AI.run === 'function') {
-    try {
-      const messages = [
-        { role: 'system', content: SYSTEM_PROMPT },
-        ...history,
-        { role: 'user', content: message },
-      ];
-      const aiRes = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
-        messages,
-        max_tokens: 340,
-        temperature: 0.3,
-      });
-      const text = cleanText(aiRes && (aiRes.response || aiRes.result), 1800);
-      if (text) {
-        return jsonResponse(request, 200, {
-          ok: true,
-          reply: text,
-          provider: 'workers-ai',
-          suggestHandoff: wantsHuman,
+    const messages = [
+      { role: 'system', content: SYSTEM_PROMPT },
+      ...history,
+      { role: 'user', content: message },
+    ];
+    const models = [
+      '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
+      '@cf/meta/llama-3.1-8b-instruct',
+    ];
+    for (const model of models) {
+      try {
+        const aiRes = await env.AI.run(model, {
+          messages,
+          max_tokens: 340,
+          temperature: 0.3,
         });
+        const rawReply =
+          (aiRes && typeof aiRes.response === 'string' && aiRes.response) ||
+          (aiRes && aiRes.choices && aiRes.choices[0] && aiRes.choices[0].message && aiRes.choices[0].message.content) ||
+          (aiRes && typeof aiRes.result === 'string' && aiRes.result) ||
+          (aiRes && aiRes.result && typeof aiRes.result.response === 'string' && aiRes.result.response) ||
+          '';
+        const text = cleanText(rawReply, 1800);
+        if (text) {
+          return jsonResponse(
+            request,
+            200,
+            {
+              ok: true,
+              reply: text,
+              provider: 'workers-ai',
+              model,
+              suggestHandoff: wantsHuman,
+            },
+            { 'X-BOA-AI-Status': 'ok' }
+          );
+        }
+        aiDiag = `empty:${aiRes ? Object.keys(aiRes).slice(0, 4).join(',') : 'null'}`;
+      } catch (err) {
+        const errMsg = String(err && err.message ? err.message : err).slice(0, 120);
+        aiDiag = `err:${errMsg.replace(/[\r\n]/g, ' ')}`;
+        console.error(JSON.stringify({ event: 'boa_workers_ai_error', model, message: errMsg }));
       }
-    } catch (err) {
-      console.error(JSON.stringify({ event: 'boa_workers_ai_error', message: String(err) }));
     }
   }
 
   // Automatic grounded knowledge-base fallback
   const fb = fallbackKnowledgeReply(message, lang);
-  return jsonResponse(request, 200, {
-    ok: true,
-    reply: fb.reply,
-    provider: 'knowledge-base',
-    suggestHandoff: fb.suggestHandoff || wantsHuman,
-  });
+  return jsonResponse(
+    request,
+    200,
+    {
+      ok: true,
+      reply: fb.reply,
+      provider: 'knowledge-base',
+      suggestHandoff: fb.suggestHandoff || wantsHuman,
+    },
+    { 'X-BOA-AI-Status': aiDiag }
+  );
 }
 
 async function handleHandoff(request, env, raw) {
