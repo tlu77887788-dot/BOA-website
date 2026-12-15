@@ -4,329 +4,93 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, follow">
-  <title>Aesthetic Medicine &amp; MedSpa Demo | Blueprint Of Art Showcase</title>
-  <meta name="description" content="Unbranded interactive web design demonstration for an aesthetic medicine clinic and MedSpa built to WCAG 2.1 AA standards by Blueprint Of Art.">
+  <title>Orchard Lumina Singapore — Clinical MedSpa Concept | Blueprint Of Art</title>
+  <meta name="description" content="Fictional Singapore dermatology and aesthetic medicine website concept with transparent S$ fee tables and calm high-trust layout.">
   <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
   <link rel="stylesheet" href="/demos/assets/demo-shell.css">
   <style>
-    .ms-wrap {
-      background: #FAF8F5;
-      color: #2E2722;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      line-height: 1.65;
-    }
-    .ms-serif {
-      font-family: Georgia, 'Times New Roman', serif;
-      font-weight: 400;
-    }
-    .ms-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 28px;
-    }
-    .ms-header {
-      border-bottom: 1px solid #E5DED4;
-      background: #FAF8F5;
-    }
-    .ms-header__row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 18px 0;
-    }
-    .ms-brand {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: #2E2722;
-      text-decoration: none;
-    }
-    .ms-nav {
-      display: flex;
-      gap: 24px;
-      font-size: 12px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-    .ms-nav a {
-      color: #554A40;
-      text-decoration: none;
-    }
-    .ms-nav a:hover {
-      color: #2E2722;
-      text-decoration: underline;
-    }
-    .ms-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 10px 22px;
-      background: #3B332C;
-      color: #FAF8F5;
-      border: 1px solid #3B332C;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .ms-btn:hover {
-      background: #231D18;
-    }
-    .ms-btn--ghost {
-      background: transparent;
-      color: #3B332C;
-      border-color: #7A5E47;
-    }
-    .ms-btn--ghost:hover {
-      background: #EFE9E0;
-    }
-    .ms-hero {
-      padding: 56px 0;
-    }
-    .ms-hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-    @media (min-width: 860px) {
-      .ms-hero-grid {
-        grid-template-columns: 5fr 7fr;
-      }
-    }
-    .ms-kicker {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: #7A5E47;
-      margin-bottom: 14px;
-    }
-    .ms-hero h1 {
-      margin: 0 0 18px;
-      font-size: clamp(2rem, 3.6vw, 2.85rem);
-      line-height: 1.18;
-      color: #231D18;
-    }
-    .ms-hero p {
-      margin: 0 0 24px;
-      font-size: 15px;
-      color: #4F453C;
-    }
-    .ms-photo {
-      width: 100%;
-      height: 360px;
-      object-fit: cover;
-      border-radius: 4px;
-      border: 1px solid #E5DED4;
-    }
-    .ms-section {
-      padding: 52px 0;
-      border-top: 1px solid #E5DED4;
-    }
-    .ms-section--white {
-      background: #FFFFFF;
-    }
-    .ms-grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-    }
-    @media (min-width: 780px) {
-      .ms-grid-3 {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-    .ms-card {
-      padding: 24px;
-      background: #FAF8F5;
-      border: 1px solid #E5DED4;
-    }
-    .ms-card h3 {
-      margin: 0 0 8px;
-      font-size: 17px;
-      color: #231D18;
-    }
-    .ms-card p {
-      margin: 0 0 14px;
-      font-size: 14px;
-      color: #554A40;
-    }
-    .ms-price {
-      font-size: 13px;
-      font-weight: 700;
-      color: #7A5E47;
-      letter-spacing: 0.04em;
-    }
-    .ms-form-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      max-width: 680px;
-    }
-    @media (min-width: 640px) {
-      .ms-form-grid--2 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    .ms-field label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #3B332C;
-      margin-bottom: 6px;
-    }
-    .ms-field input,
-    .ms-field select {
-      width: 100%;
-      min-height: 44px;
-      padding: 10px 12px;
-      border: 1px solid #B7A99A;
-      background: #FFFFFF;
-      color: #231D18;
-      font-size: 14px;
-    }
-    .ms-note {
-      margin-top: 14px;
-      padding: 14px;
-      background: #EFE9E0;
-      border-left: 3px solid #7A5E47;
-      font-size: 14px;
-      color: #231D18;
-    }
+    .sg { background: #F5F1EB; color: #382C26; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.66; }
+    .sg-in { max-width: 1060px; margin: 0 auto; padding: 0 28px; }
+    .sg-head { background: #FAF7F2; border-bottom: 1px solid #DDD2C3; }
+    .sg-head__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; }
+    .sg-brand { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #382C26; text-decoration: none; }
+    .sg-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 22px; background: #382C26; color: #FAF7F2; border-radius: 6px; font-size: 13px; font-weight: 700; text-decoration: none; border: 0; cursor: pointer; }
+    .sg-btn:hover { background: #524038; }
+    .sg-hero { padding: 58px 0; }
+    .sg-grid { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); align-items: center; }
+    .sg-hero h1 { font-family: Georgia, serif; font-size: clamp(2rem, 3.6vw, 2.8rem); line-height: 1.16; margin: 0 0 14px; color: #382C26; }
+    .sg-ledger { background: #FFFFFF; border: 1px solid #DFD4C4; border-radius: 10px; padding: 24px; }
+    .sg-row { display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; border-bottom: 1px solid #EFE8DF; font-size: 14px; }
+    .sg-row:last-child { border-bottom: 0; }
   </style>
 </head>
 <body>
-  <a class="demo-skip" href="#demo-main">Skip to demo content</a>
-
-  <header class="demo-bar" role="banner" aria-label="Demo preview controls">
-    <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
-    <div class="demo-bar__center">
-      <span class="demo-bar__tag">Demo · MedSpa</span>
-      <div class="demo-bar__switch" role="group" aria-label="Preview viewport">
-        <button class="demo-bar__vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
-        <button class="demo-bar__vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
-      </div>
+  <header class="demo-bar" role="banner" aria-label="BOA Demo Preview Controls">
+    <div class="demo-bar__left">
+      <a class="demo-bar__back" href="/work/">&larr; Back to Work</a>
+      <span class="demo-bar__tag">Concept Showcase · Singapore</span>
     </div>
-    <a class="demo-bar__cta" href="/contact/?demo=medspa">Request Similar Demo</a>
+    <div class="demo-bar__viewport" role="group" aria-label="Switch preview viewport">
+      <button class="demo-vp-btn" type="button" data-demo-vp="desktop" aria-pressed="true">Desktop</button>
+      <button class="demo-vp-btn" type="button" data-demo-vp="mobile" aria-pressed="false">Mobile (390px)</button>
+    </div>
+    <div class="demo-bar__right">
+      <a class="demo-bar__cta" href="/contact/?demo=medspa">Request Similar Website</a>
+    </div>
   </header>
 
-  <div class="demo-stage">
-    <div class="demo-canvas ms-wrap">
-      <div class="ms-header">
-        <div class="ms-inner demo-pad ms-header__row">
-          <a class="ms-brand" href="#demo-main">Atelier Skin &amp; Wellness · Sample</a>
-          <nav class="ms-nav demo-nav-links" aria-label="Sample clinic navigation">
-            <a href="#treatments">Treatments</a>
-            <a href="#philosophy">Philosophy</a>
-            <a href="#consultation">Private Consultation</a>
-          </nav>
-          <a class="ms-btn" href="#consultation">Book Consultation</a>
-        </div>
+  <div class="demo-stage" data-demo-stage="desktop">
+    <div class="demo-frame">
+      <div class="sg">
+        <header class="sg-head">
+          <div class="sg-in sg-head__row">
+            <a class="sg-brand" href="#fees">ORCHARD LUMINA CLINIC &middot; SINGAPORE</a>
+            <div style="display:flex;gap:20px;align-items:center;font-size:13px;">
+              <a href="#fees" style="color:#524038;text-decoration:none;">Treatment Fees</a>
+              <a href="#book" class="sg-btn">Private Consultation</a>
+            </div>
+          </div>
+        </header>
+        <main>
+          <section class="sg-hero">
+            <div class="sg-in sg-grid">
+              <div>
+                <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#745E52;margin-bottom:10px;">Orchard Road, Singapore &middot; Fictional Concept</div>
+                <h1>Physician-Led Dermatology with Transparent Fees &amp; Recovery Notes.</h1>
+                <p style="color:#524038;margin:0 0 22px;">Calm clinical presentation with upfront treatment schedules in S$, expected downtime, and zero aggressive coupon pop-ups.</p>
+                <a class="sg-btn" href="#book">Book Physician Assessment</a>
+              </div>
+              <div style="border-radius:12px;overflow:hidden;border:1px solid #DDD2C3;">
+                <img src="/demos/assets/medspa-hero.jpg" alt="Calm natural-lit clinical consultation room" style="display:block;width:100%;height:310px;object-fit:cover;">
+              </div>
+            </div>
+          </section>
+          <section id="fees" style="padding:12px 0 56px;">
+            <div class="sg-in">
+              <div class="sg-ledger">
+                <h2 style="font-family:Georgia,serif;margin:0 0 12px;">Published Fee Schedule (SGD)</h2>
+                <div class="sg-row"><span><strong>Doctor Skin Assessment &amp; Digital Imaging</strong> &middot; 35 min, no downtime</span><strong>S$160</strong></div>
+                <div class="sg-row"><span><strong>Non-Ablative Fractional Laser</strong> &middot; 24&ndash;48 hr mild redness</span><strong>From S$580</strong></div>
+                <div class="sg-row"><span><strong>Targeted Pigment Therapy</strong> &middot; Customized 3-session protocol</span><strong>From S$420</strong></div>
+              </div>
+            </div>
+          </section>
+          <section id="book" style="padding:48px 0;background:#FAF7F2;border-top:1px solid #DDD2C3;">
+            <div class="sg-in" style="max-width:560px;">
+              <h2 style="font-family:Georgia,serif;margin:0 0 8px;">Request a Private Consultation</h2>
+              <p style="color:#524038;font-size:14px;margin:0 0 16px;">Fictional Singapore clinic demo for layout evaluation.</p>
+              <form style="display:grid;gap:12px;" onsubmit="event.preventDefault(); this.querySelector('[data-out]').hidden=false;">
+                <input type="text" placeholder="Patient Name" aria-label="Patient Name" style="min-height:44px;padding:10px 12px;border:1px solid #CBBFAE;border-radius:6px;font-size:14px;" required>
+                <select aria-label="Consultation type" style="min-height:44px;padding:10px 12px;border:1px solid #CBBFAE;border-radius:6px;font-size:14px;"><option>Doctor Skin Assessment (S$160)</option><option>Laser &amp; Pigment Review</option></select>
+                <button class="sg-btn" type="submit">Preview Booking Request</button>
+                <p data-out hidden style="margin:0;padding:10px 14px;background:#EDF7F5;color:#0B635A;font-size:13px;font-weight:600;">Demo confirmation displayed. No booking was recorded.</p>
+              </form>
+            </div>
+          </section>
+        </main>
       </div>
-
-      <main id="demo-main">
-        <section class="ms-hero">
-          <div class="ms-inner demo-pad">
-            <div class="ms-hero-grid demo-hero-grid">
-              <div>
-                <div class="ms-kicker">Bespoke Aesthetic Medicine</div>
-                <h1 class="ms-serif demo-hero-title">Quiet Precision. Natural Radiance.</h1>
-                <p>Inspired by Tokyo and Ginza flagship clinics: generous negative space, serene limestone tones, transparent treatment menus without pushy sales banners, and discreet bilingual appointment booking.</p>
-                <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-                  <a class="ms-btn" href="#treatments">View Treatment Menu</a>
-                  <a class="ms-btn ms-btn--ghost" href="#philosophy">Physician Standards</a>
-                </div>
-              </div>
-              <div>
-                <img class="ms-photo" src="/demos/assets/medspa-hero.jpg" alt="Minimalist limestone aesthetic clinic interior demonstration" width="1376" height="768">
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="treatments" class="ms-section ms-section--white">
-          <div class="ms-inner demo-pad">
-            <div class="ms-kicker">Curated Treatment Menu (Clear Pricing)</div>
-            <h2 class="ms-serif" style="margin: 0 0 26px; font-size: 1.85rem; color: #231D18;">Physician-Led Protocols With Transparent Expectations</h2>
-            <div class="ms-grid-3 demo-grid-3">
-              <article class="ms-card">
-                <h3 class="ms-serif">01 · Laser &amp; Skin Renewal</h3>
-                <p>Physician-led fractional and pigment protocols with clear downtime notes, pre-visit prep, and upfront session pricing.</p>
-                <div class="ms-price">From $450 / session · 24–48h minimal redness</div>
-              </article>
-              <article class="ms-card">
-                <h3 class="ms-serif">02 · Regenerative Injectables</h3>
-                <p>Conservative facial balancing philosophy supported by structured pre-treatment Q&amp;A engineered for AI search clarity.</p>
-                <div class="ms-price">Consultation $150 (credited toward care)</div>
-              </article>
-              <article class="ms-card">
-                <h3 class="ms-serif">03 · Private Recovery Suite</h3>
-                <p>Discreet private arrival, bilingual care coordinators (EN / 中文 / ES), and written post-procedure recovery guides.</p>
-                <div class="ms-price">Included with all restorative packages</div>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section id="philosophy" class="ms-section">
-          <div class="ms-inner demo-pad">
-            <div class="ms-grid-3 demo-grid-3">
-              <div>
-                <div class="ms-kicker">Clinical Governance</div>
-                <h2 class="ms-serif" style="margin: 0; font-size: 1.65rem;">Designed for High-Trust Medical Buyers</h2>
-              </div>
-              <div>
-                <h3 style="margin: 0 0 8px; font-size: 15px;">Zero Discount Pop-Ups</h3>
-                <p style="margin: 0; font-size: 14px; color: #554A40;">Luxury aesthetic patients leave sites cluttered with spin-the-wheel coupons. Calm editorial pacing increases high-intent consultation bookings.</p>
-              </div>
-              <div>
-                <h3 style="margin: 0 0 8px; font-size: 15px;">WCAG 2.1 AA &amp; AI Visibility</h3>
-                <p style="margin: 0; font-size: 14px; color: #554A40;">Clean HTML pricing tables and medical schema let ChatGPT, Perplexity, and Google surface exact procedures accurately.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="consultation" class="ms-section ms-section--white">
-          <div class="ms-inner demo-pad">
-            <div class="ms-kicker">Discreet Intake Sample</div>
-            <h2 class="ms-serif" style="margin: 0 0 18px; font-size: 1.75rem;">Request a Private Consultation</h2>
-            <form class="ms-form-grid" data-demo-sample-form>
-              <div class="ms-form-grid ms-form-grid--2 demo-grid-2">
-                <div class="ms-field">
-                  <label for="ms-name">Full Name</label>
-                  <input id="ms-name" type="text" placeholder="Elena Park" required>
-                </div>
-                <div class="ms-field">
-                  <label for="ms-interest">Primary Interest</label>
-                  <select id="ms-interest">
-                    <option>Laser &amp; Skin Renewal</option>
-                    <option>Regenerative Injectables</option>
-                    <option>Physician Skin Assessment</option>
-                  </select>
-                </div>
-              </div>
-              <div>
-                <button class="ms-btn" type="submit">Preview Consultation Request</button>
-              </div>
-              <div class="ms-note" data-demo-sample-note tabindex="-1" hidden>
-                <strong>Interactive Demo Preview:</strong> This unbranded MedSpa form demonstrates accessible validation and calm confirmation UX. <a href="/contact/?demo=medspa" style="color: #3B332C; font-weight: 700;">Request this layout for your clinic &rarr;</a>
-              </div>
-            </form>
-          </div>
-        </section>
-      </main>
-
       <footer class="demo-footnote">
-        <a href="https://blueprintofart.com/">Website Design &amp; Compliance by Blueprint Of Art</a> &middot; <a href="/contact/?demo=medspa">Request a MedSpa Website Demo &rarr;</a>
+        <strong>Fictional International Concept Showcase</strong> &middot; <a href="https://blueprintofart.com/">Website Design &amp; Compliance by Blueprint Of Art</a> &middot; <a href="/contact/?demo=medspa">Request a Clinic Website Demo &rarr;</a>
       </footer>
     </div>
   </div>

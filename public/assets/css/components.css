@@ -126,9 +126,17 @@
 }
 
 .site-brand__logo {
-  height: 36px;
+  height: 48px;
   width: auto;
+  max-width: 240px;
   object-fit: contain;
+}
+
+@media (max-width: 480px) {
+  .site-brand__logo {
+    height: 40px;
+    max-width: 196px;
+  }
 }
 
 .site-nav {
@@ -1469,14 +1477,14 @@
 
 .site-footer__logo-badge {
   display: inline-flex;
-  padding: 0.45rem 0.75rem;
-  border-radius: var(--radius-sm);
-  background-color: #FFFFFF;
+  align-items: center;
+  padding: 0;
   margin-bottom: var(--space-4);
+  background: transparent;
 }
 
 .site-footer__logo-badge img {
-  height: 36px;
+  height: 46px;
   width: auto;
 }
 
@@ -1707,7 +1715,7 @@
 }
 
 /* ==========================================================================
-   Phase F — Interactive Conversion Showcase, Dual Trust Bar & 5 Mini Web UIs
+   Interactive Conversion Showcase, Dual Trust Bar & Industry Preview Cards
    ========================================================================== */
 
 /* ---------- Hero Interactive Conversion Showcase ---------- */
@@ -2309,8 +2317,8 @@
 }
 
 /* ==========================================================================
-   Phase G — Efficiency Anatomy, Dual-Screen Strongly Contrasted Industry Cards,
-             Super 2x4 Grid, Market Anchors & Interactive Service/Process Tabs
+   Efficiency Anatomy, Dual-Screen Industry Showcase,
+   Super 2x4 Grid, Market Anchors & Interactive Service Tabs
    ========================================================================== */
 
 /* ---------- Hero BOA Efficiency Anatomy Panel (Eliminates Demo Overlap) ---------- */
@@ -2695,7 +2703,7 @@
   font-weight: 800;
 }
 
-/* ---------- Interactive 4-Tab Service / Delivery Process Panel (Digital Silk Style) ---------- */
+/* ---------- Interactive 4-Tab Service & Delivery Panel ---------- */
 .process-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -2778,3 +2786,302 @@
 }
 
 
+
+/* ==========================================================================
+   Mobile Readability Refinements, Swiss Studio Theme & AI Assistant Widget
+   ========================================================================== */
+
+/* Swiss Architectural Studio Preview Theme (Zürich Concept) */
+.dual-theme--swiss {
+  background: linear-gradient(135deg, #ECEAE4 0%, #F5F3EE 100%);
+  color: #141413;
+}
+
+.dual-theme--swiss .dual-desktop {
+  background: #FFFFFF;
+  border-color: #D6D3CB;
+}
+
+.dual-theme--swiss .dual-phone__body {
+  background: #FFFFFF;
+  color: #141413;
+}
+
+/* Prevent small-viewport overlap on dual-screen showcase cards & improve readability */
+.dual-phone__body {
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.dual-phone__btn {
+  font-size: 0.7rem;
+}
+
+@media (max-width: 560px) {
+  .dual-stage {
+    padding: 1rem;
+    min-height: 230px;
+  }
+  .dual-desktop,
+  .dual-theme--civic .dual-desktop {
+    width: 100%;
+  }
+  .dual-phone {
+    display: none;
+  }
+  .trust-badges {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 1rem;
+    text-align: left;
+  }
+}
+
+/* ---------- Floating AI Assistant + Human Handoff Widget (WCAG 2.1 AA) ---------- */
+.boa-chat-root {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 950;
+  font-family: var(--font-sans);
+}
+
+.boa-chat-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 50px;
+  padding: 0.7rem 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-pill);
+  background: var(--boa-navy);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 14px 34px -8px rgba(15, 30, 54, 0.42);
+  transition: transform var(--duration-fast) var(--ease-standard), background var(--duration-fast) var(--ease-standard);
+}
+
+.boa-chat-fab:hover {
+  background: var(--boa-accent);
+  transform: translateY(-2px);
+}
+
+.boa-chat-fab__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--boa-mint);
+  flex-shrink: 0;
+}
+
+.boa-chat-panel {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 5rem;
+  width: min(390px, calc(100vw - 1.5rem));
+  max-height: min(600px, calc(100vh - 6.5rem));
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  background: #FFFFFF;
+  color: var(--boa-ink);
+  border: 1px solid var(--boa-border-strong);
+  box-shadow: 0 28px 65px -16px rgba(15, 30, 54, 0.36);
+  overflow: hidden;
+  z-index: 960;
+}
+
+.boa-chat-panel[hidden] {
+  display: none;
+}
+
+.boa-chat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.95rem 1.05rem;
+  background: var(--boa-navy);
+  color: #FFFFFF;
+}
+
+.boa-chat-head__title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.boa-chat-head__sub {
+  display: block;
+  font-size: 0.74rem;
+  color: #DCE6F2;
+  margin-top: 2px;
+}
+
+.boa-chat-head__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.boa-chat-handoff-top {
+  padding: 0.36rem 0.68rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(126, 226, 200, 0.55);
+  background: rgba(126, 226, 200, 0.14);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boa-chat-handoff-top:hover {
+  background: var(--boa-mint);
+  color: var(--boa-navy);
+}
+
+.boa-chat-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #FFFFFF;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.boa-chat-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.boa-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  background: #FAF8F5;
+}
+
+.boa-chat-msg {
+  max-width: 88%;
+  padding: 0.7rem 0.88rem;
+  border-radius: 13px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.boa-chat-msg--bot {
+  align-self: flex-start;
+  background: #FFFFFF;
+  color: var(--boa-ink);
+  border: 1px solid var(--boa-border);
+}
+
+.boa-chat-msg--user {
+  align-self: flex-end;
+  background: var(--boa-navy);
+  color: #FFFFFF;
+}
+
+.boa-chat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  padding: 0.55rem 0.95rem 0.65rem;
+  background: #FAF8F5;
+  border-top: 1px solid var(--boa-border);
+}
+
+.boa-chat-chip {
+  padding: 0.36rem 0.68rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--boa-border-strong);
+  background: #FFFFFF;
+  color: var(--boa-navy);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boa-chat-chip:hover {
+  border-color: var(--boa-accent);
+  background: var(--boa-accent-soft);
+}
+
+.boa-chat-form {
+  display: flex;
+  gap: 0.45rem;
+  padding: 0.75rem 0.85rem;
+  background: #FFFFFF;
+  border-top: 1px solid var(--boa-border);
+}
+
+.boa-chat-input {
+  flex: 1;
+  min-height: 42px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--boa-border-strong);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: var(--boa-ink);
+  background: #FFFFFF;
+}
+
+.boa-chat-send {
+  min-height: 42px;
+  padding: 0 0.95rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--boa-red);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boa-chat-send:hover {
+  background: var(--boa-red-dark);
+}
+
+.boa-chat-handoff-box {
+  padding: 0.9rem 0.95rem;
+  background: #FFFFFF;
+  border-top: 2px solid var(--boa-accent);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.boa-chat-handoff-box[hidden] {
+  display: none;
+}
+
+.boa-chat-handoff-box input,
+.boa-chat-handoff-box textarea {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--boa-border-strong);
+  border-radius: 8px;
+  font-size: 0.86rem;
+  color: var(--boa-ink);
+  background: #FFFFFF;
+}
+
+@media print {
+  .boa-chat-root {
+    display: none !important;
+  }
+}

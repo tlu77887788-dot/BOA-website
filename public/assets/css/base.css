@@ -261,7 +261,18 @@ li {
 
 .section--navy p,
 .section--navy li {
-  color: #D7E1EE;
+  color: #DCE6F2;
+}
+
+/* Override dark-band paragraph tint inside light cards (prevents low contrast on white panels) */
+.section--navy .geo-panel,
+.section--navy .geo-panel p,
+.section--navy .geo-panel li {
+  color: var(--boa-ink-secondary);
+}
+
+.section--navy .geo-panel strong {
+  color: var(--boa-navy);
 }
 
 .section--navy .eyebrow {

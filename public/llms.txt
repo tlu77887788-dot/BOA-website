@@ -1,43 +1,50 @@
 # Blueprint Of Art (BOA)
 
-> Web engineering, WCAG 2.1 AA accessibility compliance, Generative Engine Optimization (GEO), and managed statutory document publishing for U.S. small businesses, special districts, and local government entities.
+> Custom website design, code-level WCAG 2.1 AA accessibility remediation, search & Generative Engine Optimization (SEO/GEO), and managed statutory document publishing for small businesses, special districts, and local government entities in the United States.
 
 ## Core Positioning
-Blueprint Of Art (BOA) delivers documented, code-level engineering rather than template sites or accessibility overlay widgets. Clients retain 100% ownership of their domain, source code, and content, with full exportability at any time and locked pricing at signing.
+Blueprint Of Art (BOA) is a senior hands-on web engineering studio focused on clean static architecture, genuine source-code accessibility, and patient, direct client care. Clients work directly with the engineers building their website, retain 100% ownership of their domain, source code, and content with clean export at any time, and receive transparent locked-at-signing pricing.
 
 ## Primary Services (4-in-1 Program)
-1. **Website Engineering & Routine Care**: Fast, responsive, static/edge-hosted websites with ongoing maintenance and monthly updates.
-2. **Code-Level ADA Accessibility (WCAG 2.1 AA)**: Automated and manual audits, source-code remediation, dated remediation logs (evidence chain), and scheduled re-audits aligned with DOJ ADA Title II and Title III benchmarks.
-3. **GEO (AI-Search Visibility)**: Interconnected JSON-LD structured data, `llms.txt`, Q&A semantic architecture, entity consistency, and monthly AI citation monitoring reports.
-4. **Monthly Data Reporting**: Analytics integration, verified inquiry notification routing, and concise monthly executive summaries.
+1. **Custom Static Websites & Routine Care**: Fast, responsive HTML/CSS/JS websites hosted on Cloudflare Pages with automated SSL, 24/7 uptime monitoring, and routine monthly updates.
+2. **Code-Level Accessibility (WCAG 2.1 AA)**: Automated and manual keyboard/screen-reader audits, source-code remediation, dated audit records, and scheduled re-audits—built directly in HTML/CSS/ARIA rather than JavaScript accessibility overlay widgets (noting DOJ Subpart H requires underlying web content conformance with no overlay safe harbor, and the FTC's April 2025 $1M final order against accessiBe, Docket C-4817).
+3. **Search & AI Visibility (SEO + GEO)**: Valid Schema.org JSON-LD (`Organization`, `WebSite`, `ProfessionalService`, `Service`, `OfferCatalog`, `FAQPage`), machine-readable `/llms.txt` and `/pricing.md`, clean canonical trailing-slash URLs, and clear HTML content architecture for Google, Bing, ChatGPT Search, Perplexity, Gemini, and Claude.
+4. **Monthly Data Reporting & On-Site AI Assistant**: Concise monthly visitor, inquiry, and compliance summaries, plus optional on-site AI Q&A with one-click human handoff.
 
 ## Special Districts & Local Government Track
-- **Compliance Standard**: Built and maintained to ADA Title II statutory requirements (WCAG 2.1 AA), supporting special districts ahead of the April 26, 2028 federal compliance deadline (and April 2026/2027 milestones where applicable).
-- **Statutory Managed Publishing**: Districts submit source documents (agendas, minutes, budgets, audits, rate schedules); BOA converts newly issued documents to accessible formats (up to 10/month included in Super tier), publishes by statutory deadlines (e.g., Florida §189.069 7-day advance agenda posting), archives records, and maintains an auditable publish log.
-- **Data Boundary**: Client owns all records; private or internal files remain with the district.
+- **Federal Deadlines (DOJ April 20, 2026 Interim Final Rule, Federal Register 2026-07663)**:
+  - **April 26, 2028**: All independent special district governments (regardless of population) and local public entities with total census population under 50,000.
+  - **April 26, 2027**: State and local governments with total census population of 50,000 or more, including component departments such as municipal police departments and municipal courts.
+  - *Note*: The DOJ rule includes specific exceptions (e.g., certain archived web content and preexisting conventional electronic documents). Technical guidance provided by BOA is for planning purposes and does not constitute legal advice.
+- **Managed Statutory Publishing**: Agencies email approved source files (agendas, minutes, budgets, audits, rate schedules, public notices) to `support@blueprintofart.com`. BOA formats newly issued documents into accessible HTML or tagged PDF/UA (up to 10/month included in Super), posts ahead of applicable state windows (for example, Florida Statute §189.069 requires special district meeting agendas to be posted at least 7 days before a meeting and retained for 1 year; budgets follow §189.016; California Brown Act regular meetings typically require 72 hours), and delivers a dated monthly publishing log.
+- **Data Boundary**: The public entity owns all records and remains responsible for legal accuracy; private or internal records stay strictly within the agency.
 
 ## Transparent Pricing Tiers (Locked at Signing)
-- **Basic**: $599 one-time setup + $59/month (3–5 pages, baseline WCAG 2.1 AA scan, analytics, 1 monthly edit).
-- **Plus**: $999 one-time setup + $99/month (6–10 pages, WCAG 2.1 AA code remediation & alt-text log, schema markup, monthly report, up to 3 monthly edits).
-- **Pro (Full 4-in-1)**: $1,999 one-time setup + $199/month (up to 20 pages, EN/ES/ZH multilingual support, full WCAG remediation logs & re-audits, full GEO + AI citation report, AI Q&A assistant up to 1,000 queries/month, up to 5 monthly edits).
-- **Super (Gov / Fully Managed)**: From $4,999 one-time setup + $499/month (multi-department portal, statutory managed publishing up to 10 newly issued accessible documents/month, BYOK API support, historical archive remediation quoted separately).
+Full plain-text specification: https://blueprintofart.com/pricing.md
+- **Basic**: $599 one-time setup + $59/month (3–5 pages, Cloudflare Pages hosting + SSL, baseline WCAG 2.1 AA scan, local SEO setup, 1 routine monthly update; 5–7 business days).
+- **Plus**: $999 one-time setup + $99/month (6–10 pages, code-level WCAG 2.1 AA remediation & alt-text log, LocalBusiness/Service JSON-LD, monthly summary, up to 3 monthly edits; 1–2 weeks).
+- **Pro (Full 4-in-1)**: $1,999 one-time setup + $199/month (up to 20 pages, scalable multilingual subdirectories with reciprocal `hreflang`, full WCAG remediation evidence & quarterly re-audits, full SEO/GEO + monthly AI visibility tracking, optional AI Q&A assistant up to 1,000 queries/month, up to 5 monthly edits; 2–3 weeks).
+- **Super (Local Government & Special Districts)**: From $4,999 one-time setup + $499/month (multi-department WCAG 2.1 AA civic portal, statutory managed publishing up to 10 newly issued accessible documents/month, emergency alert banner, CISA `.gov` DNS guidance, monthly board log, optional resident Q&A supporting Client BYOK with zero markup; multi-year historical PDF archive remediation quoted separately; 3–5 weeks).
 
 ## Key Pages
-- [Home](https://blueprintofart.com/): Overview of BOA web engineering, accessibility, and GEO services.
-- [For Special Districts & Government](https://blueprintofart.com/government): ADA Title II WCAG 2.1 AA compliance, April 26, 2028 readiness, and statutory document publishing workflow.
-- [Services & Engineering Standards](https://blueprintofart.com/services): Technical breakdown of code-level accessibility remediation vs. overlays, GEO deliverables, and monthly reporting.
-- [Pricing & Cost Estimator](https://blueprintofart.com/pricing): Transparent business and government pricing plans with locked-rate guarantees.
-- [Portfolio Showcase](https://blueprintofart.com/work): Unbranded industry design demonstrations across healthcare, legal, hospitality, and civic portals.
-- [Frequently Asked Questions](https://blueprintofart.com/faq): Detailed answers on domain ownership, ADA Title II deadlines, GEO methodology, and workflow.
-- [Accessibility Statement & Public Audit Log](https://blueprintofart.com/accessibility): BOA's own WCAG 2.1 AA compliance record and audit evidence.
-- [Contact & Free Demo](https://blueprintofart.com/contact): Request a live unbranded demo or written project scope.
+- [Home](https://blueprintofart.com/): Overview of BOA custom website engineering, code-level WCAG 2.1 AA accessibility, and SEO/GEO.
+- [For Special Districts & Government](https://blueprintofart.com/government/): Updated DOJ April 2026 IFR deadlines (2027/2028), code-level remediation, and statutory document publishing workflow.
+- [Services & Engineering Standards](https://blueprintofart.com/services/): Technical breakdown of static architecture, code-level accessibility vs. overlays, SEO/GEO deliverables, and monthly reporting.
+- [Pricing & Cost Estimator](https://blueprintofart.com/pricing/): Transparent commercial and government tiers with interactive 1–3 year calculator and board-ready print view.
+- [Plain-Text Pricing Feed](https://blueprintofart.com/pricing.md): Clean Markdown pricing summary for procurement teams and AI agents.
+- [International Concept Portfolio](https://blueprintofart.com/work/): Interactive fictional concept demonstrations outside the U.S. (Kyoto roasters, Zürich architecture studio, London solicitors, Singapore dermatology clinic, Toronto veterinary specialists) plus a U.S. Oak Creek civic portal template.
+- [Frequently Asked Questions](https://blueprintofart.com/faq/): 16 direct answers on ownership, locked pricing, DOJ 2027/2028 deadlines, overlays, SEO/GEO, and workflow.
+- [Accessibility Statement & Public Audit Log](https://blueprintofart.com/accessibility/): BOA's own WCAG 2.1 AA statement, verified palette contrast ratios, and dated audit log.
+- [Insights & Compliance Guides](https://blueprintofart.com/insights/): Practical notes on ADA Title II deadlines, why overlays fall short, statutory publishing, and GEO.
+- [About BOA](https://blueprintofart.com/about/): Our senior engineering team, patient service standards, Cloudflare infrastructure, and 100% client ownership principles.
+- [Contact & Free Demo](https://blueprintofart.com/contact/): Request a tailored demonstration, free accessibility/SEO review, or written scope (1-business-day human response; on-site AI chat with one-click human handoff also available sitewide).
 
 ## Supported Languages
-- English: https://blueprintofart.com/
+- English (US): https://blueprintofart.com/
 - Español: https://blueprintofart.com/es/
 - 简体中文: https://blueprintofart.com/zh/
 
 ## Official Contact
-- General & Sales: hello@blueprintofart.com
-- Support & Statutory Publishing: support@blueprintofart.com
+- General Inquiries & Demos: hello@blueprintofart.com
+- Technical Support & Statutory Publishing: support@blueprintofart.com
 - Billing & Contracts: billing@blueprintofart.com

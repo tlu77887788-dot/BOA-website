@@ -15,7 +15,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Blueprint Of Art (BOA)">
@@ -157,7 +158,7 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="site-brand" href="/" aria-label="Blueprint Of Art (BOA) Home">
-        <img class="site-brand__logo" src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="160" height="80">
+        <img class="site-brand__logo" src="/assets/boa-wordmark.svg" alt="Blueprint Of Art (BOA)" width="264" height="56">
       </a>
 
       <nav class="site-nav" aria-label="Primary">
@@ -167,16 +168,16 @@
             <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
           </button>
           <div class="nav-dropdown__menu" role="menu">
-            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Commercial Websites</span><span class="nav-dropdown__desc">Fast static architecture &amp; monthly care</span></a>
-            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">ADA WCAG 2.1 AA</span><span class="nav-dropdown__desc">Code-level remediation, zero overlays</span></a>
-            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">AI Search (GEO)</span><span class="nav-dropdown__desc">JSON-LD graphs &amp; /llms.txt citations</span></a>
-            <a class="nav-dropdown__item" href="/services" role="menuitem"><span class="nav-dropdown__title">Monthly Reporting</span><span class="nav-dropdown__desc">Verified traffic, leads &amp; audit logs</span></a>
+            <a class="nav-dropdown__item" href="/services/" role="menuitem"><span class="nav-dropdown__title">Commercial Websites</span><span class="nav-dropdown__desc">Fast static architecture &amp; monthly care</span></a>
+            <a class="nav-dropdown__item" href="/services/" role="menuitem"><span class="nav-dropdown__title">ADA WCAG 2.1 AA</span><span class="nav-dropdown__desc">Code-level remediation, zero overlays</span></a>
+            <a class="nav-dropdown__item" href="/services/" role="menuitem"><span class="nav-dropdown__title">AI Search (GEO)</span><span class="nav-dropdown__desc">JSON-LD graphs &amp; /llms.txt citations</span></a>
+            <a class="nav-dropdown__item" href="/services/" role="menuitem"><span class="nav-dropdown__title">Monthly Reporting</span><span class="nav-dropdown__desc">Verified traffic, leads &amp; audit logs</span></a>
           </div>
         </div>
 
-        <a class="site-nav__link" href="/work">Industries</a>
-        <a class="site-nav__link" href="/government">Government</a>
-        <a class="site-nav__link" href="/pricing">Pricing</a>
+        <a class="site-nav__link" href="/work/">Industries</a>
+        <a class="site-nav__link" href="/government/">Government</a>
+        <a class="site-nav__link" href="/pricing/">Pricing</a>
 
         <div class="nav-dropdown">
           <button class="nav-dropdown__trigger" type="button" aria-expanded="false">
@@ -184,10 +185,10 @@
             <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
           </button>
           <div class="nav-dropdown__menu" role="menu">
-            <a class="nav-dropdown__item" href="/about" role="menuitem"><span class="nav-dropdown__title">About BOA</span><span class="nav-dropdown__desc">100% ownership &amp; edge security</span></a>
-            <a class="nav-dropdown__item" href="/faq" role="menuitem"><span class="nav-dropdown__title">FAQ Center</span><span class="nav-dropdown__desc">16 direct answers before you commit</span></a>
-            <a class="nav-dropdown__item" href="/insights" role="menuitem"><span class="nav-dropdown__title">Insights</span><span class="nav-dropdown__desc">ADA Title II &amp; GEO practical guides</span></a>
-            <a class="nav-dropdown__item" href="/accessibility" role="menuitem"><span class="nav-dropdown__title">Public WCAG Audit</span><span class="nav-dropdown__desc">Our own live compliance log</span></a>
+            <a class="nav-dropdown__item" href="/about/" role="menuitem"><span class="nav-dropdown__title">About BOA</span><span class="nav-dropdown__desc">100% ownership &amp; edge security</span></a>
+            <a class="nav-dropdown__item" href="/faq/" role="menuitem"><span class="nav-dropdown__title">FAQ Center</span><span class="nav-dropdown__desc">16 direct answers before you commit</span></a>
+            <a class="nav-dropdown__item" href="/insights/" role="menuitem"><span class="nav-dropdown__title">Insights</span><span class="nav-dropdown__desc">ADA Title II &amp; GEO practical guides</span></a>
+            <a class="nav-dropdown__item" href="/accessibility/" role="menuitem"><span class="nav-dropdown__title">Public WCAG Audit</span><span class="nav-dropdown__desc">Our own live compliance log</span></a>
           </div>
         </div>
       </nav>
@@ -200,7 +201,7 @@
           <span aria-hidden="true" style="color: var(--boa-border-strong); font-size: 0.75rem;">&middot;</span>
           <a class="lang-switch__link" href="/zh/" hreflang="zh-Hans" data-locale="zh">中文</a>
         </div>
-        <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+        <a class="btn btn-primary btn-sm" href="/contact/">Request Free Demo</a>
       </div>
 
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav-drawer">
@@ -212,14 +213,14 @@
       <div class="container">
         <nav aria-label="Mobile primary">
           <ul class="mobile-nav__list">
-            <li><a class="mobile-nav__link" href="/services">Services</a></li>
-            <li><a class="mobile-nav__link" href="/work">Industries</a></li>
-            <li><a class="mobile-nav__link" href="/government">Government</a></li>
-            <li><a class="mobile-nav__link" href="/pricing">Pricing</a></li>
-            <li><a class="mobile-nav__link" href="/about">About BOA</a></li>
-            <li><a class="mobile-nav__link" href="/faq">FAQ</a></li>
-            <li><a class="mobile-nav__link" href="/insights">Insights</a></li>
-            <li><a class="mobile-nav__link" href="/accessibility">Public WCAG Audit</a></li>
+            <li><a class="mobile-nav__link" href="/services/">Services</a></li>
+            <li><a class="mobile-nav__link" href="/work/">Industries</a></li>
+            <li><a class="mobile-nav__link" href="/government/">Government</a></li>
+            <li><a class="mobile-nav__link" href="/pricing/">Pricing</a></li>
+            <li><a class="mobile-nav__link" href="/about/">About BOA</a></li>
+            <li><a class="mobile-nav__link" href="/faq/">FAQ</a></li>
+            <li><a class="mobile-nav__link" href="/insights/">Insights</a></li>
+            <li><a class="mobile-nav__link" href="/accessibility/">Public WCAG Audit</a></li>
           </ul>
         </nav>
         <div class="mobile-nav__footer">
@@ -228,7 +229,7 @@
             <a class="lang-switch__link" href="/es/" hreflang="es" data-locale="es">ES</a>
             <a class="lang-switch__link" href="/zh/" hreflang="zh-Hans" data-locale="zh">中文</a>
           </div>
-          <a class="btn btn-primary btn-sm" href="/contact">Request Free Demo</a>
+          <a class="btn btn-primary btn-sm" href="/contact/">Request Free Demo</a>
         </div>
       </div>
     </div>
@@ -245,8 +246,8 @@
             <p class="lead">We skip flashy trends that waste your budget—building fast custom websites for small business website growth and government website compliance, every page delivered as a WCAG 2.1 AA compliant website engineered to convert from day one.</p>
 
             <div class="btn-group hero__actions">
-              <a class="btn btn-primary" href="/contact">Request a Website Compliance Audit</a>
-              <a class="btn btn-outline" href="/pricing#estimator">View Transparent Website Pricing</a>
+              <a class="btn btn-primary" href="/contact/">Request a Website Compliance Audit</a>
+              <a class="btn btn-outline" href="/pricing/#estimator">View Transparent Website Pricing</a>
             </div>
           </div>
 
@@ -323,45 +324,45 @@
               </div>
             </div>
 
-            <div class="conv-metrics" aria-label="Core performance benchmarks">
-              <div class="conv-metric"><span class="conv-metric__dot"></span>WCAG 2.1 AA · Code-Level</div>
-              <div class="conv-metric"><span class="conv-metric__dot" style="background: var(--boa-red);"></span>0.4s Load · Zero Bloat</div>
-              <div class="conv-metric"><span class="conv-metric__dot" style="background: var(--boa-navy);"></span>AI Search · Direct Cite</div>
+            <div class="conv-metrics" aria-label="Core engineering standards">
+              <div class="conv-metric"><span class="conv-metric__dot"></span>Code-Level WCAG 2.1 AA</div>
+              <div class="conv-metric"><span class="conv-metric__dot" style="background: var(--boa-red);"></span>Lightweight Static HTML</div>
+              <div class="conv-metric"><span class="conv-metric__dot" style="background: var(--boa-navy);"></span>Structured for AI Search</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Dual-Layer Real Trust Bar -->
-    <section class="trust-dual" aria-label="Ownership commitments and technical standards">
+    <!-- Dual-Layer Trust Bar -->
+    <section class="trust-dual" aria-label="Ownership commitments and engineering practices">
       <div class="trust-dual__top">
         <div class="container">
           <div class="trust-dual__metrics">
             <div class="trust-stat">
               <span class="trust-stat__num tabular-nums">100%</span>
-              <p class="trust-stat__text">Domain and source code owned by you—exportable anytime with zero vendor lock-in.</p>
+              <p class="trust-stat__text">You own your domain and source code outright—exportable anytime with no exit fee.</p>
             </div>
             <div class="trust-stat">
-              <span class="trust-stat__num tabular-nums">$0</span>
-              <p class="trust-stat__text">Price locked at signing: $0 surprise renewal hikes and $0 wasted fluff.</p>
+              <span class="trust-stat__num tabular-nums">Locked</span>
+              <p class="trust-stat__text">Your monthly care rate is locked when you sign—no annual surprise renewal hikes.</p>
             </div>
             <div class="trust-stat">
               <span class="trust-stat__num">1 Day</span>
-              <p class="trust-stat__text">Written reply directly from the engineer writing your code—never outsourced.</p>
+              <p class="trust-stat__text">Direct, patient replies from the senior engineers writing your code—never outsourced.</p>
             </div>
           </div>
         </div>
       </div>
       <div class="trust-dual__bottom">
         <div class="container">
-          <ul class="trust-badges" aria-label="Supported engineering specifications">
-            <li>W3C WCAG 2.1 AA</li>
-            <li>ADA Title II Ready</li>
-            <li>Cloudflare Edge</li>
-            <li>Lighthouse 98+</li>
+          <ul class="trust-badges" aria-label="Core engineering practices">
+            <li>Built to WCAG 2.1 AA</li>
+            <li>DOJ 2027 &amp; 2028 Timelines</li>
+            <li>Cloudflare Edge Hosting</li>
+            <li>Clean Static HTML</li>
             <li>Schema.org JSON-LD</li>
-            <li>llms.txt AI-Ready</li>
+            <li>llms.txt AI Index</li>
           </ul>
         </div>
       </div>
@@ -372,202 +373,202 @@
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Two Dedicated Tracks</span>
-          <h2>Built for Your Exact Operational Reality</h2>
+          <h2>Tailored for Small Businesses and U.S. Local Governments</h2>
         </div>
 
         <div class="grid-2">
           <article class="card card--accent-top">
             <span class="card__kicker tabular-nums">Commercial · Basic $599 · Plus $999 · Pro $1,999</span>
-            <h3>Grow Visibility &amp; Earn High-Intent Inquiries</h3>
-            <p>For restaurants, law firms, medical practices, veterinary clinics, and local service businesses that need a fast storefront, clean Google &amp; AI search visibility, and hands-off monthly maintenance.</p>
+            <h3>Fast Storefronts Built to Earn Real Customer Inquiries</h3>
+            <p>For hospitality brands, law firms, clinics, veterinary hospitals, and service studios that want a distinctive custom website, reliable Google &amp; AI visibility, and an attentive team handling monthly updates.</p>
             <div class="card__footer">
-              <a class="inline-link" href="/pricing#commercial">Explore Commercial Plans &rarr;</a>
+              <a class="inline-link" href="/pricing/#commercial">View Transparent Website Pricing &rarr;</a>
             </div>
           </article>
 
           <article class="card card--red-top card--gov">
-            <span class="card__kicker tabular-nums" style="background: var(--boa-red-soft); color: var(--boa-red-dark);">Special Districts &amp; Local Agencies · Super from $4,999</span>
-            <h3>Meet ADA Title II &amp; Statutory Publishing Deadlines</h3>
-            <p>Including but not limited to: Water Districts, Fire Districts, Parks &amp; Recreation, Community Service Districts, Police Departments, Municipal Courts &amp; Autonomous Local Agencies preparing for April 26, 2028.</p>
+            <span class="card__kicker tabular-nums" style="background: var(--boa-red-soft); color: var(--boa-red-dark);">Public Agencies &amp; Special Districts · Super from $4,999</span>
+            <h3>ADA Title II Websites &amp; Managed Public Document Publishing</h3>
+            <p>Supporting all independent special district governments and entities under 50,000 total population ahead of <strong>April 26, 2028</strong>, as well as larger municipalities and departments (such as city police and municipal courts in 50,000+ jurisdictions) ahead of <strong>April 26, 2027</strong> under the DOJ April 20, 2026 Interim Final Rule.</p>
             <div class="card__footer">
-              <a class="inline-link" href="/government">Explore Government Compliance &rarr;</a>
+              <a class="inline-link" href="/government/">Explore Government Website Compliance &rarr;</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 02: Dual-Screen Strongly Color-Differentiated Industry Showcase (2x2 + 1 Flagship) -->
+    <!-- Section 02: Non-U.S. Fictional International Concept Showcase + U.S. Civic Portal -->
     <section class="section section--industries">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow eyebrow--warm">One Sector, One Distinct Visual Identity</span>
-          <h2>Desktop + Mobile Layouts Engineered for Each Industry</h2>
-          <p>Every sector converts through a different visual tone and action path. Inspect all five live, unbranded interfaces across desktop and mobile viewports.</p>
+          <span class="eyebrow eyebrow--warm">International Concept Showcase · Non-U.S. Fictional Brands</span>
+          <h2>Distinct Visual Craft Across Five Global Concepts &amp; U.S. Civic Portals</h2>
+          <p>Every commercial showcase below is a fictional international concept built to demonstrate how we tailor typography, color, and mobile conversion to each client—never recycling a generic template.</p>
         </div>
 
         <div class="industry-grid-2x2">
-          <!-- 1. Independent Restaurant (Deep Espresso Charcoal #1F1815 + Terracotta #B8421B) -->
+          <!-- 1. Kyoto, Japan — Hospitality & Roastery -->
           <article class="industry-card">
             <div class="dual-stage dual-theme--restaurant" aria-hidden="true">
               <div class="dual-desktop">
                 <div class="dual-bar" style="background: #140F0D; color: #FBF5EE; border-bottom: 1px solid rgba(251,245,238,0.12);">
-                  <span style="font-family: var(--font-serif-editorial); letter-spacing: 0.04em;">HARBOR &amp; HEARTH</span>
-                  <span style="background: #B8421B; color: #FFFFFF; padding: 3px 8px; border-radius: 5px; font-size: 0.65rem;">Reserve a Table</span>
+                  <span style="font-family: var(--font-serif-editorial); letter-spacing: 0.04em;">KAMO ROASTERS · KYOTO</span>
+                  <span style="background: #B8421B; color: #FFFFFF; padding: 3px 8px; border-radius: 5px; font-size: 0.65rem;">Book Counter</span>
                 </div>
                 <div class="dual-content">
-                  <div style="font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; color: #F5B841; font-weight: 700;">HTML Menu · Zero PDFs</div>
-                  <div style="font-family: var(--font-serif-editorial); font-size: 1.08rem; line-height: 1.24; color: #FBF5EE;">Wood-Fired Dinner &amp; Tonight's Specials.</div>
-                  <div style="padding: 0.5rem 0.65rem; border-radius: 7px; background: rgba(251,245,238,0.07); font-size: 0.7rem; display: flex; flex-direction: column; gap: 4px;">
-                    <div style="display: flex; justify-content: space-between;"><span>Roasted Sea Bass (GF)</span><strong>$36</strong></div>
-                    <div style="display: flex; justify-content: space-between;"><span>Wild Mushroom Pasta (V)</span><strong>$27</strong></div>
+                  <div style="font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: #F5B841; font-weight: 700;">Kyoto, Japan · Fictional Concept</div>
+                  <div style="font-family: var(--font-serif-editorial); font-size: 1.05rem; line-height: 1.25; color: #FBF5EE;">Small-Batch Roasts &amp; Warm Hearth Plates.</div>
+                  <div style="padding: 0.5rem 0.65rem; border-radius: 7px; background: rgba(251,245,238,0.07); font-size: 0.74rem; display: flex; flex-direction: column; gap: 4px;">
+                    <div style="display: flex; justify-content: space-between;"><span>Charred Sea Bream (GF)</span><strong>&yen;2,800</strong></div>
+                    <div style="display: flex; justify-content: space-between;"><span>Wild Mushroom Soba (V)</span><strong>&yen;1,950</strong></div>
                   </div>
                 </div>
               </div>
               <div class="dual-phone">
                 <div class="dual-phone__notch"><span></span></div>
                 <div class="dual-phone__body">
-                  <strong style="display: block; font-family: var(--font-serif-editorial); font-size: 0.68rem;">Tonight's Menu</strong>
-                  <span style="color: #D6C9BE;">Tue–Sun · 5–10 PM<br>GF &amp; Allergen Tags</span>
-                  <span class="dual-phone__btn" style="background: #B8421B; color: #FFFFFF;">Book Table &rarr;</span>
+                  <strong style="display: block; font-family: var(--font-serif-editorial);">Evening Menu</strong>
+                  <span style="color: #D6C9BE;">Kyoto Counter<br>Allergen Tags</span>
+                  <span class="dual-phone__btn" style="background: #B8421B; color: #FFFFFF;">Reserve &rarr;</span>
                 </div>
               </div>
             </div>
             <div class="industry-card__meta">
-              <h3>Independent Restaurant &amp; Dining</h3>
-              <p class="industry-card__impact"><strong>Replaces blurry, pinch-to-zoom PDF menus</strong> so mobile diners check tonight's dishes, dietary tags, and reserve a table in 1 second.</p>
+              <h3>Kyoto Roastery &amp; Kitchen (Japan Concept)</h3>
+              <p class="industry-card__impact">Replaces unreadable PDF menus with fast HTML dishes, allergen tags, and direct table booking designed for hospitality SEO.</p>
               <div class="card__footer" style="padding-top: 0;">
-                <a class="inline-link" style="color: #B8421B;" href="/demos/restaurant/">Open Live Demo &#8599;</a>
+                <a class="inline-link" style="color: #B8421B;" href="/demos/restaurant/">Open Kyoto Concept Demo &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- 2. Law Firm (Ink Navy #111C2D + Cool Slate #F2F4F8 + Bronze Gold #6F5328) -->
+          <!-- 2. London, UK — Commercial Law Firm -->
           <article class="industry-card">
             <div class="dual-stage dual-theme--law" aria-hidden="true">
               <div class="dual-desktop">
-                <div class="dual-bar" style="background: #111C2D; color: #FFFFFF; border-bottom: 2px solid #6F5328;">
-                  <span style="letter-spacing: 0.05em;">MERCER &amp; COLE COUNSEL</span>
-                  <span style="color: #CBD5E1; font-size: 0.64rem;">State &amp; Federal Bar</span>
+                <div class="dual-bar" style="background: #111C2D; color: #FFFFFF; border-bottom: 2px solid #8A6B38;">
+                  <span style="letter-spacing: 0.04em;">ALDER &amp; FINCH · LONDON</span>
+                  <span style="color: #CBD5E1; font-size: 0.66rem;">Commercial Counsel</span>
                 </div>
                 <div class="dual-content">
-                  <div style="font-family: var(--font-serif-legal); font-size: 1rem; line-height: 1.28; color: #111C2D;">Structured Legal Guidance. Direct Conflict-Check Intake.</div>
-                  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; font-size: 0.66rem; font-weight: 700;">
-                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #6F5328;">Corporate</div>
-                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #6F5328;">Real Estate</div>
-                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #6F5328;">Probate</div>
+                  <div style="font-family: var(--font-serif-legal); font-size: 1rem; line-height: 1.28; color: #111C2D;">Cross-Border Counsel &amp; Structured Conflict Screening.</div>
+                  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; font-size: 0.68rem; font-weight: 700;">
+                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #8A6B38;">Corporate</div>
+                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #8A6B38;">Arbitration</div>
+                    <div style="padding: 6px; background: #F2F4F8; border-left: 2.5px solid #8A6B38;">Property</div>
                   </div>
-                  <div style="font-size: 0.68rem; color: #475569;">Multilingual Client Intake &middot; Bar Admissions Verified</div>
+                  <div style="font-size: 0.72rem; color: #475569;">London, UK · Fictional Concept · Multilingual Intake</div>
                 </div>
               </div>
               <div class="dual-phone">
                 <div class="dual-phone__notch"><span></span></div>
                 <div class="dual-phone__body">
-                  <strong style="display: block; color: #111C2D;">Practice Areas</strong>
-                  <span style="color: #475569;">3-Sec Routing<br>Conflict Check</span>
-                  <span class="dual-phone__btn" style="background: #111C2D; color: #FFFFFF; border-left: 3px solid #6F5328;">Case Evaluation</span>
+                  <strong style="display: block; color: #111C2D;">Practice Desk</strong>
+                  <span style="color: #475569;">Clear Routing<br>Conflict Check</span>
+                  <span class="dual-phone__btn" style="background: #111C2D; color: #FFFFFF; border-left: 3px solid #8A6B38;">Screening</span>
                 </div>
               </div>
             </div>
             <div class="industry-card__meta">
-              <h3>Law Firm &amp; Litigation Counsel</h3>
-              <p class="industry-card__impact"><strong>Routes prospects to their exact practice area in 3 seconds</strong>, displays bar admissions upfront, and supports multilingual client intake.</p>
+              <h3>London Commercial Solicitors (UK Concept)</h3>
+              <p class="industry-card__impact">Helps prospective clients locate the right practice group quickly, review partner credentials, and submit an accessible conflict check.</p>
               <div class="card__footer" style="padding-top: 0;">
-                <a class="inline-link" style="color: #111C2D;" href="/demos/law-firm/">Open Live Demo &#8599;</a>
+                <a class="inline-link" style="color: #111C2D;" href="/demos/law-firm/">Open London Concept Demo &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- 3. MedSpa (Warm Limestone Linen #EFE8DF + Deep Cocoa #382C26) -->
+          <!-- 3. Singapore — Dermatology & Aesthetics Clinic -->
           <article class="industry-card">
             <div class="dual-stage dual-theme--medspa" aria-hidden="true">
               <div class="dual-desktop">
                 <div class="dual-bar" style="background: #FAF7F2; color: #382C26; border-bottom: 1px solid #D7CBB8;">
-                  <span style="letter-spacing: 0.14em; font-size: 0.64rem;">ATELIER SKIN CLINIC</span>
-                  <span style="background: #382C26; color: #FAF7F2; padding: 3px 8px; border-radius: 4px; font-size: 0.63rem;">Private Consult</span>
+                  <span style="letter-spacing: 0.1em; font-size: 0.66rem;">ORCHARD LUMINA · SINGAPORE</span>
+                  <span style="background: #382C26; color: #FAF7F2; padding: 3px 8px; border-radius: 4px; font-size: 0.65rem;">Book Visit</span>
                 </div>
                 <div class="dual-content">
-                  <div style="font-family: var(--font-serif-editorial); font-size: 1.06rem; line-height: 1.26; color: #382C26;">Quiet Clinical Care. Clear Fees &amp; Recovery Notes.</div>
-                  <div style="padding: 0.5rem 0.65rem; background: #FFFFFF; border: 1px solid #DFD4C4; font-size: 0.7rem; display: flex; flex-direction: column; gap: 4px;">
-                    <div style="display: flex; justify-content: space-between;"><span>Fractional Laser · 24h recovery</span><strong>$450+</strong></div>
-                    <div style="display: flex; justify-content: space-between;"><span>Physician Assessment</span><strong>$150</strong></div>
+                  <div style="font-family: var(--font-serif-editorial); font-size: 1.04rem; line-height: 1.26; color: #382C26;">Physician Dermatology &amp; Transparent SGD Fees.</div>
+                  <div style="padding: 0.5rem 0.65rem; background: #FFFFFF; border: 1px solid #DFD4C4; font-size: 0.74rem; display: flex; flex-direction: column; gap: 4px;">
+                    <div style="display: flex; justify-content: space-between;"><span>Fractional Laser · 24–48h</span><strong>S$580+</strong></div>
+                    <div style="display: flex; justify-content: space-between;"><span>Doctor Skin Assessment</span><strong>S$160</strong></div>
                   </div>
                 </div>
               </div>
               <div class="dual-phone">
                 <div class="dual-phone__notch"><span></span></div>
                 <div class="dual-phone__body">
-                  <strong style="display: block; font-family: var(--font-serif-editorial); color: #382C26;">Treatment Menu</strong>
-                  <span style="color: #6B5B51;">No Coupon Popups<br>Clear Pricing</span>
-                  <span class="dual-phone__btn" style="background: #382C26; color: #FAF7F2;">Book Private Visit</span>
+                  <strong style="display: block; font-family: var(--font-serif-editorial); color: #382C26;">Fee Schedule</strong>
+                  <span style="color: #6B5B51;">Singapore Clinic<br>Upfront Notes</span>
+                  <span class="dual-phone__btn" style="background: #382C26; color: #FAF7F2;">Private Visit</span>
                 </div>
               </div>
             </div>
             <div class="industry-card__meta">
-              <h3>Aesthetic Medicine &amp; MedSpa</h3>
-              <p class="industry-card__impact"><strong>Replaces pushy discount pop-ups</strong> with calm, upfront treatment pricing and recovery guides that earn high-value patient trust.</p>
+              <h3>Singapore Clinical Aesthetics (Singapore Concept)</h3>
+              <p class="industry-card__impact">Replaces pushy coupon pop-ups with calm clinical clarity, transparent fee tables, and realistic recovery guidance.</p>
               <div class="card__footer" style="padding-top: 0;">
-                <a class="inline-link" style="color: #5C4B42;" href="/demos/medspa/">Open Live Demo &#8599;</a>
+                <a class="inline-link" style="color: #5C4B42;" href="/demos/medspa/">Open Singapore Concept Demo &#8599;</a>
               </div>
             </div>
           </article>
 
-          <!-- 4. Vet Clinic (Eucalyptus Sage #E6F3EE + Deep Forest Green #164A3E + Urgent Amber #FEF3C7/#8A4B08) -->
+          <!-- 4. Zürich, Switzerland — Architectural Studio (plus Toronto Vet on /work/) -->
           <article class="industry-card">
-            <div class="dual-stage dual-theme--vet" aria-hidden="true">
+            <div class="dual-stage dual-theme--swiss" aria-hidden="true">
               <div class="dual-desktop">
-                <div class="dual-bar" style="background: #164A3E; color: #FFFFFF;">
-                  <span>COMPANION ANIMAL HOSPITAL</span>
-                  <span style="font-size: 0.64rem; color: #B7E4DC;">(555) 234-7387</span>
+                <div class="dual-bar" style="background: #FFFFFF; color: #141413; border-top: 3px solid #B84216; border-bottom: 1px solid #DFDDD6;">
+                  <span style="letter-spacing: 0.08em;">VOGEL &amp; PARTNER · Z&Uuml;RICH</span>
+                  <span style="font-size: 0.65rem; color: #4A4945;">SIA Studio</span>
                 </div>
                 <div class="dual-content">
-                  <div style="font-family: var(--font-display); font-weight: 800; font-size: 0.98rem; line-height: 1.25; color: #164A3E;">Calm Routine Visits &amp; Same-Day Urgent Triage.</div>
-                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 0.68rem;">
-                    <div style="padding: 7px; border-radius: 8px; background: #F0F9F6; border: 1px solid #B7DCD0;"><strong style="display: block;">Routine Wellness</strong>Vaccines &amp; dental</div>
-                    <div style="padding: 7px; border-radius: 8px; background: #FEF3C7; border: 1px solid #F59E0B; color: #8A4B08;"><strong style="display: block;">Same-Day Urgent</strong>Walk-in nurse line</div>
+                  <div style="font-family: var(--font-display); font-weight: 800; font-size: 1rem; line-height: 1.24; color: #141413;">Quiet Civic Timber &amp; Adaptive Reuse Architecture.</div>
+                  <div style="padding: 0.5rem 0.65rem; background: #F6F5F1; border: 1px solid #DFDDD6; font-size: 0.72rem; display: flex; flex-direction: column; gap: 4px;">
+                    <div style="display: flex; justify-content: space-between;"><span>Limmat Reading Hall</span><strong>2,450 m&sup2;</strong></div>
+                    <div style="display: flex; justify-content: space-between;"><span>Basel Botanical Wing</span><strong>1,820 m&sup2;</strong></div>
                   </div>
                 </div>
               </div>
               <div class="dual-phone">
                 <div class="dual-phone__notch"><span></span></div>
                 <div class="dual-phone__body">
-                  <strong style="display: block; color: #164A3E;">Urgent Pet Care?</strong>
-                  <span style="display: block; padding: 3px 5px; margin-top: 3px; border-radius: 4px; background: #FEF3C7; color: #8A4B08; font-weight: 700;">Open Today · Triage</span>
-                  <span class="dual-phone__btn" style="background: #164A3E; color: #FFFFFF;">Tap to Call Vet</span>
+                  <strong style="display: block; color: #141413;">Z&uuml;rich Archive</strong>
+                  <span style="color: #4A4945;">Swiss Grid<br>DE / EN / FR</span>
+                  <span class="dual-phone__btn" style="background: #141413; color: #FFFFFF;">Briefing &rarr;</span>
                 </div>
               </div>
             </div>
             <div class="industry-card__meta">
-              <h3>Veterinary &amp; Specialty Clinic</h3>
-              <p class="industry-card__impact"><strong>Separates routine wellness from same-day urgent care in 2 seconds</strong>, so worried pet owners can tap to call or book immediately.</p>
+              <h3>Z&uuml;rich Architectural Studio (Switzerland Concept)</h3>
+              <p class="industry-card__impact">Clean Swiss typographic hierarchy and scannable project archives—plus see our <a href="/demos/vet-clinic/" style="color: var(--boa-accent); font-weight: 600;">Toronto Veterinary Hospital concept</a> in the full showcase.</p>
               <div class="card__footer" style="padding-top: 0;">
-                <a class="inline-link" style="color: #164A3E;" href="/demos/vet-clinic/">Open Live Demo &#8599;</a>
+                <a class="inline-link" style="color: #141413;" href="/demos/architecture/">Open Z&uuml;rich Concept Demo &#8599;</a>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Full-Width Civic Flagship Card: Special Districts & Local Agencies (Dual-Screen) -->
+        <!-- Full-Width Civic Flagship Card: U.S. Special Districts & Local Governments -->
         <article class="industry-flagship">
           <div class="dual-stage dual-theme--civic" aria-hidden="true">
             <div class="dual-desktop">
               <div class="dual-bar" style="background: #091D34; color: #FFFFFF;">
-                <span>OAK CREEK SPECIAL DISTRICT PORTAL</span>
-                <span style="background: #ECFDF5; color: #065F46; padding: 2px 7px; border-radius: 999px; font-size: 0.62rem;">&#10003; 7-Day FL §189.069</span>
+                <span>OAK CREEK CIVIC PORTAL · CONCEPT</span>
+                <span style="background: #ECFDF5; color: #065F46; padding: 2px 7px; border-radius: 999px; font-size: 0.65rem;">&#10003; WCAG 2.1 AA</span>
               </div>
               <div class="dual-content" style="gap: 0.65rem;">
-                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; font-size: 0.67rem; font-weight: 700;">
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; font-size: 0.7rem; font-weight: 700;">
                   <div style="padding: 6px; background: #F4F7FA; border-top: 2.5px solid #0D2847;">Agendas</div>
                   <div style="padding: 6px; background: #F4F7FA; border-top: 2.5px solid #0D2847;">Minutes</div>
                   <div style="padding: 6px; background: #F4F7FA; border-top: 2.5px solid #0D2847;">Budgets</div>
                   <div style="padding: 6px; background: #F4F7FA; border-top: 2.5px solid #0D2847;">Audits</div>
                 </div>
-                <div style="padding: 7px 9px; border-radius: 6px; background: #F8FAFC; border: 1px solid #CBD5E1; font-size: 0.7rem; display: flex; justify-content: space-between; gap: 6px;">
-                  <span><strong>Board Agenda Packet</strong> · HTML + PDF/UA</span>
-                  <strong style="color: #065F46;">WCAG 2.1 AA &#10003;</strong>
+                <div style="padding: 7px 9px; border-radius: 6px; background: #F8FAFC; border: 1px solid #CBD5E1; font-size: 0.72rem; display: flex; justify-content: space-between; gap: 6px;">
+                  <span><strong>Board Meeting Agenda</strong> · HTML + PDF/UA</span>
+                  <strong style="color: #065F46;">Accessible &#10003;</strong>
                 </div>
-                <div style="padding: 7px 9px; border-radius: 6px; background: #FEF2F2; border-left: 3px solid #C84B1C; font-size: 0.68rem; color: #7C2D12;">
-                  <strong>Emergency Alert Banner Ready:</strong> Boil-water, weather &amp; road notices
+                <div style="padding: 7px 9px; border-radius: 6px; background: #FEF2F2; border-left: 3px solid #B84216; font-size: 0.7rem; color: #7C2D12;">
+                  <strong>Emergency Alert Banner:</strong> Boil-water, weather &amp; road notices
                 </div>
               </div>
             </div>
@@ -582,20 +583,20 @@
           </div>
 
           <div class="industry-flagship__info">
-            <span class="eyebrow" style="align-self: flex-start;">Flagship B2G Track · Public Agencies</span>
-            <h3 style="font-size: var(--text-2xl);">Civic &amp; Local Government Compliance Portal</h3>
-            <p style="font-size: var(--text-sm); margin-bottom: var(--space-3);"><strong>Including but not limited to:</strong> Water Districts &middot; Fire Districts &middot; Parks &amp; Recreation &middot; Community Service Districts &middot; Police Departments &middot; Municipal Courts &amp; Autonomous Local Agencies.</p>
-            <p>Prepared ahead of the <strong>April 26, 2028 DOJ ADA Title II</strong> mandate with 10 newly issued accessible public documents published monthly, Emergency Alert Banner, and board-ready audit logs.</p>
+            <span class="eyebrow" style="align-self: flex-start;">U.S. Public-Sector Track</span>
+            <h3 style="font-size: var(--text-2xl);">Special District &amp; Local Government Portal</h3>
+            <p style="font-size: var(--text-sm); margin-bottom: var(--space-3);">Built for independent special districts (water, fire, parks, community services) facing <strong>April 26, 2028</strong>, and municipalities or parent-government departments (including city police and municipal courts in 50,000+ jurisdictions) facing <strong>April 26, 2027</strong> under the DOJ April 20, 2026 IFR.</p>
+            <p>Includes accessible conversion and posting for up to 10 newly issued public documents per month, an Emergency Alert Banner, and monthly board publishing logs.</p>
             <div class="btn-group" style="margin-top: var(--space-4);">
-              <a class="btn btn-navy" href="/government">Explore District Plan &rarr;</a>
-              <a class="btn btn-outline" href="/demos/special-district/">Open Civic Demo &#8599;</a>
+              <a class="btn btn-navy" href="/government/">Explore Government Website Compliance &rarr;</a>
+              <a class="btn btn-outline" href="/work/">View All 6 Concept Demos &#8599;</a>
             </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Digital Silk Interactive 4-Tab Service & Delivery Process Panel -->
+    <!-- Interactive 4-Tab Service & Delivery Process Panel -->
     <section class="section">
       <div class="container">
         <div class="section-header" style="margin-bottom: var(--space-5);">
@@ -643,7 +644,7 @@
               </div>
               <div class="process-panel__proof">
                 <span class="mono-label" style="color: var(--boa-accent);">Proof You Can Inspect Today</span>
-                <p style="margin-top: 0.5rem; font-size: var(--text-sm);">Review our own public compliance ledger on <a href="/accessibility">blueprintofart.com/accessibility</a>.</p>
+                <p style="margin-top: 0.5rem; font-size: var(--text-sm);">Review our own public compliance ledger on <a href="/accessibility/">blueprintofart.com/accessibility</a>.</p>
               </div>
             </div>
           </div>
@@ -696,7 +697,7 @@
             <h2 style="font-size: var(--text-2xl); margin-bottom: 0.35rem;">Already Have a Website? Check Its Accessibility &amp; AI Visibility.</h2>
             <p style="font-size: var(--text-sm); margin: 0;">Enter your domain and an engineer will send a plain-English WCAG 2.1 AA and AI-search readiness check within 1 business day.</p>
           </div>
-          <form class="url-audit-form" action="/contact" method="get" data-url-audit-form aria-label="Request a free WCAG and AI-search check">
+          <form class="url-audit-form" action="/contact/" method="get" data-url-audit-form aria-label="Request a free WCAG and AI-search check">
             <div class="url-audit-form__row">
               <label class="sr-only" for="strip-audit-url">Your current website URL</label>
               <input id="strip-audit-url" class="url-audit-form__input" type="text" name="url" inputmode="url" placeholder="yourwebsite.com">
@@ -748,17 +749,17 @@
             </div>
 
             <div id="geo-panel-chatgpt" class="geo-panel" role="tabpanel" aria-labelledby="geo-tab-chatgpt" hidden>
-              <span class="geo-panel__badge">ChatGPT Search · Simulated Citation Preview</span>
-              <div class="geo-panel__prompt"><span>&ldquo;Recommend an agency that builds ADA Title II WCAG 2.1 AA websites without overlay widgets.&rdquo;</span></div>
-              <p class="geo-panel__answer"><strong>Cited Result:</strong> <strong>Blueprint Of Art (BOA)</strong> builds static-first websites on Cloudflare Pages with code-level WCAG 2.1 AA remediation, dated monthly audit logs, and locked rates starting at $599 for businesses and $4,999 for local public agencies.</p>
-              <div class="geo-panel__sources"><span class="geo-source-pill">✓ /llms.txt Indexed</span><span class="geo-source-pill">✓ /pricing.md Ready</span><span class="geo-source-pill">✓ OAI-SearchBot Allowed</span></div>
+              <span class="geo-panel__badge">ChatGPT Search · Example Structured Extraction</span>
+              <div class="geo-panel__prompt"><span>&ldquo;What are the dinner hours and gluten-free options at a local neighborhood restaurant?&rdquo;</span></div>
+              <p class="geo-panel__answer"><strong>How Structured HTML Helps:</strong> When a restaurant publishes real HTML menus, allergen tags, and <code>Restaurant</code> JSON-LD instead of scanned PDFs, ChatGPT Search reads tonight&rsquo;s dishes and hours accurately and links straight to table reservations.</p>
+              <div class="geo-panel__sources"><span class="geo-source-pill">✓ Clean HTML Menu</span><span class="geo-source-pill">✓ JSON-LD Schema</span><span class="geo-source-pill">✓ Direct Booking Link</span></div>
             </div>
 
             <div id="geo-panel-perplexity" class="geo-panel" role="tabpanel" aria-labelledby="geo-tab-perplexity" hidden>
-              <span class="geo-panel__badge">Perplexity · Simulated Citation Preview</span>
+              <span class="geo-panel__badge">Perplexity · Example Civic Lookup</span>
               <div class="geo-panel__prompt"><span>&ldquo;When is the next special district board meeting and where is the accessible agenda posted?&rdquo;</span></div>
-              <p class="geo-panel__answer"><strong>Cited Result:</strong> Because every agenda, budget, and rate schedule is converted into tagged HTML + PDF/UA ahead of state 7-day statutory windows (such as FL §189.069), Perplexity cites the live official archive URL directly.</p>
-              <div class="geo-panel__sources"><span class="geo-source-pill">✓ PerplexityBot Allowed</span><span class="geo-source-pill">✓ Tagged PDF/UA + HTML</span><span class="geo-source-pill">✓ Timestamped Ledger</span></div>
+              <p class="geo-panel__answer"><strong>How Structured HTML Helps:</strong> When meeting agendas are published in tagged HTML and PDF/UA ahead of state open-meeting notice rules (such as Florida &sect;189.069&rsquo;s 7-day advance agenda window), residents and AI search engines reach the exact official notice without hunting through broken PDF folders.</p>
+              <div class="geo-panel__sources"><span class="geo-source-pill">✓ Tagged PDF/UA + HTML</span><span class="geo-source-pill">✓ Dated Archive</span><span class="geo-source-pill">✓ Screen-Reader Ready</span></div>
             </div>
 
             <div id="geo-panel-gemini" class="geo-panel" role="tabpanel" aria-labelledby="geo-tab-gemini" hidden>
@@ -781,7 +782,7 @@
             <h2>Straight Answers Before You Commit</h2>
             <p>Clear boundaries on ownership, locked pricing, ADA Title II deadlines, and how we work.</p>
             <div style="margin-top: var(--space-5);">
-              <a class="btn btn-outline" href="/faq">Read All 16 Questions &rarr;</a>
+              <a class="btn btn-outline" href="/faq/">Read All 16 Questions &rarr;</a>
             </div>
           </div>
 
@@ -812,17 +813,17 @@
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-item__answer">
-                <p>Accessibility overlay widgets cannot fix underlying HTML structure, broken keyboard navigation, unlabeled forms, or inaccessible PDF documents, and they are widely criticized in DOJ guidance and legal challenges. BOA performs code-level WCAG 2.1 AA remediation directly in your source code and maintains dated remediation logs that serve as a real compliance evidence chain.</p>
+                <p>Under DOJ Subpart H, the underlying HTML, keyboard interactions, forms, and public documents themselves must satisfy WCAG 2.1 AA—a JavaScript overlay toolbar does not create a legal safe harbor. In April 2025, the FTC finalized a $1 million order against accessiBe (Docket C-4817) over unsubstantiated automated compliance claims. BOA fixes accessibility directly in the source code and maintains dated remediation records.</p>
               </div>
             </details>
 
             <details class="faq-item">
               <summary class="faq-item__summary">
-                <span>When is the ADA Title II WCAG 2.1 AA deadline for U.S. special districts?</span>
+                <span>When is the ADA Title II WCAG 2.1 AA deadline for U.S. special districts and local agencies?</span>
                 <span class="faq-item__icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-item__answer">
-                <p>Under the U.S. Department of Justice ADA Title II final rule, most special districts and local public entities serving populations under 50,000 must meet WCAG 2.1 AA compliance by April 26, 2028. Larger jurisdictions serving 50,000 or more residents face the earlier April 24, 2026 compliance milestone. Starting early avoids rushed archive remediation and budget spikes.</p>
+                <p>Under the DOJ April 20, 2026 Interim Final Rule (Federal Register 2026-07663), all independent special district governments (regardless of population) and entities with total census population under 50,000 have until April 26, 2028. Larger jurisdictions of 50,000+ residents—including component departments like city police or municipal courts—have an April 26, 2027 compliance date. (Technical planning information, not legal advice.)</p>
               </div>
             </details>
 
@@ -850,17 +851,17 @@
       </div>
     </section>
 
-    <!-- Human-Led Engineering Promise -->
+    <!-- Client-First Senior Engineering Team -->
     <section class="section">
       <div class="container">
         <div class="human-promise">
           <div>
-            <span class="eyebrow eyebrow--warm">Human-Led Engineering</span>
-            <h2>When You Email Us, You Talk Directly to the Engineer Writing Your Code.</h2>
-            <p class="lead" style="margin-bottom: var(--space-4);">No commissioned sales reps, no ticketing black holes, and no invented reviews. Preview a free demo tailored to your sector, inspect our public WCAG audit log, and decide only when the work speaks for itself.</p>
+            <span class="eyebrow eyebrow--warm">Senior Engineers · Client-First Care</span>
+            <h2>Sharp Engineering, Unhurried Patience, and Direct Access to the People Building Your Site.</h2>
+            <p class="lead" style="margin-bottom: var(--space-4);">We treat every client&rsquo;s website as if our own name is on the front door. Our senior engineers handle architecture, accessibility, and refinements personally—listening carefully to every request, explaining trade-offs in plain language, and refining details patiently until you are genuinely proud to share your URL.</p>
             <div class="btn-group">
-              <a class="btn btn-primary" href="/contact">Start a Conversation</a>
-              <a class="btn btn-outline" href="/accessibility">Read Our Public Self-Audit Log</a>
+              <a class="btn btn-primary" href="/contact/">Request a Website Compliance Audit</a>
+              <a class="btn btn-outline" href="/accessibility/">Inspect Our Own WCAG Audit Log</a>
             </div>
           </div>
 
@@ -868,22 +869,22 @@
             <div class="human-promise__item">
               <span class="human-promise__dot" aria-hidden="true">1</span>
               <div>
-                <strong style="display: block; color: var(--boa-navy);">Direct Engineer Desk</strong>
-                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">Messages to <a href="mailto:hello@blueprintofart.com">hello@blueprintofart.com</a> go straight to our builders — never an outsourced call center.</span>
+                <strong style="display: block; color: var(--boa-navy);">Senior Builders, Never Handed Off</strong>
+                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">Messages to <a href="mailto:hello@blueprintofart.com">hello@blueprintofart.com</a> go straight to the engineers who design and code your site—no middlemen or outsourced ticket queues.</span>
               </div>
             </div>
             <div class="human-promise__item">
               <span class="human-promise__dot" aria-hidden="true">2</span>
               <div>
-                <strong style="display: block; color: var(--boa-navy);">1-Business-Day Human Reply</strong>
-                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">You receive a clear written scope and honest readiness check within one business day.</span>
+                <strong style="display: block; color: var(--boa-navy);">Patient, Detail-Driven Collaboration</strong>
+                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">Whether you need one wording tweak or a full multi-department restructuring, we take the time to get every page, form, and contrast detail right.</span>
               </div>
             </div>
             <div class="human-promise__item">
               <span class="human-promise__dot" aria-hidden="true">3</span>
               <div>
-                <strong style="display: block; color: var(--boa-navy);">Free Demo Before You Spend a Dollar</strong>
-                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">Evaluate visual direction, mobile flow, and locked pricing up front with zero vendor lock-in.</span>
+                <strong style="display: block; color: var(--boa-navy);">See Real Craft Before You Commit</strong>
+                <span style="font-size: var(--text-sm); color: var(--boa-ink-secondary);">Review a tailored demo concept and locked-rate scope within one business day, with 100% ownership of your domain and code from day one.</span>
               </div>
             </div>
           </div>
@@ -901,8 +902,8 @@
             <p style="margin-top: var(--space-3); font-size: var(--text-sm);">Or email our engineering desk directly at <a href="mailto:hello@blueprintofart.com" style="color: var(--boa-mint); text-decoration: underline;">hello@blueprintofart.com</a></p>
           </div>
           <div class="btn-group">
-            <a class="btn btn-primary" href="/contact">Request Free Demo</a>
-            <a class="btn btn-outline-light" href="/pricing#estimator">30-Second Cost Estimator</a>
+            <a class="btn btn-primary" href="/contact/">Request Free Demo</a>
+            <a class="btn btn-outline-light" href="/pricing/#estimator">30-Second Cost Estimator</a>
           </div>
         </div>
       </div>
@@ -914,7 +915,7 @@
       <div class="site-footer__grid">
         <div>
           <a class="site-footer__logo-badge" href="/" aria-label="Blueprint Of Art (BOA) Home">
-            <img src="/assets/boa-logo.jpg" alt="Blueprint Of Art (BOA)" width="144" height="72">
+            <img src="/assets/boa-wordmark-light.svg" alt="Blueprint Of Art (BOA)" width="232" height="49">
           </a>
           <p style="font-size: var(--text-sm); color: #CBD5E1; max-width: 34ch;">Web engineering, code-level WCAG 2.1 AA accessibility compliance, GEO AI-search visibility, and statutory managed document publishing for U.S. businesses and local public agencies.</p>
           <ul class="site-footer__list" style="margin-top: var(--space-4);">
@@ -927,23 +928,23 @@
         <div>
           <h2 class="site-footer__heading">Core Pages</h2>
           <ul class="site-footer__list">
-            <li><a href="/services">Services &amp; 4-in-1 Program</a></li>
-            <li><a href="/pricing">Pricing &amp; Estimator</a></li>
+            <li><a href="/services/">Services &amp; 4-in-1 Program</a></li>
+            <li><a href="/pricing/">Pricing &amp; Estimator</a></li>
             <li><a href="/pricing.md">Plain-Text Pricing (.md)</a></li>
-            <li><a href="/work">Industries &amp; Demos</a></li>
-            <li><a href="/faq">FAQ Center (16 Questions)</a></li>
-            <li><a href="/insights">Insights &amp; Guides</a></li>
-            <li><a href="/about">About BOA</a></li>
-            <li><a href="/contact">Contact &amp; Free Demo</a></li>
+            <li><a href="/work/">Industries &amp; Demos</a></li>
+            <li><a href="/faq/">FAQ Center (16 Questions)</a></li>
+            <li><a href="/insights/">Insights &amp; Guides</a></li>
+            <li><a href="/about/">About BOA</a></li>
+            <li><a href="/contact/">Contact &amp; Free Demo</a></li>
           </ul>
         </div>
 
         <div>
           <h2 class="site-footer__heading">Government &amp; Compliance</h2>
           <ul class="site-footer__list">
-            <li><a href="/government">Special Districts &amp; Local Agencies</a></li>
-            <li><a href="/government#gov-pricing">Super Tier Managed Publishing</a></li>
-            <li><a href="/accessibility">WCAG 2.1 AA Self-Audit Log</a></li>
+            <li><a href="/government/">Special Districts &amp; Local Agencies</a></li>
+            <li><a href="/government/#gov-pricing">Super Tier Managed Publishing</a></li>
+            <li><a href="/accessibility/">WCAG 2.1 AA Self-Audit Log</a></li>
             <li><a href="/llms.txt">AI Index (/llms.txt)</a></li>
           </ul>
         </div>
@@ -951,8 +952,8 @@
         <div>
           <h2 class="site-footer__heading">Legal &amp; Languages</h2>
           <ul class="site-footer__list">
-            <li><a href="/privacy">Privacy Policy</a></li>
-            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
             <li><a href="/" hreflang="en">English (US)</a></li>
             <li><a href="/es/" hreflang="es">Español</a></li>
             <li><a href="/zh/" hreflang="zh-Hans">简体中文</a></li>
@@ -972,5 +973,6 @@
 
   <script src="/assets/js/site-config.js" defer></script>
   <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/chat-widget.js" defer></script>
 </body>
 </html>

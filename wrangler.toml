@@ -1,0 +1,10 @@
+name = "boa-website"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "LEADS_KV"
+id = "bb2710ccb3d14e86bff8e49647edfeff"
