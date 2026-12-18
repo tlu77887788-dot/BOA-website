@@ -1,6 +1,9 @@
 # Legacy backup (read-only local reference, excluded from GitHub)
 docs/legacy-backup/
 
+# Local marketing & GBP launch kit (excluded from GitHub and production)
+docs/gbp-launch-kit/
+
 # OS & editor junk
 .DS_Store
 Thumbs.db

@@ -76,6 +76,12 @@ GLOBAL_FORBIDDEN_STRINGS = [
     "Phase F",
     "Phase G",
     "Digital Silk",
+    "Sanitized Sample",
+    "Anonymized",
+    "Regional Specialty Practice",
+    "501 days",
+    "KV vault",
+    "github.com/blueprintofart",
 ]
 
 CONTACT_PAGES = {
@@ -277,6 +283,9 @@ def check_html_pages(errors: list[str], warnings: list[str]) -> tuple[int, int, 
                 for ac in ('autocomplete="name"', 'autocomplete="email"'):
                     if ac not in text:
                         errors.append(f"[WCAG 1.3.5] {rel}: missing {ac}")
+                for vendor in ("Resend", "Cloudflare KV"):
+                    if vendor in text:
+                        errors.append(f"[PRIVACY EXPOSURE] {rel}: should not expose internal vendor {vendor!r} in contact form note")
 
         # Check all root-relative internal href & src links
         for attr, target in re.findall(r'\b(href|src)="(/[^"]*)"', text):

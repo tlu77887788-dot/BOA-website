@@ -339,7 +339,7 @@
     });
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
+  function initAll() {
     initMobileNav();
     initNavDropdowns();
     initHeroShowcase();
@@ -350,5 +350,11 @@
     initUrlAuditForms();
     initAdaCountdown();
     initLocalePreference();
-  });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAll);
+  } else {
+    initAll();
+  }
 })();

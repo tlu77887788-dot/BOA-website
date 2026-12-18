@@ -500,6 +500,7 @@ def build_all() -> None:
                     "Managed Website Publishing",
                 ],
                 "knowsLanguage": ["en", "es", "zh-Hans"],
+                "sameAs": [],
             },
             {
                 "@type": "WebSite",
@@ -530,7 +531,7 @@ def build_all() -> None:
           <div>
             <span class="eyebrow">商业与美国地方政府网站定制 · WCAG 2.1 AA · 长期维护</span>
             <h1>好看、耐看、真正好用的<span class="text-highlight--warm">定制网站。</span></h1>
-            <p class="lead">我们不套千篇一律的现成模板，也不做华而不实的噱头。由资深工程师团队手写干净代码，兼顾打开速度、WCAG 2.1 AA 无障碍规范与 Google / AI 搜索可见度，并耐心陪您把每一个细节打磨到位。</p>
+            <p class="lead">无论是全新建站、老旧网站改版重做还是 WordPress 迁移，我们都由资深工程师手写干净代码，兼顾打开速度、WCAG 2.1 AA 无障碍规范与 Google / AI 搜索可见度。支持先看定制演示或初版效果，满意后再签约付款。</p>
             <div class="btn-group hero__actions">
               <a class="btn btn-primary" href="/zh/contact/">预约免费演示与评估</a>
               <a class="btn btn-outline" href="/zh/pricing/#estimator">查看透明定价与测算</a>
@@ -597,7 +598,7 @@ def build_all() -> None:
       <div class="trust-dual__top">
         <div class="container">
           <div class="trust-dual__metrics">
-            <div class="trust-stat"><span class="trust-stat__num tabular-nums">100%</span><p class="trust-stat__text">域名与源码完全归客户所有，随时可完整导出，不设迁出门槛。</p></div>
+            <div class="trust-stat"><span class="trust-stat__num tabular-nums">100%</span><p class="trust-stat__text">域名与完整源码完全归客户所有，后期不满意随时可换服务商，免费协助过户移交。</p></div>
             <div class="trust-stat"><span class="trust-stat__num">签约锁价</span><p class="trust-stat__text">既定范围的月度维护费签约即固定，不用担心每年续约涨价。</p></div>
             <div class="trust-stat"><span class="trust-stat__num">1 工作日</span><p class="trust-stat__text">资深工程师亲自耐心回复，把客户的每处细节需求当自己的事来打磨。</p></div>
           </div>
@@ -987,7 +988,7 @@ def build_all() -> None:
         <div class="section-header" style="margin-bottom: var(--space-6);">
           <span class="eyebrow">透明报价 · 签约锁价</span>
           <h1>费用清晰、预算好算，没有隐形续约涨价。</h1>
-          <p class="lead">请在下方切换商业机构或美国地方政府方案。所有档位均保证域名与源码 100% 归客户所有，并部署在 Cloudflare Pages 上。</p>
+          <p class="lead">请在下方切换商业机构或美国地方政府方案。支持先看定制演示/初版效果、满意后再签约付款；所有档位均保证域名与完整源码 100% 归客户所有，后期随时可更换服务商并免费协助过户移交。</p>
         </div>
 
         <div class="pricing-tabs" role="tablist" aria-label="方案类型切换" data-pricing-tabs>
@@ -1089,6 +1090,7 @@ def build_all() -> None:
           <summary><span>服务范围、AI 额度、BYOK 与条款说明</span><span aria-hidden="true">+</span></summary>
           <div class="fineprint-drawer__body">
             <ul>
+              <li><strong>先看效果再付款 &amp; 免费移交：</strong>支持先预览定制演示或初版效果，满意后再签约付款。后期如希望更换服务商，域名与完整源码 100% 归您所有，我们免费协助过户移交。</li>
               <li><strong>签约锁价：</strong>既定服务范围内的月度维护费不会因年度续约而涨价。</li>
               <li><strong>AI 额度与 BYOK：</strong>Pro 版站内问答含 1,000 次/月（可选 +$29/月扩容 1,000 次）；Super 版支持机构自有 API Key 不收加价。</li>
               <li><strong>条款与纯文本价目：</strong>正式协议以英文版 <a href="/terms/">Terms of Service</a> 为准；采购与 AI 工具可直接读取 <a href="/pricing.md">纯文本价目表 (.md)</a>。</li>
@@ -1321,7 +1323,7 @@ def build_all() -> None:
         <div class="hero__content">
           <span class="eyebrow">免费演示与方案咨询 · 1 个工作日内回复</span>
           <h1>聊聊您的网站想法，我们的工程师耐心为您出方案。</h1>
-          <p class="lead">无论是全新建站、旧站改版体检，还是美国地方公共机构筹备 2027/2028 ADA 合规，发一段简单说明过来即可，不催单、不敷衍。</p>
+          <p class="lead">无论是全新建站、旧站改版重做还是 WordPress 迁移，或是美国地方公共机构筹备 2027/2028 ADA 合规，发一段简单说明过来即可。支持先看定制演示、满意再签约付款，后期随时可换服务商并免费协助过户移交。</p>
         </div>
       </div>
     </section>
@@ -1364,7 +1366,7 @@ def build_all() -> None:
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="new-password" data-lpignore="true" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
               <div>
                 <button class="btn btn-primary" type="submit" style="width: 100%;">提交咨询</button>
-                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">您的留言经 HTTPS 加密发送至 BOA 自建 Cloudflare 边缘接口，私有留存于 Cloudflare KV 并由 Resend 转发给工程师邮箱，绝不向第三方营销商出售。</p>
+                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">您的留言经端到端 HTTPS 加密传输至 BOA 私有边缘基础设施并安全送达工程师团队，绝不向第三方营销商出售或共享。</p>
               </div>
             </form>
             <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>

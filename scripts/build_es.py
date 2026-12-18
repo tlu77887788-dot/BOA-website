@@ -500,6 +500,7 @@ def build_all() -> None:
                     "Managed Website Publishing",
                 ],
                 "knowsLanguage": ["en", "es", "zh-Hans"],
+                "sameAs": [],
             },
             {
                 "@type": "WebSite",
@@ -530,7 +531,7 @@ def build_all() -> None:
           <div>
             <span class="eyebrow">Ingeniería Web · WCAG 2.1 AA · SEO y GEO</span>
             <h1>Sitios Web Rápidos, Accesibles y Hechos Para <span class="text-highlight--warm">Generar Clientes.</span></h1>
-            <p class="lead">Nuestro equipo senior de ingeniería trabaja directamente con usted, sin adornos innecesarios ni plantillas infladas: páginas claras, accesibles en su código fuente y listas para posicionar en Google y buscadores de IA.</p>
+            <p class="lead">Ya sea un sitio nuevo, un rediseño, la reconstrucción de una web desactualizada o una migración de WordPress, nuestro equipo senior crea páginas rápidas y accesibles en código fuente (WCAG 2.1 AA y ADA). Vea una demo a medida antes de firmar o pagar.</p>
             <div class="btn-group hero__actions">
               <a class="btn btn-primary" href="/es/contact/">Solicitar Demo Gratis</a>
               <a class="btn btn-outline" href="/es/pricing/#estimator">Calcular Presupuesto</a>
@@ -602,7 +603,7 @@ def build_all() -> None:
       <div class="trust-dual__top">
         <div class="container">
           <div class="trust-dual__metrics">
-            <div class="trust-stat"><span class="trust-stat__num tabular-nums">100%</span><p class="trust-stat__text">Dominio, código fuente y contenido siempre a su nombre y exportables en cualquier momento.</p></div>
+            <div class="trust-stat"><span class="trust-stat__num tabular-nums">100%</span><p class="trust-stat__text">Dominio y código fuente siempre a su nombre: cambie de proveedor cuando quiera con transferencia gratuita.</p></div>
             <div class="trust-stat"><span class="trust-stat__num tabular-nums">Precio Fijo</span><p class="trust-stat__text">Tarifa mensual fijada al firmar dentro del alcance acordado, sin alzas sorpresa al renovar.</p></div>
             <div class="trust-stat"><span class="trust-stat__num">1 Día Hábil</span><p class="trust-stat__text">Atención paciente y directa del mismo equipo senior de ingeniería que construye su sitio.</p></div>
           </div>
@@ -1020,7 +1021,7 @@ def build_all() -> None:
         <div class="section-header" style="margin-bottom: var(--space-6);">
           <span class="eyebrow">PRECIOS TRANSPARENTES · TARIFA FIJADA AL FIRMAR</span>
           <h1>Inversión Predecible Sin Aumentos Sorpresa.</h1>
-          <p class="lead">Seleccione su ruta operativa. Todos los planes incluyen propiedad total de su dominio, código fuente y contenido, además de alojamiento global en Cloudflare Pages.</p>
+          <p class="lead">Seleccione su ruta operativa. Puede revisar una demo personalizada o primer borrador antes de firmar y pagar; si en el futuro decide cambiar de proveedor, su dominio y código fuente siguen siendo 100 % suyos y le ayudamos con la transferencia sin costo.</p>
         </div>
 
         <div class="pricing-tabs" role="tablist" aria-label="Rutas de precios" data-pricing-tabs>
@@ -1152,6 +1153,7 @@ def build_all() -> None:
           <summary><span>Límites de Alcance, Cuotas de IA, BYOK y Precios en Texto Plano (.md)</span><span aria-hidden="true">+</span></summary>
           <div class="fineprint-drawer__body">
             <ul>
+              <li><strong>Vea el Resultado Antes de Pagar y Transferencia Gratuita:</strong> Revise una demo personalizada o primer borrador y firme solo si queda satisfecho. Si decide cambiar de proveedor más adelante, conserva el 100 % de su dominio y código fuente y le asistimos en el traspaso sin costo.</li>
               <li><strong>Precio Fijado al Firmar:</strong> Su cuota mensual no aumenta por renovaciones anuales dentro del alcance acordado.</li>
               <li><strong>Cuota IA y BYOK:</strong> Pro incluye 1,000 consultas/mes (paquete opcional de +1,000 consultas por $29/mes). Super admite BYOK del cliente sin recargo.</li>
               <li><strong>Idioma Rector y Formato Legible por IA:</strong> Todos los contratos se rigen por la versión en inglés en <a href="/terms/">Términos de Servicio</a>. Los sistemas de IA y compras pueden leer <a href="/pricing.md">Precios en Texto Plano (.md)</a>.</li>
@@ -1384,7 +1386,7 @@ def build_all() -> None:
         <div class="hero__content">
           <span class="eyebrow">DEMO GRATIS Y ALCANCE TÉCNICO · RESPUESTA EN 1 DÍA HÁBIL</span>
           <h1>Solicite Su Demo en Vivo o Propuesta Escrita.</h1>
-          <p class="lead">Comparta su sitio web actual, objetivos comerciales o plazo de cumplimiento de su entidad pública local. Un ingeniero senior revisará su mensaje con calma y responderá en un día hábil.</p>
+          <p class="lead">Comparta su sitio actual, idea de rediseño o plazo de cumplimiento. Un ingeniero senior responderá en un día hábil: revise una demo a medida antes de firmar y pagar, con propiedad total de su dominio y código fuente y transferencia gratuita si algún día cambia de proveedor.</p>
         </div>
       </div>
     </section>
@@ -1427,7 +1429,7 @@ def build_all() -> None:
               <input type="text" name="_gotcha" tabindex="-1" autocomplete="new-password" data-lpignore="true" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
               <div>
                 <button class="btn btn-primary" type="submit" style="width: 100%;">Enviar Consulta de Proyecto</button>
-                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">Sus datos se envían cifrados por HTTPS al servidor propio de BOA (Cloudflare + notificación por correo), sin plataformas publicitarias de terceros.</p>
+                <p style="margin-top: var(--space-3); margin-bottom: 0; font-size: var(--text-xs); color: var(--boa-ink-muted); text-align: center;">Sus datos se envían con cifrado HTTPS de extremo a extremo a la infraestructura privada de BOA y llegan directamente a nuestro equipo de ingeniería, sin plataformas publicitarias de terceros.</p>
               </div>
             </form>
             <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
